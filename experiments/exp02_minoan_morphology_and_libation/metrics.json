@@ -1,0 +1,1522 @@
+{
+  "seed": 20261213,
+  "split": "explore_only",
+  "n_unique_intact_words_ge2": 596,
+  "morphology": {
+    "total_additive_prefix_pairs": {
+      "obs": 42,
+      "null_mean": 25.28,
+      "z": 3.27,
+      "p": 0.004
+    },
+    "total_additive_suffix_pairs": {
+      "obs": 50,
+      "null_mean": 24.81,
+      "z": 5.37,
+      "p": 0.002
+    },
+    "top_prefixes": [
+      {
+        "affix": "a",
+        "stem_pairs": 8,
+        "null_mean": 0.95,
+        "z": 7.06,
+        "p": 0.002,
+        "init_pct": 88.4,
+        "final_pct": 4.3,
+        "examples": [
+          "pa-ra-ne -> a-pa-ra-ne",
+          "sa-ra2 -> a-sa-ra2",
+          "da-ra -> a-da-ra",
+          "ka-ru -> a-ka-ru",
+          "ki-ro -> a-ki-ro"
+        ]
+      },
+      {
+        "affix": "i",
+        "stem_pairs": 5,
+        "null_mean": 0.73,
+        "z": 4.95,
+        "p": 0.004,
+        "init_pct": 50.0,
+        "final_pct": 18.5,
+        "examples": [
+          "ki-ra -> i-ki-ra",
+          "ru-ja -> i-ru-ja",
+          "da-ma-te -> i-da-ma-te",
+          "ku-ta -> i-ku-ta",
+          "ta-ja -> i-ta-ja"
+        ]
+      },
+      {
+        "affix": "ka",
+        "stem_pairs": 5,
+        "null_mean": 0.74,
+        "z": 4.87,
+        "p": 0.004,
+        "init_pct": 55.8,
+        "final_pct": 26.9,
+        "examples": [
+          "nu-ti -> ka-nu-ti",
+          "ku-pa -> ka-ku-pa",
+          "i-ka -> ka-i-ka",
+          "sa-ru -> ka-sa-ru",
+          "re-ro -> ka-re-ro"
+        ]
+      },
+      {
+        "affix": "si",
+        "stem_pairs": 3,
+        "null_mean": 0.61,
+        "z": 3.15,
+        "p": 0.02,
+        "init_pct": 34.7,
+        "final_pct": 26.5,
+        "examples": [
+          "mi-ta -> si-mi-ta",
+          "ki-ra -> si-ki-ra",
+          "da-re -> si-da-re"
+        ]
+      },
+      {
+        "affix": "da",
+        "stem_pairs": 2,
+        "null_mean": 0.98,
+        "z": 1.04,
+        "p": 0.2535,
+        "init_pct": 44.9,
+        "final_pct": 14.5,
+        "examples": [
+          "u-*49 -> da-u-*49",
+          "ta-ra -> da-ta-ra"
+        ]
+      },
+      {
+        "affix": "ku",
+        "stem_pairs": 2,
+        "null_mean": 0.78,
+        "z": 1.42,
+        "p": 0.1557,
+        "init_pct": 47.4,
+        "final_pct": 17.5,
+        "examples": [
+          "pa-ja -> ku-pa-ja",
+          "ru-ma -> ku-ru-ma"
+        ]
+      },
+      {
+        "affix": "pi",
+        "stem_pairs": 2,
+        "null_mean": 0.31,
+        "z": 3.11,
+        "p": 0.0419,
+        "init_pct": 47.6,
+        "final_pct": 23.8,
+        "examples": [
+          "ta-ja -> pi-ta-ja",
+          "ta-ra -> pi-ta-ra"
+        ]
+      },
+      {
+        "affix": "qe",
+        "stem_pairs": 2,
+        "null_mean": 0.37,
+        "z": 2.8,
+        "p": 0.0499,
+        "init_pct": 50.0,
+        "final_pct": 23.1,
+        "examples": [
+          "ku-re -> qe-ku-re",
+          "su-pu -> qe-su-pu"
+        ]
+      },
+      {
+        "affix": "tu",
+        "stem_pairs": 2,
+        "null_mean": 0.51,
+        "z": 2.08,
+        "p": 0.0818,
+        "init_pct": 37.8,
+        "final_pct": 35.1,
+        "examples": [
+          "su-pu2 -> tu-su-pu2",
+          "ru-sa -> tu-ru-sa"
+        ]
+      },
+      {
+        "affix": "*56",
+        "stem_pairs": 1,
+        "null_mean": 0.31,
+        "z": 1.29,
+        "p": 0.2715,
+        "init_pct": 22.7,
+        "final_pct": 36.4,
+        "examples": [
+          "da-ku-se-ne -> *56-da-ku-se-ne"
+        ]
+      },
+      {
+        "affix": "di",
+        "stem_pairs": 1,
+        "null_mean": 0.73,
+        "z": 0.32,
+        "p": 0.521,
+        "init_pct": 28.0,
+        "final_pct": 24.0,
+        "examples": [
+          "pa-ja -> di-pa-ja"
+        ]
+      },
+      {
+        "affix": "ke",
+        "stem_pairs": 1,
+        "null_mean": 0.12,
+        "z": 2.61,
+        "p": 0.1178,
+        "init_pct": 22.2,
+        "final_pct": 33.3,
+        "examples": [
+          "ki-ru -> ke-ki-ru"
+        ]
+      },
+      {
+        "affix": "ma",
+        "stem_pairs": 1,
+        "null_mean": 0.72,
+        "z": 0.34,
+        "p": 0.515,
+        "init_pct": 22.0,
+        "final_pct": 33.9,
+        "examples": [
+          "si-du -> ma-si-du"
+        ]
+      },
+      {
+        "affix": "na",
+        "stem_pairs": 1,
+        "null_mean": 0.91,
+        "z": 0.09,
+        "p": 0.6008,
+        "init_pct": 10.8,
+        "final_pct": 46.2,
+        "examples": [
+          "da-re -> na-da-re"
+        ]
+      },
+      {
+        "affix": "pa",
+        "stem_pairs": 1,
+        "null_mean": 0.55,
+        "z": 0.64,
+        "p": 0.4391,
+        "init_pct": 50.0,
+        "final_pct": 18.4,
+        "examples": [
+          "ja-re -> pa-ja-re"
+        ]
+      }
+    ],
+    "top_suffixes": [
+      {
+        "affix": "ja",
+        "stem_pairs": 6,
+        "null_mean": 0.9,
+        "z": 5.21,
+        "p": 0.002,
+        "init_pct": 36.8,
+        "final_pct": 42.6,
+        "examples": [
+          "ja-sa -> ja-sa-ja",
+          "a-se -> a-se-ja",
+          "pa-se -> pa-se-ja",
+          "*306-tu -> *306-tu-ja",
+          "ku-pa -> ku-pa-ja"
+        ]
+      },
+      {
+        "affix": "ti",
+        "stem_pairs": 4,
+        "null_mean": 0.8,
+        "z": 3.48,
+        "p": 0.012,
+        "init_pct": 18.6,
+        "final_pct": 45.8,
+        "examples": [
+          "sa-ma -> sa-ma-ti",
+          "da-ku-se-ne -> da-ku-se-ne-ti",
+          "ri-ru-ma -> ri-ru-ma-ti",
+          "ja-ku -> ja-ku-ti"
+        ]
+      },
+      {
+        "affix": "ne",
+        "stem_pairs": 3,
+        "null_mean": 0.38,
+        "z": 4.44,
+        "p": 0.008,
+        "init_pct": 4.0,
+        "final_pct": 68.0,
+        "examples": [
+          "qi-tu -> qi-tu-ne",
+          "pa-ra -> pa-ra-ne",
+          "qe-tu -> qe-tu-ne"
+        ]
+      },
+      {
+        "affix": "qe",
+        "stem_pairs": 3,
+        "null_mean": 0.34,
+        "z": 4.59,
+        "p": 0.004,
+        "init_pct": 50.0,
+        "final_pct": 23.1,
+        "examples": [
+          "sa-ro -> sa-ro-qe",
+          "ku-mi-na -> ku-mi-na-qe",
+          "ka-pa -> ka-pa-qe"
+        ]
+      },
+      {
+        "affix": "re",
+        "stem_pairs": 3,
+        "null_mean": 0.64,
+        "z": 2.89,
+        "p": 0.0339,
+        "init_pct": 12.0,
+        "final_pct": 58.0,
+        "examples": [
+          "pa-ja -> pa-ja-re",
+          "du-ra -> du-ra-re",
+          "ki-*310 -> ki-*310-re"
+        ]
+      },
+      {
+        "affix": "ro",
+        "stem_pairs": 3,
+        "null_mean": 0.41,
+        "z": 4.24,
+        "p": 0.01,
+        "init_pct": 7.4,
+        "final_pct": 59.3,
+        "examples": [
+          "sa-ma -> sa-ma-ro",
+          "di-na -> di-na-ro",
+          "ki-da -> ki-da-ro"
+        ]
+      },
+      {
+        "affix": "ta",
+        "stem_pairs": 3,
+        "null_mean": 0.97,
+        "z": 2.01,
+        "p": 0.0739,
+        "init_pct": 25.0,
+        "final_pct": 32.4,
+        "examples": [
+          "ki-da -> ki-da-ta",
+          "ti-ni -> ti-ni-ta",
+          "ru-ma -> ru-ma-ta"
+        ]
+      },
+      {
+        "affix": "ju",
+        "stem_pairs": 2,
+        "null_mean": 0.23,
+        "z": 3.65,
+        "p": 0.0259,
+        "init_pct": 6.2,
+        "final_pct": 50.0,
+        "examples": [
+          "ku-re -> ku-re-ju",
+          "a-ra -> a-ra-ju"
+        ]
+      },
+      {
+        "affix": "na",
+        "stem_pairs": 2,
+        "null_mean": 0.82,
+        "z": 1.31,
+        "p": 0.1896,
+        "init_pct": 10.8,
+        "final_pct": 46.2,
+        "examples": [
+          "*56-ni -> *56-ni-na",
+          "da-ku -> da-ku-na"
+        ]
+      },
+      {
+        "affix": "pa",
+        "stem_pairs": 2,
+        "null_mean": 0.54,
+        "z": 2.0,
+        "p": 0.1078,
+        "init_pct": 50.0,
+        "final_pct": 18.4,
+        "examples": [
+          "a-ri -> a-ri-pa",
+          "ka-ku -> ka-ku-pa"
+        ]
+      },
+      {
+        "affix": "ri",
+        "stem_pairs": 2,
+        "null_mean": 0.66,
+        "z": 1.61,
+        "p": 0.1517,
+        "init_pct": 20.8,
+        "final_pct": 22.9,
+        "examples": [
+          "ku-pa -> ku-pa-ri",
+          "tu-pa -> tu-pa-ri"
+        ]
+      },
+      {
+        "affix": "ru",
+        "stem_pairs": 2,
+        "null_mean": 0.69,
+        "z": 1.5,
+        "p": 0.1637,
+        "init_pct": 25.0,
+        "final_pct": 31.2,
+        "examples": [
+          "ka-sa -> ka-sa-ru",
+          "di-de -> di-de-ru"
+        ]
+      },
+      {
+        "affix": "su",
+        "stem_pairs": 2,
+        "null_mean": 0.39,
+        "z": 2.58,
+        "p": 0.0639,
+        "init_pct": 35.7,
+        "final_pct": 21.4,
+        "examples": [
+          "ku-ni -> ku-ni-su",
+          "a-ri -> a-ri-su"
+        ]
+      },
+      {
+        "affix": "te",
+        "stem_pairs": 2,
+        "null_mean": 0.51,
+        "z": 2.2,
+        "p": 0.0878,
+        "init_pct": 21.1,
+        "final_pct": 52.6,
+        "examples": [
+          "si-ru -> si-ru-te",
+          "i-ja -> i-ja-te"
+        ]
+      },
+      {
+        "affix": "*188",
+        "stem_pairs": 1,
+        "null_mean": 0.06,
+        "z": 3.59,
+        "p": 0.0619,
+        "init_pct": 60.0,
+        "final_pct": 40.0,
+        "examples": [
+          "su-pu2 -> su-pu2-*188"
+        ]
+      },
+      {
+        "affix": "de",
+        "stem_pairs": 1,
+        "null_mean": 0.24,
+        "z": 1.5,
+        "p": 0.2076,
+        "init_pct": 21.1,
+        "final_pct": 26.3,
+        "examples": [
+          "ra-ri -> ra-ri-de"
+        ]
+      },
+      {
+        "affix": "di",
+        "stem_pairs": 1,
+        "null_mean": 0.72,
+        "z": 0.36,
+        "p": 0.5389,
+        "init_pct": 28.0,
+        "final_pct": 24.0,
+        "examples": [
+          "sa-ra -> sa-ra-di"
+        ]
+      },
+      {
+        "affix": "du",
+        "stem_pairs": 1,
+        "null_mean": 0.56,
+        "z": 0.57,
+        "p": 0.4331,
+        "init_pct": 47.5,
+        "final_pct": 22.5,
+        "examples": [
+          "ma-si -> ma-si-du"
+        ]
+      }
+    ],
+    "top_final_alternations": [
+      {
+        "s1": "ku",
+        "s2": "ma",
+        "shared_stems": 2,
+        "same_c": false
+      },
+      {
+        "s1": "*131",
+        "s2": "mu",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "ro",
+        "s2": "ti",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "ma",
+        "s2": "me",
+        "shared_stems": 1,
+        "same_c": true
+      },
+      {
+        "s1": "ja",
+        "s2": "pa",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "ja",
+        "s2": "su",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "pa",
+        "s2": "su",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "ja",
+        "s2": "ra",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "ra",
+        "s2": "ro",
+        "shared_stems": 1,
+        "same_c": true
+      },
+      {
+        "s1": "ki",
+        "s2": "to",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "na",
+        "s2": "ni",
+        "shared_stems": 1,
+        "same_c": true
+      },
+      {
+        "s1": "a",
+        "s2": "na",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "mi",
+        "s2": "te",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "di",
+        "s2": "me",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "di",
+        "s2": "ra",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "me",
+        "s2": "ra",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "sa",
+        "s2": "ta",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "a",
+        "s2": "da",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "ju",
+        "s2": "ro",
+        "shared_stems": 1,
+        "same_c": false
+      },
+      {
+        "s1": "ro",
+        "s2": "u",
+        "shared_stems": 1,
+        "same_c": false
+      }
+    ],
+    "top_initial_alternations": [
+      {
+        "p1": "ku",
+        "p2": "sa",
+        "shared_stems": 2
+      },
+      {
+        "p1": "*164",
+        "p2": "da",
+        "shared_stems": 1
+      },
+      {
+        "p1": "a",
+        "p2": "ja",
+        "shared_stems": 1
+      },
+      {
+        "p1": "i",
+        "p2": "si",
+        "shared_stems": 1
+      },
+      {
+        "p1": "i",
+        "p2": "pi",
+        "shared_stems": 1
+      },
+      {
+        "p1": "ku",
+        "p2": "ri",
+        "shared_stems": 1
+      },
+      {
+        "p1": "a",
+        "p2": "ki",
+        "shared_stems": 1
+      },
+      {
+        "p1": "qe",
+        "p2": "qi",
+        "shared_stems": 1
+      },
+      {
+        "p1": "qe",
+        "p2": "tu",
+        "shared_stems": 1
+      },
+      {
+        "p1": "a",
+        "p2": "pa",
+        "shared_stems": 1
+      },
+      {
+        "p1": "ku",
+        "p2": "ru",
+        "shared_stems": 1
+      },
+      {
+        "p1": "du",
+        "p2": "pi",
+        "shared_stems": 1
+      },
+      {
+        "p1": "ke",
+        "p2": "qe",
+        "shared_stems": 1
+      },
+      {
+        "p1": "di",
+        "p2": "ta",
+        "shared_stems": 1
+      },
+      {
+        "p1": "ki",
+        "p2": "wa",
+        "shared_stems": 1
+      }
+    ]
+  },
+  "kuro_arithmetic_proof": {
+    "total_kuro_tablets_with_numerals": 29,
+    "clean_intact_integer_tablets": 9,
+    "exact_sum_matches_all": 7,
+    "exact_sum_matches_clean": 4,
+    "clean_exact_rate": 0.4444,
+    "near_matches_within_2": 4,
+    "exact_match_examples": [
+      {
+        "doc_id": "HT 117a",
+        "site": "Haghia Triada",
+        "n_entries_before": 10,
+        "entries_before": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sum_before": 10,
+        "kuro_value": 10,
+        "diff": 0,
+        "has_lacuna_before": false,
+        "has_fraction_before": false
+      },
+      {
+        "doc_id": "HT 11b",
+        "site": "Haghia Triada",
+        "n_entries_before": 5,
+        "entries_before": [
+          40,
+          30,
+          50,
+          30,
+          30
+        ],
+        "sum_before": 180,
+        "kuro_value": 180,
+        "diff": 0,
+        "has_lacuna_before": true,
+        "has_fraction_before": false
+      },
+      {
+        "doc_id": "HT 13",
+        "site": "Haghia Triada",
+        "n_entries_before": 6,
+        "entries_before": [
+          5,
+          56,
+          27,
+          18,
+          19,
+          5
+        ],
+        "sum_before": 130,
+        "kuro_value": 130,
+        "diff": 0,
+        "has_lacuna_before": true,
+        "has_fraction_before": true
+      },
+      {
+        "doc_id": "HT 85a",
+        "site": "Haghia Triada",
+        "n_entries_before": 7,
+        "entries_before": [
+          12,
+          12,
+          6,
+          24,
+          5,
+          3,
+          4
+        ],
+        "sum_before": 66,
+        "kuro_value": 66,
+        "diff": 0,
+        "has_lacuna_before": false,
+        "has_fraction_before": false
+      },
+      {
+        "doc_id": "HT 89",
+        "site": "Haghia Triada",
+        "n_entries_before": 5,
+        "entries_before": [
+          23,
+          22,
+          24,
+          13,
+          5
+        ],
+        "sum_before": 87,
+        "kuro_value": 87,
+        "diff": 0,
+        "has_lacuna_before": false,
+        "has_fraction_before": false
+      },
+      {
+        "doc_id": "HT 94b",
+        "site": "Haghia Triada",
+        "n_entries_before": 5,
+        "entries_before": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sum_before": 5,
+        "kuro_value": 5,
+        "diff": 0,
+        "has_lacuna_before": false,
+        "has_fraction_before": false
+      },
+      {
+        "doc_id": "HT 9b",
+        "site": "Haghia Triada",
+        "n_entries_before": 7,
+        "entries_before": [
+          3,
+          3,
+          8,
+          2,
+          2,
+          2,
+          4
+        ],
+        "sum_before": 24,
+        "kuro_value": 24,
+        "diff": 0,
+        "has_lacuna_before": true,
+        "has_fraction_before": false
+      }
+    ],
+    "near_match_examples": [
+      {
+        "doc_id": "HT 104",
+        "site": "Haghia Triada",
+        "n_entries_before": 3,
+        "entries_before": [
+          45,
+          20,
+          29
+        ],
+        "sum_before": 94,
+        "kuro_value": 95,
+        "diff": 1,
+        "has_lacuna_before": false,
+        "has_fraction_before": true
+      },
+      {
+        "doc_id": "HT 119",
+        "site": "Haghia Triada",
+        "n_entries_before": 9,
+        "entries_before": [
+          34,
+          67,
+          13,
+          10,
+          7,
+          7,
+          10,
+          2,
+          8
+        ],
+        "sum_before": 158,
+        "kuro_value": 160,
+        "diff": 2,
+        "has_lacuna_before": false,
+        "has_fraction_before": false
+      },
+      {
+        "doc_id": "HT 94a",
+        "site": "Haghia Triada",
+        "n_entries_before": 5,
+        "entries_before": [
+          62,
+          20,
+          7,
+          18,
+          4
+        ],
+        "sum_before": 111,
+        "kuro_value": 110,
+        "diff": -1,
+        "has_lacuna_before": false,
+        "has_fraction_before": false
+      },
+      {
+        "doc_id": "HT 9a",
+        "site": "Haghia Triada",
+        "n_entries_before": 7,
+        "entries_before": [
+          5,
+          10,
+          4,
+          2,
+          2,
+          2,
+          4
+        ],
+        "sum_before": 29,
+        "kuro_value": 31,
+        "diff": 2,
+        "has_lacuna_before": false,
+        "has_fraction_before": true
+      }
+    ]
+  },
+  "accounting_headers": [
+    {
+      "word": "ku-ro",
+      "tablet_attestations": 36,
+      "n_tablets": 33,
+      "mean_rel_pos": 0.806,
+      "median_rel_pos": 0.927,
+      "numeral_tablet_pct": 88.9
+    },
+    {
+      "word": "ki-ro",
+      "tablet_attestations": 21,
+      "n_tablets": 14,
+      "mean_rel_pos": 0.546,
+      "median_rel_pos": 0.5,
+      "numeral_tablet_pct": 71.4
+    },
+    {
+      "word": "sa-ra2",
+      "tablet_attestations": 17,
+      "n_tablets": 17,
+      "mean_rel_pos": 0.592,
+      "median_rel_pos": 0.5,
+      "numeral_tablet_pct": 94.1
+    },
+    {
+      "word": "ku-*56-nu",
+      "tablet_attestations": 9,
+      "n_tablets": 8,
+      "mean_rel_pos": 0.674,
+      "median_rel_pos": 0.625,
+      "numeral_tablet_pct": 88.9
+    },
+    {
+      "word": "a-du",
+      "tablet_attestations": 7,
+      "n_tablets": 7,
+      "mean_rel_pos": 0.245,
+      "median_rel_pos": 0.0,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "ma-di",
+      "tablet_attestations": 7,
+      "n_tablets": 6,
+      "mean_rel_pos": 0.414,
+      "median_rel_pos": 0.4,
+      "numeral_tablet_pct": 85.7
+    },
+    {
+      "word": "sa-ru",
+      "tablet_attestations": 7,
+      "n_tablets": 7,
+      "mean_rel_pos": 0.457,
+      "median_rel_pos": 0.455,
+      "numeral_tablet_pct": 85.7
+    },
+    {
+      "word": "da-re",
+      "tablet_attestations": 5,
+      "n_tablets": 5,
+      "mean_rel_pos": 0.565,
+      "median_rel_pos": 0.667,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "di-na-u",
+      "tablet_attestations": 5,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.438,
+      "median_rel_pos": 0.429,
+      "numeral_tablet_pct": 80.0
+    },
+    {
+      "word": "ka-pa",
+      "tablet_attestations": 5,
+      "n_tablets": 5,
+      "mean_rel_pos": 0.35,
+      "median_rel_pos": 0.0,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "*306-tu",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.53,
+      "median_rel_pos": 0.556,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "da-ri-da",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.655,
+      "median_rel_pos": 0.804,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "da-si-*118",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.331,
+      "median_rel_pos": 0.306,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "je-di",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.083,
+      "median_rel_pos": 0.0,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "ki-re-ta-na",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.688,
+      "median_rel_pos": 0.875,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "ku-ni-su",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.286,
+      "median_rel_pos": 0.238,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "mi-nu-te",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.475,
+      "median_rel_pos": 0.45,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "qa-*310-i",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.608,
+      "median_rel_pos": 0.55,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "sa-ro",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.312,
+      "median_rel_pos": 0.375,
+      "numeral_tablet_pct": 100.0
+    },
+    {
+      "word": "ta-na-ti",
+      "tablet_attestations": 4,
+      "n_tablets": 4,
+      "mean_rel_pos": 0.515,
+      "median_rel_pos": 0.467,
+      "numeral_tablet_pct": 100.0
+    }
+  ],
+  "libation_formula_explore": {
+    "n_libation_inscriptions": 23,
+    "n_multi_slot_inscriptions": 7,
+    "pairwise_order_monotonicity": {
+      "ordered_ok": 24,
+      "ordered_total": 25,
+      "rate": 0.96
+    },
+    "slot_variants": {
+      "SLOT_1_DEDICATION": {
+        "a-ta-i-*301-wa-ja": 4,
+        "ta-i-*123": 3,
+        "ja-ta-i-*301-u-ja": 1,
+        "*301-wa": 1,
+        "i-na-ta-i-*79-di-si-ka": 1,
+        "a-na-ti-*301-wa-ja": 1
+      },
+      "SLOT_2_TOPONYM": {
+        "ja-di-ki-tu": 1,
+        "tu-ru-sa": 1
+      },
+      "SLOT_3_THEONYM": {
+        "ja-sa-sa-ra-me": 3,
+        "ja-sa-sa-ra": 1,
+        "ja-sa-sa": 1,
+        "a-sa-sa-ra-me": 1,
+        "ja-sa-sa-ra-ma": 1,
+        "ri-qe-ti-a-sa-sa-ra-*325": 1,
+        "a-sa-sa-me": 1
+      },
+      "SLOT_4_VERB_OFFER": {
+        "u-na-ru-ka": 1,
+        "u-na-ka": 1,
+        "u-na-ka-na-si": 1
+      },
+      "SLOT_5_FORMULA_A": {
+        "i-pi-na-ma": 5
+      },
+      "SLOT_6_FORMULA_B": {
+        "si-ru-te": 3,
+        "si-ru": 2,
+        "si-ru-ma-ri-ta2": 1
+      }
+    },
+    "inscriptions": [
+      {
+        "doc_id": "IO Za 2",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 5,
+        "slots": [
+          "SLOT_1_DEDICATION",
+          "SLOT_2_TOPONYM",
+          "SLOT_3_THEONYM",
+          "SLOT_5_FORMULA_A",
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-wa-ja",
+          "ja-di-ki-tu",
+          "ja-sa-sa-ra[",
+          "i-pi-na-ma",
+          "si-ru-te"
+        ],
+        "all_words": [
+          "a-ta-i-*301-wa-ja",
+          "ja-di-ki-tu",
+          "ja-sa-sa-ra[",
+          "]si",
+          "i-pi-na-ma",
+          "si-ru-te",
+          "ta-na-ra-te-u-ti-nu",
+          "i-da["
+        ]
+      },
+      {
+        "doc_id": "KOZ a1",
+        "site": "Kophinas",
+        "doc_type": "stone_vessel",
+        "n_slots": 5,
+        "slots": [
+          "SLOT_1_DEDICATION",
+          "SLOT_2_TOPONYM",
+          "SLOT_4_VERB_OFFER",
+          "SLOT_5_FORMULA_A",
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-wa-ja",
+          "tu-ru-sa",
+          "u-na-ka-na-si",
+          "i-pi-na-ma",
+          "si-ru-te"
+        ],
+        "all_words": [
+          "a-ta-i-*301-wa-ja",
+          "tu-ru-sa",
+          "du-*314-re",
+          "i-da-a",
+          "u-na-ka-na-si",
+          "i-pi-na-ma",
+          "si-ru-te"
+        ]
+      },
+      {
+        "doc_id": "IO Za 15",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 2,
+        "slots": [
+          "SLOT_5_FORMULA_A",
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "]i-pi-na-ma",
+          "si-ru["
+        ],
+        "all_words": [
+          "]i-pi-na-ma",
+          "si-ru[",
+          "]te"
+        ]
+      },
+      {
+        "doc_id": "IO Za 16",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 2,
+        "slots": [
+          "SLOT_3_THEONYM",
+          "SLOT_4_VERB_OFFER"
+        ],
+        "matched_words": [
+          "ja-sa-sa-ra-me?",
+          "u-na-ru-ka["
+        ],
+        "all_words": [
+          "]*123",
+          "ja-sa-sa-ra-me?",
+          "u-na-ru-ka["
+        ]
+      },
+      {
+        "doc_id": "IO Za 6",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 2,
+        "slots": [
+          "SLOT_1_DEDICATION",
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "i-na-ta-i-zu-di-si-ka",
+          "ja-sa-sa-ra-me"
+        ],
+        "all_words": [
+          "ta-na-i-*301-u-ti-nu",
+          "i-na-ta-i-zu-di-si-ka",
+          "ja-sa-sa-ra-me"
+        ]
+      },
+      {
+        "doc_id": "IO Za 9",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 2,
+        "slots": [
+          "SLOT_4_VERB_OFFER",
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "u?-na-ka[",
+          "ja-sa-sa["
+        ],
+        "all_words": [
+          "u?-na-ka[",
+          "ja-sa-sa["
+        ]
+      },
+      {
+        "doc_id": "VRY Za 1",
+        "site": "Vrysinas",
+        "doc_type": "stone_vessel",
+        "n_slots": 2,
+        "slots": [
+          "SLOT_5_FORMULA_A",
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "]i-pi-na-ma",
+          "si-ru-te"
+        ],
+        "all_words": [
+          "]i-pi-na-ma",
+          "si-ru-te"
+        ]
+      },
+      {
+        "doc_id": "AP Za 1",
+        "site": "Apodoulou",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "ja-ta-i-*301-u-ja"
+        ],
+        "all_words": [
+          "ja-ta-i-*301-u-ja"
+        ]
+      },
+      {
+        "doc_id": "AP Za 2",
+        "site": "Apodoulou",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_5_FORMULA_A"
+        ],
+        "matched_words": [
+          "i-pi-na-ma["
+        ],
+        "all_words": [
+          "]na-si",
+          "i-pi-na-ma[",
+          "]i-ku-pa3-na-tu-na-te[",
+          "]pi-mi-na-te",
+          "i-na-ja-re-ta[",
+          "]qa"
+        ]
+      },
+      {
+        "doc_id": "HT 39",
+        "site": "Haghia Triada",
+        "doc_type": "tablet",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "ta-i-*123"
+        ],
+        "all_words": [
+          "ta-i-*123",
+          "ku-re-ju",
+          "ku",
+          "sa-ma-ti",
+          "ku-re?",
+          "ku-ro"
+        ]
+      },
+      {
+        "doc_id": "HT 55a",
+        "site": "Haghia Triada",
+        "doc_type": "tablet",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "si-ru"
+        ],
+        "all_words": [
+          "ki-ro",
+          "ma-re",
+          "si-ru",
+          "ne",
+          "tu"
+        ]
+      },
+      {
+        "doc_id": "HT 90",
+        "site": "Haghia Triada",
+        "doc_type": "tablet",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "si-ru-ma-ri-ta2"
+        ],
+        "all_words": [
+          "i-ku-ri-na",
+          "sa-ra2",
+          "si-ru-ma-ri-ta2"
+        ]
+      },
+      {
+        "doc_id": "HT 9a",
+        "site": "Haghia Triada",
+        "doc_type": "tablet",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "ta-i-*123"
+        ],
+        "all_words": [
+          "sa-ro",
+          "pa-de",
+          "A306-tu",
+          "di-na-u",
+          "qe-pu",
+          "A324-di-ra",
+          "ta-i-*123",
+          "a-ru-ku-ro"
+        ]
+      },
+      {
+        "doc_id": "HT 9b",
+        "site": "Haghia Triada",
+        "doc_type": "tablet",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "ta-i-*123"
+        ],
+        "all_words": [
+          "wa-ja-pi-[?]",
+          "ka-A305",
+          "pa-de",
+          "a-si",
+          "A306-tu",
+          "A324-di-ra",
+          "qe-pu",
+          "ta-i-*123",
+          "di-na-u",
+          "ku-ro"
+        ]
+      },
+      {
+        "doc_id": "IO Za 3",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-wa-ja"
+        ],
+        "all_words": [
+          "a-ta-i-*301-wa-ja",
+          "au["
+        ]
+      },
+      {
+        "doc_id": "IO Za 4",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "]*301-wa["
+        ],
+        "all_words": [
+          "]*301-wa["
+        ]
+      },
+      {
+        "doc_id": "IO Za 7",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-wa-ja"
+        ],
+        "all_words": [
+          "a-ta-i-*301-wa-ja",
+          "ja-ti-*321["
+        ]
+      },
+      {
+        "doc_id": "IO Za 8",
+        "site": "Iouktas",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "]a-na-ti-*301-wa-ja["
+        ],
+        "all_words": [
+          "]a-na-ti-*301-wa-ja["
+        ]
+      },
+      {
+        "doc_id": "IO Zb 10",
+        "site": "Iouktas",
+        "doc_type": "clay_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "]a-sa-sa-ra-me"
+        ],
+        "all_words": [
+          "]a-sa-sa-ra-me"
+        ]
+      },
+      {
+        "doc_id": "KN Za 10",
+        "site": "Knossos",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "ja-sa-sa-ra-ma"
+        ],
+        "all_words": [
+          "]ta-nu-mu-ti",
+          "ja-sa-sa-ra-ma",
+          "da-wa[",
+          "]du-wa-to",
+          "i-ja["
+        ]
+      },
+      {
+        "doc_id": "PL Zf 1",
+        "site": "Platanos",
+        "doc_type": "metal_object",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "ja-sa-sa-ra-me"
+        ],
+        "all_words": [
+          "]ta",
+          "wi-te-ja-mu",
+          "u-qe-ti",
+          "ja-sa-sa-ra-me",
+          "ta-nu-ni-ki-na",
+          "ni-nu-ni",
+          "]i["
+        ]
+      },
+      {
+        "doc_id": "POZ c1",
+        "site": "Poros Herakleiou",
+        "doc_type": "inked_inscription",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "ri-qe-ti-a-sa-sa-ra-*325"
+        ],
+        "all_words": [
+          "ri-qe-ti-a-sa-sa-ra-*325"
+        ]
+      },
+      {
+        "doc_id": "PR Za 1",
+        "site": "Prassa",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "a-sa-sa-*802-me"
+        ],
+        "all_words": [
+          "ta-na-su-te[",
+          "]ke",
+          "se-to-i-ja",
+          "a-sa-sa-*802-me"
+        ]
+      }
+    ]
+  }
+}

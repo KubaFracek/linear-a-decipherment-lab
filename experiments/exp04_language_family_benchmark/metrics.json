@@ -1,0 +1,628 @@
+{
+  "seed": 20261213,
+  "split": "explore_only",
+  "linear_a_vowel_pct": {
+    "a": 39.4,
+    "e": 13.3,
+    "i": 26.0,
+    "o": 3.1,
+    "u": 18.1
+  },
+  "linear_a_aiu_pct": 83.5,
+  "linear_a_n_skeletons_3_4": 167,
+  "shared_exact_la_lb_words_ge3": [
+    "a-da-ro",
+    "da-ma-te",
+    "i-ja-te",
+    "i-ta-ja",
+    "ki-da-ro",
+    "ma-te-re",
+    "pa-i-to",
+    "se-to-i-ja"
+  ],
+  "n_shared_exact_la_lb_len2": 21,
+  "typology_distance": [
+    {
+      "language": "Etruscan",
+      "family": "Tyrsenian",
+      "n_words": 5735,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 35.0,
+        "e": 21.0,
+        "i": 28.0,
+        "o": 1.5,
+        "u": 14.5
+      },
+      "aiu_pct": 77.4,
+      "o_pct": 1.5,
+      "jsd_vowel_vs_la": 0.011,
+      "jsd_onset_vs_la": 0.0924
+    },
+    {
+      "language": "Finnish",
+      "family": "Uralic (Control)",
+      "n_words": 1087,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 41.0,
+        "e": 13.2,
+        "i": 20.5,
+        "o": 10.4,
+        "u": 14.9
+      },
+      "aiu_pct": 76.4,
+      "o_pct": 10.4,
+      "jsd_vowel_vs_la": 0.0185,
+      "jsd_onset_vs_la": 0.0527
+    },
+    {
+      "language": "Hittite",
+      "family": "Anatolian",
+      "n_words": 236,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 44.8,
+        "e": 11.6,
+        "i": 20.2,
+        "o": 0.0,
+        "u": 23.4
+      },
+      "aiu_pct": 88.4,
+      "o_pct": 0.0,
+      "jsd_vowel_vs_la": 0.0224,
+      "jsd_onset_vs_la": 0.0667
+    },
+    {
+      "language": "Basque",
+      "family": "Isolate (Control)",
+      "n_words": 1179,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 32.5,
+        "e": 19.3,
+        "i": 19.7,
+        "o": 11.5,
+        "u": 17.0
+      },
+      "aiu_pct": 69.3,
+      "o_pct": 11.5,
+      "jsd_vowel_vs_la": 0.0277,
+      "jsd_onset_vs_la": 0.1057
+    },
+    {
+      "language": "Turkish",
+      "family": "Turkic (Control)",
+      "n_words": 1096,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 37.4,
+        "e": 25.3,
+        "i": 12.5,
+        "o": 8.4,
+        "u": 16.4
+      },
+      "aiu_pct": 66.3,
+      "o_pct": 8.4,
+      "jsd_vowel_vs_la": 0.0405,
+      "jsd_onset_vs_la": 0.0471
+    },
+    {
+      "language": "Georgian",
+      "family": "Kartvelian (Control)",
+      "n_words": 1108,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 34.7,
+        "e": 20.1,
+        "i": 30.1,
+        "o": 9.6,
+        "u": 5.6
+      },
+      "aiu_pct": 70.4,
+      "o_pct": 9.6,
+      "jsd_vowel_vs_la": 0.0447,
+      "jsd_onset_vs_la": 0.0609
+    },
+    {
+      "language": "Hebrew",
+      "family": "NW Semitic",
+      "n_words": 988,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 49.4,
+        "e": 20.6,
+        "i": 17.4,
+        "o": 8.3,
+        "u": 4.3
+      },
+      "aiu_pct": 71.1,
+      "o_pct": 8.3,
+      "jsd_vowel_vs_la": 0.0574,
+      "jsd_onset_vs_la": 0.0549
+    },
+    {
+      "language": "Japanese",
+      "family": "Japonic (Control)",
+      "n_words": 1002,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 25.1,
+        "e": 8.8,
+        "i": 21.3,
+        "o": 18.0,
+        "u": 26.7
+      },
+      "aiu_pct": 73.1,
+      "o_pct": 18.0,
+      "jsd_vowel_vs_la": 0.0643,
+      "jsd_onset_vs_la": 0.0366
+    },
+    {
+      "language": "Latin",
+      "family": "Italic (Control)",
+      "n_words": 171,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 19.9,
+        "e": 32.3,
+        "i": 17.6,
+        "o": 9.4,
+        "u": 20.8
+      },
+      "aiu_pct": 58.3,
+      "o_pct": 9.4,
+      "jsd_vowel_vs_la": 0.0714,
+      "jsd_onset_vs_la": 0.0705
+    },
+    {
+      "language": "Luwian_Cuneiform",
+      "family": "Anatolian",
+      "n_words": 25,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 59.6,
+        "e": 1.0,
+        "i": 18.2,
+        "o": 0.0,
+        "u": 21.2
+      },
+      "aiu_pct": 99.0,
+      "o_pct": 0.0,
+      "jsd_vowel_vs_la": 0.0819,
+      "jsd_onset_vs_la": 0.1793
+    },
+    {
+      "language": "Mycenaean_LinearB",
+      "family": "Hellenic",
+      "n_words": 2382,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 29.4,
+        "e": 20.5,
+        "i": 15.4,
+        "o": 26.3,
+        "u": 8.4
+      },
+      "aiu_pct": 53.2,
+      "o_pct": 26.3,
+      "jsd_vowel_vs_la": 0.1092,
+      "jsd_onset_vs_la": 0.0469
+    },
+    {
+      "language": "Modern_Greek",
+      "family": "Hellenic (Control)",
+      "n_words": 1023,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 24.9,
+        "e": 15.1,
+        "i": 25.2,
+        "o": 31.5,
+        "u": 3.3
+      },
+      "aiu_pct": 53.4,
+      "o_pct": 31.5,
+      "jsd_vowel_vs_la": 0.1504,
+      "jsd_onset_vs_la": 0.0976
+    },
+    {
+      "language": "Ancient_Greek",
+      "family": "Hellenic",
+      "n_words": 170,
+      "has_vowels": true,
+      "vowel_pct": {
+        "a": 23.1,
+        "e": 22.0,
+        "i": 13.7,
+        "o": 37.4,
+        "u": 3.8
+      },
+      "aiu_pct": 40.7,
+      "o_pct": 37.4,
+      "jsd_vowel_vs_la": 0.1963,
+      "jsd_onset_vs_la": 0.0794
+    },
+    {
+      "language": "Ugaritic",
+      "family": "NW Semitic",
+      "n_words": 5580,
+      "has_vowels": false,
+      "vowel_pct": null,
+      "aiu_pct": null,
+      "o_pct": null,
+      "jsd_vowel_vs_la": null,
+      "jsd_onset_vs_la": 0.0215
+    },
+    {
+      "language": "Hurrian_Ugarit",
+      "family": "Hurro-Urartian",
+      "n_words": 237,
+      "has_vowels": false,
+      "vowel_pct": null,
+      "aiu_pct": null,
+      "o_pct": null,
+      "jsd_vowel_vs_la": null,
+      "jsd_onset_vs_la": 0.0275
+    }
+  ],
+  "lexical_calibration_controls": [
+    {
+      "pair": "Ancient_Greek <-> Modern_Greek",
+      "expected": "POSITIVE (Hellenic diachronic)",
+      "n_a": 82,
+      "n_b": 308,
+      "obs_jaccard": 0.14704,
+      "null_mean": 0.06607,
+      "null_std": 0.01272,
+      "z": 6.36,
+      "p": 0.004
+    },
+    {
+      "pair": "Ugaritic <-> Hebrew",
+      "expected": "POSITIVE (NW Semitic sisters)",
+      "n_a": 1201,
+      "n_b": 265,
+      "obs_jaccard": 0.08634,
+      "null_mean": 0.04982,
+      "null_std": 0.00923,
+      "z": 3.95,
+      "p": 0.004
+    },
+    {
+      "pair": "Mycenaean_LinearB <-> Ancient_Greek",
+      "expected": "POSITIVE (Mycenaean -> Ancient Greek)",
+      "n_a": 669,
+      "n_b": 82,
+      "obs_jaccard": 0.04707,
+      "null_mean": 0.03362,
+      "null_std": 0.00929,
+      "z": 1.45,
+      "p": 0.0876
+    },
+    {
+      "pair": "Ancient_Greek <-> Latin",
+      "expected": "POSITIVE (Indo-European)",
+      "n_a": 82,
+      "n_b": 87,
+      "obs_jaccard": 0.0974,
+      "null_mean": 0.06473,
+      "null_std": 0.01486,
+      "z": 2.2,
+      "p": 0.0159
+    },
+    {
+      "pair": "Basque <-> Turkish",
+      "expected": "NEGATIVE (Unrelated control)",
+      "n_a": 315,
+      "n_b": 315,
+      "obs_jaccard": 0.14511,
+      "null_mean": 0.07582,
+      "null_std": 0.01024,
+      "z": 6.76,
+      "p": 0.004
+    },
+    {
+      "pair": "Finnish <-> Hebrew",
+      "expected": "NEGATIVE (Unrelated control)",
+      "n_a": 295,
+      "n_b": 265,
+      "obs_jaccard": 0.1392,
+      "null_mean": 0.08122,
+      "null_std": 0.01122,
+      "z": 5.17,
+      "p": 0.004
+    },
+    {
+      "pair": "Etruscan <-> Japanese",
+      "expected": "NEGATIVE (Unrelated control)",
+      "n_a": 689,
+      "n_b": 251,
+      "obs_jaccard": 0.1001,
+      "null_mean": 0.06241,
+      "null_std": 0.00991,
+      "z": 3.81,
+      "p": 0.004
+    },
+    {
+      "pair": "Georgian <-> Japanese",
+      "expected": "NEGATIVE (Unrelated control)",
+      "n_a": 265,
+      "n_b": 251,
+      "obs_jaccard": 0.15174,
+      "null_mean": 0.08768,
+      "null_std": 0.011,
+      "z": 5.82,
+      "p": 0.004
+    },
+    {
+      "pair": "Ancient_Greek <-> Japanese",
+      "expected": "NEGATIVE (Unrelated control)",
+      "n_a": 82,
+      "n_b": 251,
+      "obs_jaccard": 0.08473,
+      "null_mean": 0.05381,
+      "null_std": 0.01101,
+      "z": 2.81,
+      "p": 0.008
+    }
+  ],
+  "max_negative_control_z": 6.76,
+  "zero_fp_z_threshold": 7.26,
+  "linear_a_lexical_benchmark": [
+    {
+      "language": "Modern_Greek",
+      "family": "Hellenic (Control)",
+      "n_a": 167,
+      "n_b": 308,
+      "obs_jaccard": 0.13843,
+      "null_mean": 0.07648,
+      "null_std": 0.01089,
+      "z": 5.69,
+      "p": 0.004
+    },
+    {
+      "language": "Basque",
+      "family": "Isolate (Control)",
+      "n_a": 167,
+      "n_b": 315,
+      "obs_jaccard": 0.12207,
+      "null_mean": 0.07387,
+      "null_std": 0.01109,
+      "z": 4.35,
+      "p": 0.004
+    },
+    {
+      "language": "Japanese",
+      "family": "Japonic (Control)",
+      "n_a": 167,
+      "n_b": 251,
+      "obs_jaccard": 0.13573,
+      "null_mean": 0.0878,
+      "null_std": 0.01166,
+      "z": 4.11,
+      "p": 0.004
+    },
+    {
+      "language": "Hebrew",
+      "family": "NW Semitic",
+      "n_a": 167,
+      "n_b": 265,
+      "obs_jaccard": 0.13317,
+      "null_mean": 0.08565,
+      "null_std": 0.01216,
+      "z": 3.91,
+      "p": 0.004
+    },
+    {
+      "language": "Georgian",
+      "family": "Kartvelian (Control)",
+      "n_a": 167,
+      "n_b": 265,
+      "obs_jaccard": 0.11014,
+      "null_mean": 0.06833,
+      "null_std": 0.01134,
+      "z": 3.69,
+      "p": 0.004
+    },
+    {
+      "language": "Finnish",
+      "family": "Uralic (Control)",
+      "n_a": 167,
+      "n_b": 295,
+      "obs_jaccard": 0.12688,
+      "null_mean": 0.08679,
+      "null_std": 0.01197,
+      "z": 3.35,
+      "p": 0.004
+    },
+    {
+      "language": "Mycenaean_LinearB",
+      "family": "Hellenic",
+      "n_a": 167,
+      "n_b": 669,
+      "obs_jaccard": 0.10213,
+      "null_mean": 0.06718,
+      "null_std": 0.01082,
+      "z": 3.23,
+      "p": 0.004
+    },
+    {
+      "language": "Etruscan",
+      "family": "Tyrsenian",
+      "n_a": 167,
+      "n_b": 689,
+      "obs_jaccard": 0.08915,
+      "null_mean": 0.05534,
+      "null_std": 0.01046,
+      "z": 3.23,
+      "p": 0.004
+    },
+    {
+      "language": "Latin",
+      "family": "Italic (Control)",
+      "n_a": 167,
+      "n_b": 87,
+      "obs_jaccard": 0.08547,
+      "null_mean": 0.05194,
+      "null_std": 0.01094,
+      "z": 3.06,
+      "p": 0.004
+    },
+    {
+      "language": "Turkish",
+      "family": "Turkic (Control)",
+      "n_a": 167,
+      "n_b": 315,
+      "obs_jaccard": 0.11733,
+      "null_mean": 0.08463,
+      "null_std": 0.01094,
+      "z": 2.99,
+      "p": 0.008
+    },
+    {
+      "language": "Hurrian_Ugarit",
+      "family": "Hurro-Urartian",
+      "n_a": 167,
+      "n_b": 135,
+      "obs_jaccard": 0.12687,
+      "null_mean": 0.0889,
+      "null_std": 0.01415,
+      "z": 2.68,
+      "p": 0.012
+    },
+    {
+      "language": "Ancient_Greek",
+      "family": "Hellenic",
+      "n_a": 167,
+      "n_b": 82,
+      "obs_jaccard": 0.08261,
+      "null_mean": 0.05895,
+      "null_std": 0.01267,
+      "z": 1.87,
+      "p": 0.0558
+    },
+    {
+      "language": "Ugaritic",
+      "family": "NW Semitic",
+      "n_a": 167,
+      "n_b": 1201,
+      "obs_jaccard": 0.06796,
+      "null_mean": 0.04811,
+      "null_std": 0.01106,
+      "z": 1.79,
+      "p": 0.0518
+    },
+    {
+      "language": "Hittite",
+      "family": "Anatolian",
+      "n_a": 167,
+      "n_b": 63,
+      "obs_jaccard": 0.05023,
+      "null_mean": 0.04349,
+      "null_std": 0.01051,
+      "z": 0.64,
+      "p": 0.2988
+    },
+    {
+      "language": "Luwian_Cuneiform",
+      "family": "Anatolian",
+      "n_a": 167,
+      "n_b": 13,
+      "obs_jaccard": 0.0,
+      "null_mean": 0.0,
+      "null_std": 0.0,
+      "z": 0.0,
+      "p": 1.0
+    }
+  ],
+  "n_candidates_passing_zero_fp": 0,
+  "cv_4gram_jaccard_controls": [
+    {
+      "pair": "Ancient_Greek <-> Modern_Greek",
+      "tag": "POS: Hellenic",
+      "j4_mean": 0.0777,
+      "j4_std": 0.0108
+    },
+    {
+      "pair": "Basque <-> Turkish",
+      "tag": "NEG: Unrelated",
+      "j4_mean": 0.0487,
+      "j4_std": 0.0094
+    },
+    {
+      "pair": "Georgian <-> Japanese",
+      "tag": "NEG: Unrelated",
+      "j4_mean": 0.038,
+      "j4_std": 0.0081
+    },
+    {
+      "pair": "Finnish <-> Hebrew",
+      "tag": "NEG: Unrelated",
+      "j4_mean": 0.0263,
+      "j4_std": 0.0072
+    }
+  ],
+  "cv_4gram_jaccard_linear_a": [
+    {
+      "language": "Mycenaean_LinearB",
+      "j4_mean": 0.0705,
+      "j4_std": 0.0097
+    },
+    {
+      "language": "Hittite",
+      "j4_mean": 0.0503,
+      "j4_std": 0.0071
+    },
+    {
+      "language": "Japanese",
+      "j4_mean": 0.0501,
+      "j4_std": 0.0099
+    },
+    {
+      "language": "Latin",
+      "j4_mean": 0.0428,
+      "j4_std": 0.0075
+    },
+    {
+      "language": "Basque",
+      "j4_mean": 0.0426,
+      "j4_std": 0.0086
+    },
+    {
+      "language": "Etruscan",
+      "j4_mean": 0.0424,
+      "j4_std": 0.0092
+    },
+    {
+      "language": "Hebrew",
+      "j4_mean": 0.0396,
+      "j4_std": 0.0086
+    },
+    {
+      "language": "Modern_Greek",
+      "j4_mean": 0.0362,
+      "j4_std": 0.0074
+    },
+    {
+      "language": "Finnish",
+      "j4_mean": 0.0357,
+      "j4_std": 0.0076
+    },
+    {
+      "language": "Georgian",
+      "j4_mean": 0.0354,
+      "j4_std": 0.0074
+    },
+    {
+      "language": "Turkish",
+      "j4_mean": 0.0344,
+      "j4_std": 0.0074
+    },
+    {
+      "language": "Ancient_Greek",
+      "j4_mean": 0.0163,
+      "j4_std": 0.0043
+    }
+  ]
+}

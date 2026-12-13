@@ -1,0 +1,614 @@
+{
+  "seed": 20261213,
+  "split": "explore_only",
+  "n_explore_words": 1224,
+  "n_explore_intact_ge2": 881,
+  "n_unique_intact_ge2": 596,
+  "n_standard_ab_bigrams": 1554,
+  "n_hamming1_minimal_pairs": 825,
+  "n_permutations": 1000,
+  "glide_bridge_linear_a": {
+    "j_tot": 92,
+    "j_prev_i": 23,
+    "p_i_given_j": 0.25,
+    "p_base_i": 0.26383526383526384,
+    "lift_ij": 0.947560975609756,
+    "w_tot": 18,
+    "w_prev_u": 7,
+    "p_u_given_w": 0.3888888888888889,
+    "p_base_u": 0.18082368082368083,
+    "lift_uw": 2.150652431791222,
+    "combined_glide_score": 0.09711497211497211
+  },
+  "glide_bridge_linear_b_benchmark": {
+    "j_tot": 606,
+    "j_prev_i": 402,
+    "p_i_given_j": 0.6633663366336634,
+    "p_base_i": 0.1897918731417245,
+    "lift_ij": 3.49523046299408,
+    "w_tot": 530,
+    "w_prev_u": 77,
+    "p_u_given_w": 0.14528301886792452,
+    "p_base_u": 0.09217046580773043,
+    "lift_uw": 1.576242645567052,
+    "combined_glide_score": 0.2633435082760665
+  },
+  "vowel_initial_linear_a": {
+    "v_init": 144,
+    "v_tot": 221,
+    "v_init_rate": 0.6515837104072398,
+    "cv_init": 673,
+    "cv_tot": 2074,
+    "cv_init_rate": 0.3244937319189971,
+    "v_over_cv_lift": 2.008000914390216,
+    "v_minus_cv": 0.3270899784882427,
+    "per_vowel": {
+      "a": {
+        "init": 80,
+        "tot": 88,
+        "rate": 0.9091
+      },
+      "e": {
+        "init": 2,
+        "tot": 8,
+        "rate": 0.25
+      },
+      "i": {
+        "init": 37,
+        "tot": 76,
+        "rate": 0.4868
+      },
+      "o": {
+        "init": 1,
+        "tot": 7,
+        "rate": 0.1429
+      },
+      "u": {
+        "init": 24,
+        "tot": 42,
+        "rate": 0.5714
+      }
+    }
+  },
+  "vowel_initial_linear_b_benchmark": {
+    "v_init": 781,
+    "v_tot": 1270,
+    "v_init_rate": 0.6149606299212599,
+    "cv_init": 1639,
+    "cv_tot": 7204,
+    "cv_init_rate": 0.22751249305941143,
+    "v_over_cv_lift": 2.702975215346404,
+    "v_minus_cv": 0.3874481368618484,
+    "per_vowel": {
+      "a": {
+        "init": 412,
+        "tot": 446,
+        "rate": 0.9238
+      },
+      "e": {
+        "init": 192,
+        "tot": 267,
+        "rate": 0.7191
+      },
+      "i": {
+        "init": 53,
+        "tot": 143,
+        "rate": 0.3706
+      },
+      "o": {
+        "init": 105,
+        "tot": 170,
+        "rate": 0.6176
+      },
+      "u": {
+        "init": 19,
+        "tot": 244,
+        "rate": 0.0779
+      }
+    }
+  },
+  "kober_minimal_pairs_linear_a": {
+    "n_pairs": 825,
+    "same_c_rate": 0.09212121212121212,
+    "same_v_rate": 0.25212121212121213,
+    "same_c_or_v_rate": 0.34424242424242424,
+    "final_n": 416,
+    "final_same_c_rate": 0.10576923076923077,
+    "final_same_v_rate": 0.2403846153846154,
+    "initial_n": 389,
+    "initial_same_c_rate": 0.07197943444730077,
+    "initial_same_v_rate": 0.2699228791773779,
+    "medial_n": 20,
+    "medial_same_c_rate": 0.2,
+    "medial_same_v_rate": 0.15
+  },
+  "permutation_tests": {
+    "glide_i_before_j": {
+      "obs": -0.0138,
+      "null_mean": -0.0003,
+      "null_std": 0.0763,
+      "z": -0.18,
+      "p": 0.55345
+    },
+    "glide_u_before_w": {
+      "obs": 0.2081,
+      "null_mean": 0.0044,
+      "null_std": 0.0886,
+      "z": 2.3,
+      "p": 0.02098
+    },
+    "glide_combined": {
+      "obs": 0.0971,
+      "null_mean": 0.002,
+      "null_std": 0.0588,
+      "z": 1.62,
+      "p": 0.05994
+    },
+    "pure_vowel_initial_enrichment": {
+      "obs": 0.3271,
+      "null_mean": -0.0025,
+      "null_std": 0.1279,
+      "z": 2.58,
+      "p": 0.00899
+    },
+    "kober_all_same_consonant": {
+      "obs": 0.0921,
+      "null_mean": 0.0635,
+      "null_std": 0.0089,
+      "z": 3.21,
+      "p": 0.003
+    },
+    "kober_all_same_vowel": {
+      "obs": 0.2521,
+      "null_mean": 0.1982,
+      "null_std": 0.016,
+      "z": 3.37,
+      "p": 0.002
+    },
+    "kober_final_same_consonant": {
+      "obs": 0.1058,
+      "null_mean": 0.0636,
+      "null_std": 0.0117,
+      "z": 3.59,
+      "p": 0.001
+    }
+  },
+  "vowel_distribution": {
+    "linear_a_explore": {
+      "a": 0.391,
+      "i": 0.2507,
+      "u": 0.1843,
+      "e": 0.1268,
+      "o": 0.0472
+    },
+    "linear_b_mycenaean": {
+      "a": 0.295,
+      "i": 0.1532,
+      "u": 0.0835,
+      "e": 0.2053,
+      "o": 0.2629
+    },
+    "la_aiu_share": 0.826,
+    "lb_aiu_share": 0.5317,
+    "la_o_to_u_ratio": 0.256,
+    "lb_o_to_u_ratio": 3.147
+  },
+  "consonant_series_comparison": [
+    {
+      "series": "V",
+      "la_count": 296,
+      "la_pct": 10.51,
+      "lb_count": 1270,
+      "lb_pct": 14.99,
+      "ratio_la_to_lb": 0.7
+    },
+    {
+      "series": "d",
+      "la_count": 286,
+      "la_pct": 10.16,
+      "lb_count": 432,
+      "lb_pct": 5.1,
+      "ratio_la_to_lb": 1.99
+    },
+    {
+      "series": "j",
+      "la_count": 152,
+      "la_pct": 5.4,
+      "lb_count": 625,
+      "lb_pct": 7.38,
+      "ratio_la_to_lb": 0.73
+    },
+    {
+      "series": "k",
+      "la_count": 339,
+      "la_pct": 12.04,
+      "lb_count": 914,
+      "lb_pct": 10.79,
+      "ratio_la_to_lb": 1.12
+    },
+    {
+      "series": "m",
+      "la_count": 178,
+      "la_pct": 6.32,
+      "lb_count": 473,
+      "lb_pct": 5.58,
+      "ratio_la_to_lb": 1.13
+    },
+    {
+      "series": "n",
+      "la_count": 263,
+      "la_pct": 9.34,
+      "lb_count": 576,
+      "lb_pct": 6.8,
+      "ratio_la_to_lb": 1.37
+    },
+    {
+      "series": "p",
+      "la_count": 131,
+      "la_pct": 4.65,
+      "lb_count": 569,
+      "lb_pct": 6.71,
+      "ratio_la_to_lb": 0.69
+    },
+    {
+      "series": "q",
+      "la_count": 91,
+      "la_pct": 3.23,
+      "lb_count": 235,
+      "lb_pct": 2.77,
+      "ratio_la_to_lb": 1.17
+    },
+    {
+      "series": "r",
+      "la_count": 408,
+      "la_pct": 14.49,
+      "lb_count": 1157,
+      "lb_pct": 13.65,
+      "ratio_la_to_lb": 1.06
+    },
+    {
+      "series": "s",
+      "la_count": 276,
+      "la_pct": 9.8,
+      "lb_count": 471,
+      "lb_pct": 5.56,
+      "ratio_la_to_lb": 1.76
+    },
+    {
+      "series": "t",
+      "la_count": 332,
+      "la_pct": 11.79,
+      "lb_count": 1042,
+      "lb_pct": 12.3,
+      "ratio_la_to_lb": 0.96
+    },
+    {
+      "series": "w",
+      "la_count": 46,
+      "la_pct": 1.63,
+      "lb_count": 630,
+      "lb_pct": 7.43,
+      "ratio_la_to_lb": 0.22
+    },
+    {
+      "series": "z",
+      "la_count": 18,
+      "la_pct": 0.64,
+      "lb_count": 80,
+      "lb_pct": 0.94,
+      "ratio_la_to_lb": 0.68
+    }
+  ],
+  "top_signs_before_j": [
+    [
+      "pa",
+      9
+    ],
+    [
+      "a",
+      7
+    ],
+    [
+      "i",
+      7
+    ],
+    [
+      "wa",
+      7
+    ],
+    [
+      "ta",
+      6
+    ],
+    [
+      "se",
+      5
+    ],
+    [
+      "ru",
+      5
+    ],
+    [
+      "re",
+      4
+    ],
+    [
+      "ri",
+      4
+    ],
+    [
+      "ra",
+      3
+    ],
+    [
+      "di",
+      3
+    ],
+    [
+      "si",
+      3
+    ]
+  ],
+  "top_signs_before_w": [
+    [
+      "nu",
+      2
+    ],
+    [
+      "ru",
+      2
+    ],
+    [
+      "du",
+      2
+    ],
+    [
+      "ja",
+      2
+    ],
+    [
+      "pu",
+      1
+    ],
+    [
+      "ma",
+      1
+    ],
+    [
+      "re",
+      1
+    ],
+    [
+      "da",
+      1
+    ],
+    [
+      "ne",
+      1
+    ],
+    [
+      "a",
+      1
+    ],
+    [
+      "qa",
+      1
+    ],
+    [
+      "te",
+      1
+    ]
+  ],
+  "kober_examples_final_same_c": [
+    {
+      "w1": "a-je",
+      "w2": "a-ju",
+      "s1": "je",
+      "s2": "ju",
+      "shared_c": "j"
+    },
+    {
+      "w1": "a-ma",
+      "w2": "a-mi",
+      "s1": "ma",
+      "s2": "mi",
+      "shared_c": "m"
+    },
+    {
+      "w1": "a-ra",
+      "w2": "a-ri",
+      "s1": "ra",
+      "s2": "ri",
+      "shared_c": "r"
+    },
+    {
+      "w1": "a-ra",
+      "w2": "a-ru",
+      "s1": "ra",
+      "s2": "ru",
+      "shared_c": "r"
+    },
+    {
+      "w1": "a-ri",
+      "w2": "a-ru",
+      "s1": "ri",
+      "s2": "ru",
+      "shared_c": "r"
+    },
+    {
+      "w1": "a-se",
+      "w2": "a-si",
+      "s1": "se",
+      "s2": "si",
+      "shared_c": "s"
+    },
+    {
+      "w1": "da-ka",
+      "w2": "da-ki",
+      "s1": "ka",
+      "s2": "ki",
+      "shared_c": "k"
+    },
+    {
+      "w1": "da-ka",
+      "w2": "da-ku",
+      "s1": "ka",
+      "s2": "ku",
+      "shared_c": "k"
+    },
+    {
+      "w1": "da-ki",
+      "w2": "da-ku",
+      "s1": "ki",
+      "s2": "ku",
+      "shared_c": "k"
+    },
+    {
+      "w1": "da-ra",
+      "w2": "da-re",
+      "s1": "ra",
+      "s2": "re",
+      "shared_c": "r"
+    },
+    {
+      "w1": "du-ka",
+      "w2": "du-ki",
+      "s1": "ka",
+      "s2": "ki",
+      "shared_c": "k"
+    },
+    {
+      "w1": "du-ra",
+      "w2": "du-ri",
+      "s1": "ra",
+      "s2": "ri",
+      "shared_c": "r"
+    },
+    {
+      "w1": "ja-ra",
+      "w2": "ja-re",
+      "s1": "ra",
+      "s2": "re",
+      "shared_c": "r"
+    },
+    {
+      "w1": "ja-sa",
+      "w2": "ja-si",
+      "s1": "sa",
+      "s2": "si",
+      "shared_c": "s"
+    },
+    {
+      "w1": "ka-ki",
+      "w2": "ka-ku",
+      "s1": "ki",
+      "s2": "ku",
+      "shared_c": "k"
+    },
+    {
+      "w1": "ka-na",
+      "w2": "ka-ne",
+      "s1": "na",
+      "s2": "ne",
+      "shared_c": "n"
+    },
+    {
+      "w1": "ka-sa",
+      "w2": "ka-si",
+      "s1": "sa",
+      "s2": "si",
+      "shared_c": "s"
+    },
+    {
+      "w1": "ki-ra",
+      "w2": "ki-ro",
+      "s1": "ra",
+      "s2": "ro",
+      "shared_c": "r"
+    },
+    {
+      "w1": "ki-ra",
+      "w2": "ki-ru",
+      "s1": "ra",
+      "s2": "ru",
+      "shared_c": "r"
+    },
+    {
+      "w1": "ki-ro",
+      "w2": "ki-ru",
+      "s1": "ro",
+      "s2": "ru",
+      "shared_c": "r"
+    },
+    {
+      "w1": "ku-re",
+      "w2": "ku-ro",
+      "s1": "re",
+      "s2": "ro",
+      "shared_c": "r"
+    },
+    {
+      "w1": "ma-re",
+      "w2": "ma-ri",
+      "s1": "re",
+      "s2": "ri",
+      "shared_c": "r"
+    },
+    {
+      "w1": "ma-re",
+      "w2": "ma-ru",
+      "s1": "re",
+      "s2": "ru",
+      "shared_c": "r"
+    },
+    {
+      "w1": "ma-ri",
+      "w2": "ma-ru",
+      "s1": "ri",
+      "s2": "ru",
+      "shared_c": "r"
+    },
+    {
+      "w1": "mi-ta",
+      "w2": "mi-ti",
+      "s1": "ta",
+      "s2": "ti",
+      "shared_c": "t"
+    },
+    {
+      "w1": "mi-ta",
+      "w2": "mi-tu",
+      "s1": "ta",
+      "s2": "tu",
+      "shared_c": "t"
+    },
+    {
+      "w1": "mi-ti",
+      "w2": "mi-tu",
+      "s1": "ti",
+      "s2": "tu",
+      "shared_c": "t"
+    },
+    {
+      "w1": "nu-re",
+      "w2": "nu-ro",
+      "s1": "re",
+      "s2": "ro",
+      "shared_c": "r"
+    },
+    {
+      "w1": "pa-ra",
+      "w2": "pa-re",
+      "s1": "ra",
+      "s2": "re",
+      "shared_c": "r"
+    },
+    {
+      "w1": "qe-ti",
+      "w2": "qe-tu",
+      "s1": "ti",
+      "s2": "tu",
+      "shared_c": "t"
+    }
+  ]
+}

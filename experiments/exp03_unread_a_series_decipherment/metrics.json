@@ -1,0 +1,1803 @@
+{
+  "seed": 20261213,
+  "split": "explore_only",
+  "calibration_loo": {
+    "n_known_ab_calibrated": 49,
+    "n_known_ab_with_ge2_kober_pairs": 48,
+    "v_vs_cv_all5_auroc": {
+      "obs": 0.6773,
+      "null_mean": 0.5048,
+      "z": 1.21,
+      "p": 0.1377
+    },
+    "v_vs_cv_core3_aiu_auroc": {
+      "obs": 0.9203,
+      "null_mean": 0.4909,
+      "z": 2.5,
+      "p": 0.004
+    },
+    "kober_consonant_top1": {
+      "obs": 0.0625,
+      "null_mean": 0.049,
+      "null_std": 0.0322,
+      "z": 0.42,
+      "p": 0.4152
+    },
+    "kober_consonant_top3": {
+      "obs": 0.375,
+      "null_mean": 0.1693,
+      "null_std": 0.0586,
+      "z": 3.51,
+      "p": 0.002
+    },
+    "kober_vowel_top1": {
+      "obs": 0.2708,
+      "null_mean": 0.1835,
+      "null_std": 0.0627,
+      "z": 1.39,
+      "p": 0.1078
+    },
+    "ppmi_neighbor_vowel_top1": {
+      "obs": 0.2653,
+      "null_mean": 0.196,
+      "null_std": 0.064,
+      "z": 1.08,
+      "p": 0.1637
+    }
+  },
+  "reference_thresholds": {
+    "cv_median_init_rate": 0.304,
+    "core3_v_min_init_rate": 0.4868
+  },
+  "unread_dossiers": [
+    {
+      "sign": "*56",
+      "explore_total": 41,
+      "explore_intact_ge2": 34,
+      "positional_pct": {
+        "init": 23.5,
+        "medial": 52.9,
+        "final": 23.5
+      },
+      "v_score": 0.236,
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 2,
+      "after_u_count": 17,
+      "top_left_neighbors": [
+        [
+          "ku",
+          14
+        ],
+        [
+          "<BOW>",
+          11
+        ],
+        [
+          "da",
+          2
+        ],
+        [
+          "a",
+          2
+        ],
+        [
+          "ra",
+          1
+        ],
+        [
+          "du",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "<EOW>",
+          10
+        ],
+        [
+          "nu",
+          9
+        ],
+        [
+          "ni",
+          5
+        ],
+        [
+          "na",
+          4
+        ],
+        [
+          "da",
+          1
+        ],
+        [
+          "re",
+          1
+        ]
+      ],
+      "kober_n_pairs": 15,
+      "kober_c_votes": {
+        "n": 7.5,
+        "k": 7.0,
+        "r": 4.0,
+        "t": 2.5,
+        "V": 1.5
+      },
+      "kober_v_votes": {
+        "u": 6.5,
+        "a": 5.5,
+        "i": 4.0,
+        "e": 2.0
+      },
+      "pred_consonant_candidates": [
+        "n",
+        "k",
+        "r"
+      ],
+      "pred_vowel_candidates": [
+        "u",
+        "a"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "su",
+          "cos": 0.269,
+          "c": "s",
+          "v": "u"
+        },
+        {
+          "sign": "ni",
+          "cos": 0.229,
+          "c": "n",
+          "v": "i"
+        },
+        {
+          "sign": "mi",
+          "cos": 0.189,
+          "c": "m",
+          "v": "i"
+        },
+        {
+          "sign": "a",
+          "cos": 0.18,
+          "c": "V",
+          "v": "a"
+        },
+        {
+          "sign": "ki",
+          "cos": 0.164,
+          "c": "k",
+          "v": "i"
+        }
+      ],
+      "kober_examples": [
+        "*56-ni ~ ku-ni (initial, ku)",
+        "*56-ni ~ ru-ni (initial, ru)",
+        "*56-ni ~ ti-ni (initial, ti)",
+        "da-*56 ~ da-i (final, i)",
+        "da-*56 ~ da-ka (final, ka)",
+        "da-*56 ~ da-ki (final, ki)",
+        "da-*56 ~ da-ku (final, ku)",
+        "da-*56 ~ da-me (final, me)"
+      ],
+      "top_words_explore": [
+        [
+          "ku-*56-nu",
+          9
+        ],
+        [
+          "*56-ni-na",
+          3
+        ],
+        [
+          "*56",
+          2
+        ],
+        [
+          "*56-ni",
+          2
+        ],
+        [
+          "ku-*56-na-tu",
+          2
+        ],
+        [
+          "ku-*56-*56",
+          2
+        ],
+        [
+          "i-ku-*56-na-tu-na-te",
+          1
+        ],
+        [
+          "*56-da-ku-se-ne",
+          1
+        ]
+      ],
+      "scholarly_note": "Proposed Linear B 'pa3' / Minoan /pa/ or /ba/ doublet (ku-*56-nu)"
+    },
+    {
+      "sign": "*301",
+      "explore_total": 23,
+      "explore_intact_ge2": 15,
+      "positional_pct": {
+        "init": 13.3,
+        "medial": 53.3,
+        "final": 33.3
+      },
+      "v_score": 0.147,
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "before_w_count": 6,
+      "before_j_count": 0,
+      "after_i_count": 8,
+      "after_u_count": 2,
+      "top_left_neighbors": [
+        [
+          "i",
+          6
+        ],
+        [
+          "<BOW>",
+          5
+        ],
+        [
+          "te",
+          2
+        ],
+        [
+          "*301",
+          2
+        ],
+        [
+          "*79",
+          1
+        ],
+        [
+          "du",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "<EOW>",
+          8
+        ],
+        [
+          "wa",
+          6
+        ],
+        [
+          "u",
+          2
+        ],
+        [
+          "*301",
+          2
+        ],
+        [
+          "se",
+          1
+        ],
+        [
+          "pi",
+          1
+        ]
+      ],
+      "kober_n_pairs": 6,
+      "kober_c_votes": {
+        "k": 3.0,
+        "t": 2.5,
+        "r": 1.5,
+        "V": 1.0
+      },
+      "kober_v_votes": {
+        "u": 13.0,
+        "e": 3.0,
+        "i": 2.0
+      },
+      "pred_consonant_candidates": [
+        "k",
+        "t",
+        "r"
+      ],
+      "pred_vowel_candidates": [
+        "u",
+        "e"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "ju",
+          "cos": 0.311,
+          "c": "j",
+          "v": "u"
+        },
+        {
+          "sign": "wa",
+          "cos": 0.289,
+          "c": "w",
+          "v": "a"
+        },
+        {
+          "sign": "ka",
+          "cos": 0.215,
+          "c": "k",
+          "v": "a"
+        },
+        {
+          "sign": "se",
+          "cos": 0.189,
+          "c": "s",
+          "v": "e"
+        },
+        {
+          "sign": "tu",
+          "cos": 0.187,
+          "c": "t",
+          "v": "u"
+        }
+      ],
+      "kober_examples": [
+        "*301-*301 ~ e-*301 (initial, e)",
+        "*301-*301 ~ te-*301 (initial, te)",
+        "te-*301 ~ te-ke (final, ke)",
+        "te-*301 ~ te-ki (final, ki)",
+        "te-*301 ~ te-ri (final, ri)",
+        "te-*301 ~ te-tu (final, tu)"
+      ],
+      "top_words_explore": [
+        [
+          "*301-*301",
+          4
+        ],
+        [
+          "a-ta-i-*301-wa-ja",
+          4
+        ],
+        [
+          "*301",
+          3
+        ],
+        [
+          "te-*301",
+          2
+        ],
+        [
+          "ja-ta-i-*301-u-ja",
+          1
+        ],
+        [
+          "*79-*301-se-de-qi-*118",
+          1
+        ],
+        [
+          "da-du-*301",
+          1
+        ],
+        [
+          "e-*301",
+          1
+        ]
+      ],
+      "scholarly_note": "Iconic Libation Formula sign (a-ta-i-*301-wa-ja / ja-ta-i-*301-u-ja); competes between u-vowel CV (before wa/u) vs o/wo/ju"
+    },
+    {
+      "sign": "*79",
+      "explore_total": 26,
+      "explore_intact_ge2": 23,
+      "positional_pct": {
+        "init": 47.8,
+        "medial": 39.1,
+        "final": 13.0
+      },
+      "v_score": 0.46,
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "before_w_count": 1,
+      "before_j_count": 1,
+      "after_i_count": 4,
+      "after_u_count": 6,
+      "top_left_neighbors": [
+        [
+          "<BOW>",
+          13
+        ],
+        [
+          "ku",
+          3
+        ],
+        [
+          "i",
+          3
+        ],
+        [
+          "si",
+          1
+        ],
+        [
+          "ma",
+          1
+        ],
+        [
+          "ru",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "<EOW>",
+          5
+        ],
+        [
+          "ni",
+          4
+        ],
+        [
+          "di",
+          4
+        ],
+        [
+          "na",
+          2
+        ],
+        [
+          "du",
+          2
+        ],
+        [
+          "ri",
+          2
+        ]
+      ],
+      "kober_n_pairs": 16,
+      "kober_c_votes": {
+        "r": 6.0,
+        "d": 4.0,
+        "t": 4.0,
+        "s": 3.5,
+        "k": 3.0
+      },
+      "kober_v_votes": {
+        "i": 8.5,
+        "a": 6.0,
+        "u": 6.0,
+        "e": 2.0
+      },
+      "pred_consonant_candidates": [
+        "r",
+        "d",
+        "t"
+      ],
+      "pred_vowel_candidates": [
+        "i",
+        "a"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "a",
+          "cos": 0.199,
+          "c": "V",
+          "v": "a"
+        },
+        {
+          "sign": "ma",
+          "cos": 0.185,
+          "c": "m",
+          "v": "a"
+        },
+        {
+          "sign": "wi",
+          "cos": 0.181,
+          "c": "w",
+          "v": "i"
+        },
+        {
+          "sign": "je",
+          "cos": 0.179,
+          "c": "j",
+          "v": "e"
+        },
+        {
+          "sign": "po",
+          "cos": 0.176,
+          "c": "p",
+          "v": "o"
+        }
+      ],
+      "kober_examples": [
+        "*79-du ~ a-du (initial, a)",
+        "*79-du ~ si-du (initial, si)",
+        "*79-du ~ su-du (initial, su)",
+        "*79-su ~ u-su (initial, u)",
+        "ma-*79 ~ ma-di (final, di)",
+        "ma-*79 ~ ma-re (final, re)",
+        "ma-*79 ~ ma-ri (final, ri)",
+        "ma-*79 ~ ma-ru (final, ru)"
+      ],
+      "top_words_explore": [
+        [
+          "*79-di-ra",
+          3
+        ],
+        [
+          "ku-*79-ni",
+          2
+        ],
+        [
+          "*79-du",
+          2
+        ],
+        [
+          "*79",
+          2
+        ],
+        [
+          "*79-*301-se-de-qi-*118",
+          1
+        ],
+        [
+          "za-si-*79",
+          1
+        ],
+        [
+          "*79-su",
+          1
+        ],
+        [
+          "*79-*22-di",
+          1
+        ]
+      ],
+      "scholarly_note": "Proposed Linear B 'zu' / Minoan sibilant or affricate + u/i"
+    },
+    {
+      "sign": "*118",
+      "explore_total": 17,
+      "explore_intact_ge2": 12,
+      "positional_pct": {
+        "init": 0.0,
+        "medial": 16.7,
+        "final": 83.3
+      },
+      "v_score": 0.036,
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 7,
+      "after_u_count": 0,
+      "top_left_neighbors": [
+        [
+          "si",
+          4
+        ],
+        [
+          "qa",
+          4
+        ],
+        [
+          "<BOW>",
+          2
+        ],
+        [
+          "mi",
+          1
+        ],
+        [
+          "qi",
+          1
+        ],
+        [
+          "ki",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "<EOW>",
+          13
+        ],
+        [
+          "ka",
+          1
+        ],
+        [
+          "sa",
+          1
+        ],
+        [
+          "ra",
+          1
+        ],
+        [
+          "mi",
+          1
+        ]
+      ],
+      "kober_n_pairs": 5,
+      "kober_c_votes": {
+        "r": 4.5,
+        "d": 1.5,
+        "n": 1.5
+      },
+      "kober_v_votes": {
+        "a": 2.0,
+        "u": 2.0,
+        "o": 1.0
+      },
+      "pred_consonant_candidates": [
+        "r",
+        "d",
+        "n"
+      ],
+      "pred_vowel_candidates": [
+        "a",
+        "u"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "tu",
+          "cos": 0.284,
+          "c": "t",
+          "v": "u"
+        },
+        {
+          "sign": "ne",
+          "cos": 0.245,
+          "c": "n",
+          "v": "e"
+        },
+        {
+          "sign": "da",
+          "cos": 0.197,
+          "c": "d",
+          "v": "a"
+        },
+        {
+          "sign": "ja",
+          "cos": 0.187,
+          "c": "j",
+          "v": "a"
+        },
+        {
+          "sign": "ru",
+          "cos": 0.183,
+          "c": "r",
+          "v": "u"
+        }
+      ],
+      "kober_examples": [
+        "ki-*118 ~ ki-da (final, da)",
+        "ki-*118 ~ ki-nu (final, nu)",
+        "ki-*118 ~ ki-ra (final, ra)",
+        "ki-*118 ~ ki-ro (final, ro)",
+        "ki-*118 ~ ki-ru (final, ru)"
+      ],
+      "top_words_explore": [
+        [
+          "da-si-*118",
+          4
+        ],
+        [
+          "i-qa-*118",
+          2
+        ],
+        [
+          "*118",
+          2
+        ],
+        [
+          "a-su-mi-*118",
+          1
+        ],
+        [
+          "*79-*301-se-de-qi-*118",
+          1
+        ],
+        [
+          "*118-ka",
+          1
+        ],
+        [
+          "ki-*118",
+          1
+        ],
+        [
+          "qa-*118-sa",
+          1
+        ]
+      ],
+      "scholarly_note": "Disputed weight/talent logogram vs syllabogram inside words (a-su-mi-*118)"
+    },
+    {
+      "sign": "*306",
+      "explore_total": 11,
+      "explore_intact_ge2": 10,
+      "positional_pct": {
+        "init": 80.0,
+        "medial": 0.0,
+        "final": 20.0
+      },
+      "v_score": 0.708,
+      "predicted_shape": "V_OR_PREFIX_HEAVY",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 0,
+      "after_u_count": 0,
+      "top_left_neighbors": [
+        [
+          "<BOW>",
+          9
+        ],
+        [
+          "*318",
+          1
+        ],
+        [
+          "na",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "tu",
+          5
+        ],
+        [
+          "ta",
+          2
+        ],
+        [
+          "<EOW>",
+          2
+        ],
+        [
+          "ki",
+          1
+        ],
+        [
+          "ti",
+          1
+        ]
+      ],
+      "kober_n_pairs": 7,
+      "kober_c_votes": {
+        "q": 2.0,
+        "d": 1.0,
+        "m": 1.0,
+        "r": 1.0,
+        "s": 1.0
+      },
+      "kober_v_votes": {
+        "i": 3.0,
+        "e": 3.0,
+        "a": 1.0
+      },
+      "pred_consonant_candidates": [
+        "q",
+        "d",
+        "m"
+      ],
+      "pred_vowel_candidates": [
+        "i",
+        "e"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "qi",
+          "cos": 0.274,
+          "c": "q",
+          "v": "i"
+        },
+        {
+          "sign": "je",
+          "cos": 0.143,
+          "c": "j",
+          "v": "e"
+        },
+        {
+          "sign": "qe",
+          "cos": 0.125,
+          "c": "q",
+          "v": "e"
+        },
+        {
+          "sign": "te",
+          "cos": 0.108,
+          "c": "t",
+          "v": "e"
+        },
+        {
+          "sign": "mi",
+          "cos": 0.104,
+          "c": "m",
+          "v": "i"
+        }
+      ],
+      "kober_examples": [
+        "*306-tu ~ da-tu (initial, da)",
+        "*306-tu ~ mi-tu (initial, mi)",
+        "*306-tu ~ qe-tu (initial, qe)",
+        "*306-tu ~ qi-tu (initial, qi)",
+        "*306-tu ~ re-tu (initial, re)",
+        "*306-tu ~ si-tu (initial, si)",
+        "*306-tu ~ te-tu (initial, te)"
+      ],
+      "top_words_explore": [
+        [
+          "*306-tu",
+          4
+        ],
+        [
+          "*306-ta-je",
+          2
+        ],
+        [
+          "*306-tu-ja",
+          1
+        ],
+        [
+          "*306-ki-ta2",
+          1
+        ],
+        [
+          "*306-ti-ka-a-re",
+          1
+        ],
+        [
+          "*318-*306",
+          1
+        ],
+        [
+          "qa-ku-re-na-*306",
+          1
+        ]
+      ],
+      "scholarly_note": "Unread Linear A-only syllabogram (no Linear B descendant)"
+    },
+    {
+      "sign": "*309",
+      "explore_total": 0,
+      "explore_intact_ge2": 0,
+      "positional_pct": {
+        "init": 0.0,
+        "medial": 0.0,
+        "final": 0.0
+      },
+      "v_score": 0.25,
+      "predicted_shape": "INSUFFICIENT_DATA",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 0,
+      "after_u_count": 0,
+      "top_left_neighbors": [],
+      "top_right_neighbors": [],
+      "kober_n_pairs": 0,
+      "kober_c_votes": {},
+      "kober_v_votes": {},
+      "pred_consonant_candidates": [],
+      "pred_vowel_candidates": [],
+      "ppmi_top_neighbors": [],
+      "kober_examples": [],
+      "top_words_explore": [],
+      "scholarly_note": ""
+    },
+    {
+      "sign": "*86",
+      "explore_total": 4,
+      "explore_intact_ge2": 2,
+      "positional_pct": {
+        "init": 50.0,
+        "medial": 0.0,
+        "final": 50.0
+      },
+      "v_score": 0.375,
+      "predicted_shape": "INSUFFICIENT_DATA",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 0,
+      "after_u_count": 0,
+      "top_left_neighbors": [
+        [
+          "<BOW>",
+          2
+        ],
+        [
+          "*188",
+          1
+        ],
+        [
+          "re",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "<EOW>",
+          2
+        ],
+        [
+          "si",
+          1
+        ]
+      ],
+      "kober_n_pairs": 1,
+      "kober_c_votes": {
+        "d": 1.5
+      },
+      "kober_v_votes": {
+        "u": 1.0
+      },
+      "pred_consonant_candidates": [
+        "d"
+      ],
+      "pred_vowel_candidates": [
+        "u"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "du",
+          "cos": 0.313,
+          "c": "d",
+          "v": "u"
+        },
+        {
+          "sign": "za",
+          "cos": 0.195,
+          "c": "z",
+          "v": "a"
+        },
+        {
+          "sign": "ju",
+          "cos": 0.129,
+          "c": "j",
+          "v": "u"
+        },
+        {
+          "sign": "wi",
+          "cos": 0.125,
+          "c": "w",
+          "v": "i"
+        },
+        {
+          "sign": "ke",
+          "cos": 0.12,
+          "c": "k",
+          "v": "e"
+        }
+      ],
+      "kober_examples": [
+        "*188-*86 ~ *188-du (final, du)"
+      ],
+      "top_words_explore": [
+        [
+          "*86",
+          1
+        ],
+        [
+          "*86-si-ni",
+          1
+        ],
+        [
+          "*188-*86",
+          1
+        ],
+        [
+          "re-*86",
+          1
+        ]
+      ],
+      "scholarly_note": ""
+    },
+    {
+      "sign": "*188",
+      "explore_total": 10,
+      "explore_intact_ge2": 9,
+      "positional_pct": {
+        "init": 77.8,
+        "medial": 0.0,
+        "final": 22.2
+      },
+      "v_score": 0.682,
+      "predicted_shape": "V_OR_PREFIX_HEAVY",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 0,
+      "after_u_count": 0,
+      "top_left_neighbors": [
+        [
+          "<BOW>",
+          8
+        ],
+        [
+          "pu2",
+          1
+        ],
+        [
+          "*56",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "du",
+          5
+        ],
+        [
+          "<EOW>",
+          3
+        ],
+        [
+          "*308",
+          1
+        ],
+        [
+          "*86",
+          1
+        ]
+      ],
+      "kober_n_pairs": 5,
+      "kober_c_votes": {
+        "V": 2.0,
+        "s": 2.0,
+        "n": 1.5
+      },
+      "kober_v_votes": {
+        "i": 3.0,
+        "a": 1.0,
+        "u": 1.0
+      },
+      "pred_consonant_candidates": [
+        "V",
+        "s",
+        "n"
+      ],
+      "pred_vowel_candidates": [
+        "i",
+        "a"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "re",
+          "cos": 0.336,
+          "c": "r",
+          "v": "e"
+        },
+        {
+          "sign": "i",
+          "cos": 0.181,
+          "c": "V",
+          "v": "i"
+        },
+        {
+          "sign": "na",
+          "cos": 0.148,
+          "c": "n",
+          "v": "a"
+        },
+        {
+          "sign": "a",
+          "cos": 0.125,
+          "c": "V",
+          "v": "a"
+        },
+        {
+          "sign": "nu",
+          "cos": 0.104,
+          "c": "n",
+          "v": "u"
+        }
+      ],
+      "kober_examples": [
+        "*188-*308 ~ i-*308 (initial, i)",
+        "*188-du ~ a-du (initial, a)",
+        "*188-du ~ si-du (initial, si)",
+        "*188-du ~ su-du (initial, su)",
+        "*56-*188 ~ *56-ni (final, ni)"
+      ],
+      "top_words_explore": [
+        [
+          "*188-du",
+          5
+        ],
+        [
+          "*188-*308",
+          1
+        ],
+        [
+          "*188",
+          1
+        ],
+        [
+          "*188-*86",
+          1
+        ],
+        [
+          "su-pu2-*188",
+          1
+        ],
+        [
+          "*56-*188",
+          1
+        ]
+      ],
+      "scholarly_note": ""
+    },
+    {
+      "sign": "*310",
+      "explore_total": 8,
+      "explore_intact_ge2": 7,
+      "positional_pct": {
+        "init": 0.0,
+        "medial": 85.7,
+        "final": 14.3
+      },
+      "v_score": 0.056,
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 3,
+      "after_u_count": 0,
+      "top_left_neighbors": [
+        [
+          "qa",
+          4
+        ],
+        [
+          "ki",
+          2
+        ],
+        [
+          "ri",
+          1
+        ],
+        [
+          "ne",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "i",
+          5
+        ],
+        [
+          "<EOW>",
+          2
+        ],
+        [
+          "re",
+          1
+        ]
+      ],
+      "kober_n_pairs": 5,
+      "kober_c_votes": {
+        "r": 4.5,
+        "d": 1.5,
+        "n": 1.5
+      },
+      "kober_v_votes": {
+        "a": 2.0,
+        "u": 2.0,
+        "o": 1.0
+      },
+      "pred_consonant_candidates": [
+        "r",
+        "d",
+        "n"
+      ],
+      "pred_vowel_candidates": [
+        "a",
+        "u"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "da",
+          "cos": 0.195,
+          "c": "d",
+          "v": "a"
+        },
+        {
+          "sign": "mi",
+          "cos": 0.189,
+          "c": "m",
+          "v": "i"
+        },
+        {
+          "sign": "wi",
+          "cos": 0.175,
+          "c": "w",
+          "v": "i"
+        },
+        {
+          "sign": "ke",
+          "cos": 0.161,
+          "c": "k",
+          "v": "e"
+        },
+        {
+          "sign": "te",
+          "cos": 0.161,
+          "c": "t",
+          "v": "e"
+        }
+      ],
+      "kober_examples": [
+        "ki-*310 ~ ki-da (final, da)",
+        "ki-*310 ~ ki-nu (final, nu)",
+        "ki-*310 ~ ki-ra (final, ra)",
+        "ki-*310 ~ ki-ro (final, ro)",
+        "ki-*310 ~ ki-ru (final, ru)"
+      ],
+      "top_words_explore": [
+        [
+          "qa-*310-i",
+          4
+        ],
+        [
+          "ki-*310",
+          1
+        ],
+        [
+          "ki-*310-re",
+          1
+        ],
+        [
+          "ka-ri-*310-i",
+          1
+        ],
+        [
+          "si-za-ne-*310",
+          1
+        ]
+      ],
+      "scholarly_note": ""
+    },
+    {
+      "sign": "*34",
+      "explore_total": 7,
+      "explore_intact_ge2": 6,
+      "positional_pct": {
+        "init": 16.7,
+        "medial": 83.3,
+        "final": 0.0
+      },
+      "v_score": 0.188,
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 1,
+      "after_u_count": 4,
+      "top_left_neighbors": [
+        [
+          "u",
+          3
+        ],
+        [
+          "<BOW>",
+          2
+        ],
+        [
+          "du",
+          1
+        ],
+        [
+          "pi",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "si",
+          3
+        ],
+        [
+          "ku",
+          1
+        ],
+        [
+          "te",
+          1
+        ],
+        [
+          "ta",
+          1
+        ],
+        [
+          "ti",
+          1
+        ]
+      ],
+      "kober_n_pairs": 0,
+      "kober_c_votes": {},
+      "kober_v_votes": {},
+      "pred_consonant_candidates": [],
+      "pred_vowel_candidates": [],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "na",
+          "cos": 0.241,
+          "c": "n",
+          "v": "a"
+        },
+        {
+          "sign": "ke",
+          "cos": 0.225,
+          "c": "k",
+          "v": "e"
+        },
+        {
+          "sign": "wi",
+          "cos": 0.218,
+          "c": "w",
+          "v": "i"
+        },
+        {
+          "sign": "o",
+          "cos": 0.211,
+          "c": "V",
+          "v": "o"
+        },
+        {
+          "sign": "mi",
+          "cos": 0.188,
+          "c": "m",
+          "v": "i"
+        }
+      ],
+      "kober_examples": [],
+      "top_words_explore": [
+        [
+          "u-*34-si",
+          3
+        ],
+        [
+          "si-du-*34-ku-mi",
+          1
+        ],
+        [
+          "pi-*34-te",
+          1
+        ],
+        [
+          "*34-ta-ne",
+          1
+        ],
+        [
+          "*34-ti-ri",
+          1
+        ]
+      ],
+      "scholarly_note": "Shared AB34 unread in BOTH Linear A and Linear B!"
+    },
+    {
+      "sign": "*305",
+      "explore_total": 6,
+      "explore_intact_ge2": 4,
+      "positional_pct": {
+        "init": 25.0,
+        "medial": 0.0,
+        "final": 75.0
+      },
+      "v_score": 0.25,
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 1,
+      "after_u_count": 1,
+      "top_left_neighbors": [
+        [
+          "<BOW>",
+          1
+        ],
+        [
+          "ri",
+          1
+        ],
+        [
+          "ku",
+          1
+        ],
+        [
+          "ka",
+          1
+        ],
+        [
+          "qa",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "<EOW>",
+          3
+        ],
+        [
+          "ru",
+          1
+        ],
+        [
+          "mi",
+          1
+        ]
+      ],
+      "kober_n_pairs": 26,
+      "kober_c_votes": {
+        "k": 6.0,
+        "s": 5.0,
+        "n": 4.5,
+        "r": 4.5,
+        "m": 3.5
+      },
+      "kober_v_votes": {
+        "a": 12.0,
+        "i": 6.0,
+        "u": 4.0,
+        "o": 2.0,
+        "e": 2.0
+      },
+      "pred_consonant_candidates": [
+        "k",
+        "s",
+        "n"
+      ],
+      "pred_vowel_candidates": [
+        "a",
+        "i"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "qa",
+          "cos": 0.246,
+          "c": "q",
+          "v": "a"
+        },
+        {
+          "sign": "de",
+          "cos": 0.22,
+          "c": "d",
+          "v": "e"
+        },
+        {
+          "sign": "mu",
+          "cos": 0.218,
+          "c": "m",
+          "v": "u"
+        },
+        {
+          "sign": "po",
+          "cos": 0.205,
+          "c": "p",
+          "v": "o"
+        },
+        {
+          "sign": "ru",
+          "cos": 0.193,
+          "c": "r",
+          "v": "u"
+        }
+      ],
+      "kober_examples": [
+        "*305-ru ~ a-ru (initial, a)",
+        "*305-ru ~ ka-ru (initial, ka)",
+        "*305-ru ~ ki-ru (initial, ki)",
+        "*305-ru ~ ko-ru (initial, ko)",
+        "*305-ru ~ ma-ru (initial, ma)",
+        "*305-ru ~ mu-ru (initial, mu)",
+        "*305-ru ~ sa-ru (initial, sa)",
+        "*305-ru ~ si-ru (initial, si)"
+      ],
+      "top_words_explore": [
+        [
+          "*305-ru",
+          1
+        ],
+        [
+          "ri-*305",
+          1
+        ],
+        [
+          "ku-*305",
+          1
+        ],
+        [
+          "ka-*305",
+          1
+        ],
+        [
+          "*305-mi",
+          1
+        ],
+        [
+          "qa-*305",
+          1
+        ]
+      ],
+      "scholarly_note": "Unread Linear A-only syllabogram / transaction sign"
+    },
+    {
+      "sign": "*123",
+      "explore_total": 6,
+      "explore_intact_ge2": 5,
+      "positional_pct": {
+        "init": 0.0,
+        "medial": 40.0,
+        "final": 60.0
+      },
+      "v_score": 0.071,
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "before_w_count": 0,
+      "before_j_count": 0,
+      "after_i_count": 3,
+      "after_u_count": 1,
+      "top_left_neighbors": [
+        [
+          "i",
+          3
+        ],
+        [
+          "du",
+          1
+        ],
+        [
+          "a",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "<EOW>",
+          4
+        ],
+        [
+          "a",
+          1
+        ],
+        [
+          "te",
+          1
+        ]
+      ],
+      "kober_n_pairs": 1,
+      "kober_c_votes": {
+        "r": 2.5
+      },
+      "kober_v_votes": {
+        "o": 2.5
+      },
+      "pred_consonant_candidates": [
+        "r"
+      ],
+      "pred_vowel_candidates": [
+        "o"
+      ],
+      "ppmi_top_neighbors": [
+        {
+          "sign": "wi",
+          "cos": 0.244,
+          "c": "w",
+          "v": "i"
+        },
+        {
+          "sign": "mu",
+          "cos": 0.218,
+          "c": "m",
+          "v": "u"
+        },
+        {
+          "sign": "ne",
+          "cos": 0.212,
+          "c": "n",
+          "v": "e"
+        },
+        {
+          "sign": "pi",
+          "cos": 0.197,
+          "c": "p",
+          "v": "i"
+        },
+        {
+          "sign": "ra",
+          "cos": 0.181,
+          "c": "r",
+          "v": "a"
+        }
+      ],
+      "kober_examples": [
+        "a-*123-te ~ a-ro-te (medial, ro)"
+      ],
+      "top_words_explore": [
+        [
+          "ta-i-*123",
+          3
+        ],
+        [
+          "du-*123-a",
+          1
+        ],
+        [
+          "a-*123-te",
+          1
+        ],
+        [
+          "*123",
+          1
+        ]
+      ],
+      "scholarly_note": ""
+    }
+  ],
+  "preregistered_predictions": {
+    "*56": {
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "expected_init_rate_lt_0_48": true,
+      "expected_medial_or_final_dominant": true,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [
+        "u",
+        "a"
+      ],
+      "pred_consonant_candidates": [
+        "n",
+        "k",
+        "r"
+      ]
+    },
+    "*301": {
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "expected_init_rate_lt_0_48": true,
+      "expected_medial_or_final_dominant": true,
+      "expected_before_w_enrichment": true,
+      "explore_before_w_rate": 0.2609,
+      "pred_vowel_candidates": [
+        "u",
+        "e"
+      ],
+      "pred_consonant_candidates": [
+        "k",
+        "t",
+        "r"
+      ]
+    },
+    "*79": {
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "expected_init_rate_lt_0_48": true,
+      "expected_medial_or_final_dominant": false,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0385,
+      "pred_vowel_candidates": [
+        "i",
+        "a"
+      ],
+      "pred_consonant_candidates": [
+        "r",
+        "d",
+        "t"
+      ]
+    },
+    "*118": {
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "expected_init_rate_lt_0_48": true,
+      "expected_medial_or_final_dominant": true,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [
+        "a",
+        "u"
+      ],
+      "pred_consonant_candidates": [
+        "r",
+        "d",
+        "n"
+      ]
+    },
+    "*306": {
+      "predicted_shape": "V_OR_PREFIX_HEAVY",
+      "expected_init_rate_lt_0_48": false,
+      "expected_medial_or_final_dominant": false,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [
+        "i",
+        "e"
+      ],
+      "pred_consonant_candidates": [
+        "q",
+        "d",
+        "m"
+      ]
+    },
+    "*309": {
+      "predicted_shape": "INSUFFICIENT_DATA",
+      "expected_init_rate_lt_0_48": false,
+      "expected_medial_or_final_dominant": null,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [],
+      "pred_consonant_candidates": []
+    },
+    "*86": {
+      "predicted_shape": "INSUFFICIENT_DATA",
+      "expected_init_rate_lt_0_48": false,
+      "expected_medial_or_final_dominant": null,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [
+        "u"
+      ],
+      "pred_consonant_candidates": [
+        "d"
+      ]
+    },
+    "*188": {
+      "predicted_shape": "V_OR_PREFIX_HEAVY",
+      "expected_init_rate_lt_0_48": false,
+      "expected_medial_or_final_dominant": false,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [
+        "i",
+        "a"
+      ],
+      "pred_consonant_candidates": [
+        "V",
+        "s",
+        "n"
+      ]
+    },
+    "*310": {
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "expected_init_rate_lt_0_48": true,
+      "expected_medial_or_final_dominant": true,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [
+        "a",
+        "u"
+      ],
+      "pred_consonant_candidates": [
+        "r",
+        "d",
+        "n"
+      ]
+    },
+    "*34": {
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "expected_init_rate_lt_0_48": true,
+      "expected_medial_or_final_dominant": true,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [],
+      "pred_consonant_candidates": []
+    },
+    "*305": {
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "expected_init_rate_lt_0_48": true,
+      "expected_medial_or_final_dominant": true,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [
+        "a",
+        "i"
+      ],
+      "pred_consonant_candidates": [
+        "k",
+        "s",
+        "n"
+      ]
+    },
+    "*123": {
+      "predicted_shape": "CV_SYLLABOGRAM",
+      "expected_init_rate_lt_0_48": true,
+      "expected_medial_or_final_dominant": true,
+      "expected_before_w_enrichment": false,
+      "explore_before_w_rate": 0.0,
+      "pred_vowel_candidates": [
+        "o"
+      ],
+      "pred_consonant_candidates": [
+        "r"
+      ]
+    }
+  }
+}

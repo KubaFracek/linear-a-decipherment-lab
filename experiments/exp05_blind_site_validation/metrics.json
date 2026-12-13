@@ -1,0 +1,918 @@
+{
+  "seed": 20261213,
+  "split": "blind_holdout_only",
+  "blind_sites": [
+    "Khania",
+    "Palaikastro",
+    "Psykhro",
+    "Syme",
+    "Troullos",
+    "Tylissos",
+    "Zakros"
+  ],
+  "test1_linear_b_transfer": {
+    "vowel_distribution": {
+      "a": 0.4251,
+      "i": 0.2507,
+      "u": 0.1303,
+      "e": 0.1587,
+      "o": 0.0353
+    },
+    "aiu_share": 0.8061,
+    "o_share": 0.0353,
+    "pure_vowel_initial_test": {
+      "obs": 0.4517,
+      "null_mean": -0.0101,
+      "z": 3.17,
+      "p": 0.008
+    },
+    "pure_vowel_per_sign": {
+      "a": {
+        "init": 47,
+        "tot": 52,
+        "rate": 0.9038
+      },
+      "e": {
+        "init": 4,
+        "tot": 11,
+        "rate": 0.3636
+      },
+      "i": {
+        "init": 21,
+        "tot": 44,
+        "rate": 0.4773
+      },
+      "o": {
+        "init": 5,
+        "tot": 5,
+        "rate": 1.0
+      },
+      "u": {
+        "init": 6,
+        "tot": 9,
+        "rate": 0.6667
+      }
+    },
+    "glide_u_before_w_test": {
+      "obs": 0.0346,
+      "null_mean": -0.0019,
+      "z": 0.26,
+      "p": 0.3333
+    },
+    "glide_u_before_w_raw": {
+      "w_tot": 6,
+      "w_prev_u": 1,
+      "rate": 0.1667
+    },
+    "kober_final_same_c_test": {
+      "obs": 0.12,
+      "null_mean": 0.0638,
+      "z": 1.91,
+      "p": 0.0579
+    },
+    "kober_all_same_v_test": {
+      "obs": 0.2703,
+      "null_mean": 0.1947,
+      "z": 1.81,
+      "p": 0.0459
+    },
+    "n_blind_minimal_pairs": 111
+  },
+  "test2_kuro_arithmetic": {
+    "total_kuro_tablets_with_numerals": 1,
+    "clean_intact_integer_tablets": 0,
+    "exact_sum_matches_all": 0,
+    "exact_sum_matches_clean": 0,
+    "clean_exact_rate": 0.0,
+    "near_matches_within_2": 0,
+    "exact_match_examples": [],
+    "near_match_examples": []
+  },
+  "test2_accounting_positions": [],
+  "test3_libation_formula_blind": {
+    "n_libation_inscriptions": 21,
+    "n_multi_slot_inscriptions": 6,
+    "pairwise_order_monotonicity": {
+      "ordered_ok": 27,
+      "ordered_total": 27,
+      "rate": 1.0
+    },
+    "slot_variants": {
+      "SLOT_1_DEDICATION": {
+        "a-ta-i-*301-wa-ja": 5,
+        "u-ta-i-si": 1,
+        "u-ta-i-se": 1,
+        "a-ta-i-*301-wa-e": 1,
+        "a-ta-i-*301-wa": 1,
+        "i-*301-wa-ja": 1,
+        "ta-i-nu-ma-pa": 1,
+        "a-ta-i-*301-de-ka": 1
+      },
+      "SLOT_2_TOPONYM": {
+        "a-di-ki-te-te": 1,
+        "a-di-ki-te": 1,
+        "ja-di-ki-te-te-du-pu2-re": 1
+      },
+      "SLOT_3_THEONYM": {
+        "ja-sa-sa-ra-me": 3,
+        "sa-sa-ra-me": 2,
+        "ja-sa-sa": 1,
+        "a-sa-sa-ra": 1
+      },
+      "SLOT_4_VERB_OFFER": {
+        "u-na-ka-na-si": 3,
+        "u-na-ka": 2,
+        "u-na-ru-ka-na-ti": 1,
+        "u-na-ru-ka": 1
+      },
+      "SLOT_5_FORMULA_A": {
+        "i-pi-na-mi-na": 2
+      },
+      "SLOT_6_FORMULA_B": {
+        "si-ru": 2,
+        "si-ru-te": 1
+      }
+    },
+    "inscriptions": [
+      {
+        "doc_id": "PK Za 11",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 6,
+        "slots": [
+          "SLOT_1_DEDICATION",
+          "SLOT_2_TOPONYM",
+          "SLOT_3_THEONYM",
+          "SLOT_4_VERB_OFFER",
+          "SLOT_5_FORMULA_A",
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-wa-e",
+          "a-di-ki-te-te[",
+          "sa-sa-ra-me",
+          "u-na-ru-ka-na-ti",
+          "i-pi-na-mi-na[",
+          "]si-ru["
+        ],
+        "all_words": [
+          "a-ta-i-*301-wa-e",
+          "a-di-ki-te-te[",
+          "]re",
+          "pi-te-ri",
+          "a-ko-a-ne",
+          "sa-sa-ra-me",
+          "u-na-ru-ka-na-ti",
+          "i-pi-na-mi-na[",
+          "]si-ru[",
+          "i-na-ja-pa-qa"
+        ]
+      },
+      {
+        "doc_id": "TL Za 1",
+        "site": "Troullos",
+        "doc_type": "stone_vessel",
+        "n_slots": 4,
+        "slots": [
+          "SLOT_1_DEDICATION",
+          "SLOT_3_THEONYM",
+          "SLOT_4_VERB_OFFER",
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-wa-ja",
+          "ja-sa-sa-ra-me",
+          "u-na-ka-na-si[",
+          "si-ru["
+        ],
+        "all_words": [
+          "a-ta-i-*301-wa-ja",
+          "o-su-qa-re",
+          "ja-sa-sa-ra-me",
+          "u-na-ka-na-si[",
+          "]na-ma",
+          "si-ru["
+        ]
+      },
+      {
+        "doc_id": "PK Za 12",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 3,
+        "slots": [
+          "SLOT_1_DEDICATION",
+          "SLOT_2_TOPONYM",
+          "SLOT_4_VERB_OFFER"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-wa-ja",
+          "a-di-ki-te[",
+          "u-na-ru-ka["
+        ],
+        "all_words": [
+          "a-ta-i-*301-wa-ja",
+          "a-di-ki-te[",
+          "]ru[",
+          "]ra-me[",
+          "]a[",
+          "]ne",
+          "u-na-ru-ka[",
+          "]ja-si",
+          "a-pa-du[",
+          "]ja[",
+          "]ja-pa-qa"
+        ]
+      },
+      {
+        "doc_id": "PK Za 27",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 2,
+        "slots": [
+          "SLOT_3_THEONYM",
+          "SLOT_4_VERB_OFFER"
+        ],
+        "matched_words": [
+          "ja-sa?-sa?-ra-me",
+          "u?-na-ka["
+        ],
+        "all_words": [
+          "ja-sa?-sa?-ra-me",
+          "u?-na-ka["
+        ]
+      },
+      {
+        "doc_id": "SY Za 2",
+        "site": "Syme",
+        "doc_type": "stone_vessel",
+        "n_slots": 2,
+        "slots": [
+          "SLOT_1_DEDICATION",
+          "SLOT_4_VERB_OFFER"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-wa-ja",
+          "u-na-ka-na-si"
+        ],
+        "all_words": [
+          "a-ta-i-*301-wa-ja",
+          "ja-su-ma-tu",
+          "u-na-ka-na-si",
+          "a-ja"
+        ]
+      },
+      {
+        "doc_id": "SY Za 3",
+        "site": "Syme",
+        "doc_type": "stone_vessel",
+        "n_slots": 2,
+        "slots": [
+          "SLOT_1_DEDICATION",
+          "SLOT_6_FORMULA_B"
+        ],
+        "matched_words": [
+          "a-ta?-i?-*301?-wa[",
+          "]si-ru-te"
+        ],
+        "all_words": [
+          "a-ta?-i?-*301?-wa[",
+          "]se?-ka-na[",
+          "]si-ru-te"
+        ]
+      },
+      {
+        "doc_id": "KH 16",
+        "site": "Khania",
+        "doc_type": "tablet",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "u-ta-i-si"
+        ],
+        "all_words": [
+          "u-ta-i-si",
+          "ta-[?]"
+        ]
+      },
+      {
+        "doc_id": "KH 7b",
+        "site": "Khania",
+        "doc_type": "tablet",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "u-ta-i-se"
+        ],
+        "all_words": [
+          "u-ta-i-se",
+          "pa-na-tu"
+        ]
+      },
+      {
+        "doc_id": "KH Zc 106",
+        "site": "Khania",
+        "doc_type": "inked_inscription",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "sa-sa-ra-me"
+        ],
+        "all_words": [
+          "sa-sa-ra-me"
+        ]
+      },
+      {
+        "doc_id": "PK Za 10",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_5_FORMULA_A"
+        ],
+        "matched_words": [
+          "i-pi-na-mi-na"
+        ],
+        "all_words": [
+          "]si",
+          "i-pi-na-mi-na",
+          "si["
+        ]
+      },
+      {
+        "doc_id": "PK Za 14",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "ja-sa-sa["
+        ],
+        "all_words": [
+          "]tu-me",
+          "ja-sa-sa["
+        ]
+      },
+      {
+        "doc_id": "PK Za 15",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_2_TOPONYM"
+        ],
+        "matched_words": [
+          "]ja-di-ki-te-te-du-pu2-re["
+        ],
+        "all_words": [
+          "]ja-di-ki-te-te-du-pu2-re["
+        ]
+      },
+      {
+        "doc_id": "PK Za 20",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_4_VERB_OFFER"
+        ],
+        "matched_words": [
+          "]u-na-ka["
+        ],
+        "all_words": [
+          "]u-na-ka["
+        ]
+      },
+      {
+        "doc_id": "PK Za 4",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "a-sa-sa-ra["
+        ],
+        "all_words": [
+          "a-sa-sa-ra["
+        ]
+      },
+      {
+        "doc_id": "PK Za 8",
+        "site": "Palaikastro",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_4_VERB_OFFER"
+        ],
+        "matched_words": [
+          "]u-na-ka-na-si?["
+        ],
+        "all_words": [
+          "]nu",
+          "pa3-e?",
+          "ja-na-ki-te-te-du?-pu2?-re",
+          "tu-me-i",
+          "ja-sa[",
+          "]u-na-ka-na-si?[",
+          "i-pi?["
+        ]
+      },
+      {
+        "doc_id": "PS Za 2",
+        "site": "Psykhro",
+        "doc_type": "libation_table",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_3_THEONYM"
+        ],
+        "matched_words": [
+          "ja-sa-sa-ra-me"
+        ],
+        "all_words": [
+          "ta-na-i-A301-ti",
+          "ja-ti",
+          "ja-sa-sa-ra-me",
+          "re-i-ke"
+        ]
+      },
+      {
+        "doc_id": "SY Za 1",
+        "site": "Syme",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "]a-ta-i-*301-wa-ja"
+        ],
+        "all_words": [
+          "]a-ta-i-*301-wa-ja",
+          "i-da-mi",
+          "ja["
+        ]
+      },
+      {
+        "doc_id": "SY Za 4",
+        "site": "Syme",
+        "doc_type": "libation_table",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "a-ta-i-A301-wa-ja"
+        ],
+        "all_words": [
+          "a-ta-i-A301-wa-ja",
+          "ja-i-nwa-za",
+          "*56-ni-wi"
+        ]
+      },
+      {
+        "doc_id": "SY Za 8",
+        "site": "Syme",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "]i-*301-wa-ja"
+        ],
+        "all_words": [
+          "a-ta[",
+          "]i-*301-wa-ja",
+          "ja-ja["
+        ]
+      },
+      {
+        "doc_id": "ZA 8",
+        "site": "Zakros",
+        "doc_type": "tablet",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "ta-i-nu-ma-pa"
+        ],
+        "all_words": [
+          "ki-ra",
+          "a-ta-re",
+          "ku-tu-ko-re",
+          "a-ri-ni-ta",
+          "ta-i-nu-ma-pa",
+          "ma-ka-i-se",
+          "da-i-pi-ta",
+          "ka-i-ro"
+        ]
+      },
+      {
+        "doc_id": "ZA Zb 3",
+        "site": "Zakros",
+        "doc_type": "stone_vessel",
+        "n_slots": 1,
+        "slots": [
+          "SLOT_1_DEDICATION"
+        ],
+        "matched_words": [
+          "a-ta-i-*301-de-ka"
+        ],
+        "all_words": [
+          "di-di-ka-se",
+          "a-sa-mu-ne",
+          "a-se",
+          "a-ta-i-*301-de-ka",
+          "a-re-pi-re-na",
+          "ti-ti-ku"
+        ]
+      }
+    ]
+  },
+  "test4_unread_sign_predictions": {
+    "shape_hits": 5,
+    "shape_evaluated": 7,
+    "shape_accuracy": 0.7143,
+    "per_sign": [
+      {
+        "sign": "*56",
+        "prereg_shape": "CV_SYLLABOGRAM",
+        "blind_total": 5,
+        "blind_ig2": 3,
+        "blind_init_pct": 66.7,
+        "blind_med_pct": 33.3,
+        "blind_fin_pct": 0.0,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "FAIL",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "*56-e",
+            1
+          ],
+          [
+            "to-*56-di",
+            1
+          ],
+          [
+            "a-*56-di",
+            1
+          ],
+          [
+            "*56-ni-wi",
+            1
+          ],
+          [
+            "ja-wa-*56",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*301",
+        "prereg_shape": "CV_SYLLABOGRAM",
+        "blind_total": 14,
+        "blind_ig2": 11,
+        "blind_init_pct": 9.1,
+        "blind_med_pct": 81.8,
+        "blind_fin_pct": 9.1,
+        "blind_before_w": 8,
+        "blind_before_w_pct": 57.1,
+        "shape_verdict": "PASS",
+        "before_w_verdict": "PASS",
+        "blind_top_words": [
+          [
+            "a-ta-i-*301-wa-ja",
+            5
+          ],
+          [
+            "*301-na",
+            1
+          ],
+          [
+            "a-*301",
+            1
+          ],
+          [
+            "a-ta-i-*301-wa-e",
+            1
+          ],
+          [
+            "ta-na-i-*301-ti",
+            1
+          ],
+          [
+            "a-ta-i-*301-wa",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*79",
+        "prereg_shape": "CV_SYLLABOGRAM",
+        "blind_total": 5,
+        "blind_ig2": 4,
+        "blind_init_pct": 0.0,
+        "blind_med_pct": 50.0,
+        "blind_fin_pct": 50.0,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "PASS",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "qe-si-*79-e",
+            2
+          ],
+          [
+            "ku-pa-*79",
+            1
+          ],
+          [
+            "*79",
+            1
+          ],
+          [
+            "pi-ku-*79",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*118",
+        "prereg_shape": "CV_SYLLABOGRAM",
+        "blind_total": 6,
+        "blind_ig2": 6,
+        "blind_init_pct": 16.7,
+        "blind_med_pct": 0.0,
+        "blind_fin_pct": 83.3,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "PASS",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "qi-*118",
+            3
+          ],
+          [
+            "qa-*118",
+            1
+          ],
+          [
+            "a-si-*118",
+            1
+          ],
+          [
+            "*118-mi",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*306",
+        "prereg_shape": "V_OR_PREFIX_HEAVY",
+        "blind_total": 4,
+        "blind_ig2": 2,
+        "blind_init_pct": 50.0,
+        "blind_med_pct": 0.0,
+        "blind_fin_pct": 50.0,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "PASS",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "*352-*306",
+            1
+          ],
+          [
+            "*306-*307",
+            1
+          ],
+          [
+            "*306-qe-du",
+            1
+          ],
+          [
+            "*306",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*309",
+        "prereg_shape": "INSUFFICIENT_DATA",
+        "blind_total": 12,
+        "blind_ig2": 3,
+        "blind_init_pct": 100.0,
+        "blind_med_pct": 0.0,
+        "blind_fin_pct": 0.0,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "NOT_PREREGISTERED",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "*309",
+            3
+          ],
+          [
+            "*309-ri-ju",
+            2
+          ],
+          [
+            "*309-*34-pu-pi",
+            1
+          ],
+          [
+            "*309-ki-pu",
+            1
+          ],
+          [
+            "*309-da-pu",
+            1
+          ],
+          [
+            "*309-ju-ki",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*86",
+        "prereg_shape": "INSUFFICIENT_DATA",
+        "blind_total": 8,
+        "blind_ig2": 4,
+        "blind_init_pct": 100.0,
+        "blind_med_pct": 0.0,
+        "blind_fin_pct": 0.0,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "NOT_PREREGISTERED",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "*86-ro",
+            4
+          ],
+          [
+            "*86",
+            4
+          ]
+        ]
+      },
+      {
+        "sign": "*188",
+        "prereg_shape": "V_OR_PREFIX_HEAVY",
+        "blind_total": 1,
+        "blind_ig2": 0,
+        "blind_init_pct": null,
+        "blind_med_pct": null,
+        "blind_fin_pct": null,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "TOO_FEW_INTACT (ig2<2)",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "*188-du-se",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*310",
+        "prereg_shape": "CV_SYLLABOGRAM",
+        "blind_total": 1,
+        "blind_ig2": 1,
+        "blind_init_pct": 0.0,
+        "blind_med_pct": 100.0,
+        "blind_fin_pct": 0.0,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "TOO_FEW_INTACT (ig2<2)",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "pi-*310-a",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*34",
+        "prereg_shape": "CV_SYLLABOGRAM",
+        "blind_total": 2,
+        "blind_ig2": 1,
+        "blind_init_pct": 100.0,
+        "blind_med_pct": 0.0,
+        "blind_fin_pct": 0.0,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "TOO_FEW_INTACT (ig2<2)",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "*309-*34-pu-pi",
+            1
+          ],
+          [
+            "*34-ju-te-mi",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*305",
+        "prereg_shape": "CV_SYLLABOGRAM",
+        "blind_total": 2,
+        "blind_ig2": 2,
+        "blind_init_pct": 50.0,
+        "blind_med_pct": 0.0,
+        "blind_fin_pct": 50.0,
+        "blind_before_w": 1,
+        "blind_before_w_pct": 50.0,
+        "shape_verdict": "FAIL",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "se-*305",
+            1
+          ],
+          [
+            "*305-wa-na",
+            1
+          ]
+        ]
+      },
+      {
+        "sign": "*123",
+        "prereg_shape": "CV_SYLLABOGRAM",
+        "blind_total": 2,
+        "blind_ig2": 2,
+        "blind_init_pct": 0.0,
+        "blind_med_pct": 0.0,
+        "blind_fin_pct": 100.0,
+        "blind_before_w": 0,
+        "blind_before_w_pct": 0.0,
+        "shape_verdict": "PASS",
+        "before_w_verdict": null,
+        "blind_top_words": [
+          [
+            "a-me-*123",
+            1
+          ],
+          [
+            "te-*123",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "test5_information_theoretic_frontier": {
+    "n_blind_docs": 361,
+    "n_blind_words": 434,
+    "n_blind_intact_ge2": 248,
+    "n_blind_unique_types_ge2": 222,
+    "cross_site_token_oov_rate": 0.8871,
+    "cross_site_type_oov_rate": 0.9054,
+    "n_shared_exact_words_across_sites": 21,
+    "shared_cross_site_words_sample": [
+      "a-du",
+      "a-ma",
+      "a-ra",
+      "a-ri-ni-ta",
+      "a-se",
+      "a-ta-i-*301-wa-ja",
+      "da-re",
+      "di-na",
+      "ja-sa-sa-ra-me",
+      "ki-ra",
+      "ku-pa",
+      "ku-ro",
+      "pa-ja-re",
+      "pi-sa",
+      "qa-nu-ma",
+      "re-za",
+      "sa-ma",
+      "si-tu",
+      "ti-ti-ku",
+      "u-*49",
+      "u-na-ka-na-si"
+    ],
+    "blind_ab_phonetic_token_coverage": 0.9124
+  }
+}

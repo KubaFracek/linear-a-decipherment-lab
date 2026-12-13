@@ -1,0 +1,746 @@
+{
+  "seed": 20261213,
+  "corpus_totals": {
+    "n_documents": 1884,
+    "n_sites": 59,
+    "n_docs_with_unicode": 1659,
+    "n_docs_with_words": 632,
+    "n_docs_with_numerals": 351,
+    "n_unicode_sign_tokens": 6677,
+    "n_unique_unicode_signs": 321,
+    "n_words_total": 1658,
+    "n_intact_words": 1327,
+    "n_intact_words_len_ge_2": 1129,
+    "n_unique_intact_word_types": 864,
+    "hapax_legomena": 685,
+    "hapax_ratio": 0.7928,
+    "mean_intact_word_length": 2.662,
+    "n_syllabogram_tokens_in_words": 4253,
+    "n_unique_tokens_in_words": 127,
+    "std_lb_token_coverage": 0.9212,
+    "unread_token_count_in_words": 335,
+    "unread_unique_types_in_words": 71,
+    "shannon_entropy_bits_word_tokens": 5.7368,
+    "shannon_entropy_bits_unicode_signs": 6.4857
+  },
+  "splits": {
+    "explore": {
+      "n_docs": 1523,
+      "n_word_docs": 462,
+      "n_words": 1224,
+      "n_intact_words": 1010,
+      "n_unicode_signs": 4973,
+      "n_sites": 52,
+      "sites": [
+        "Anemospilia",
+        "Apodoulou",
+        "Arkalochori",
+        "Arkhalkhori",
+        "Arkhanes",
+        "Armenoi",
+        "Crete",
+        "DRA",
+        "Gournia",
+        "Haghia Triada",
+        "Haghios Stephanos",
+        "INZ",
+        "Iouktas",
+        "KEA",
+        "Kalo Chorafi",
+        "Kamilari",
+        "Kannia",
+        "Kardamoutsa",
+        "Kea",
+        "Knossos",
+        "Kophinas",
+        "Kythera",
+        "Larani",
+        "Mallia",
+        "Margiana",
+        "Melos",
+        "Miletos",
+        "Mochlos",
+        "Mycenae",
+        "Nerokourou",
+        "PTS",
+        "Papoura",
+        "Petras",
+        "Phaistos",
+        "Phourni",
+        "Platanos",
+        "Poros Herakleiou",
+        "Prassa",
+        "Pyrgos",
+        "Samothrace",
+        "Selakanos",
+        "Sitia",
+        "Skhinia",
+        "Skoteino Cave",
+        "Tel Haror",
+        "Thera",
+        "Tiryns",
+        "Traostalos",
+        "Troy",
+        "Trypiti",
+        "Vrysinas",
+        "Zominthos"
+      ]
+    },
+    "blind_holdout": {
+      "n_docs": 361,
+      "n_word_docs": 170,
+      "n_words": 434,
+      "n_intact_words": 317,
+      "n_unicode_signs": 1704,
+      "n_sites": 7,
+      "sites": [
+        "Khania",
+        "Palaikastro",
+        "Psykhro",
+        "Syme",
+        "Troullos",
+        "Tylissos",
+        "Zakros"
+      ]
+    }
+  },
+  "word_length_distribution_intact": {
+    "1": 198,
+    "2": 461,
+    "3": 413,
+    "4": 167,
+    "5": 56,
+    "6": 23,
+    "7": 4,
+    "8": 3,
+    "16": 1,
+    "19": 1
+  },
+  "top_20_word_tokens": [
+    [
+      "a",
+      196
+    ],
+    [
+      "ja",
+      167
+    ],
+    [
+      "i",
+      161
+    ],
+    [
+      "ku",
+      158
+    ],
+    [
+      "ta",
+      156
+    ],
+    [
+      "na",
+      156
+    ],
+    [
+      "da",
+      140
+    ],
+    [
+      "sa",
+      136
+    ],
+    [
+      "si",
+      135
+    ],
+    [
+      "ka",
+      128
+    ],
+    [
+      "re",
+      119
+    ],
+    [
+      "ki",
+      117
+    ],
+    [
+      "ra",
+      117
+    ],
+    [
+      "ma",
+      114
+    ],
+    [
+      "ro",
+      112
+    ],
+    [
+      "ti",
+      105
+    ],
+    [
+      "te",
+      104
+    ],
+    [
+      "di",
+      103
+    ],
+    [
+      "pa",
+      97
+    ],
+    [
+      "mi",
+      96
+    ]
+  ],
+  "top_25_unread_word_tokens": [
+    [
+      "*56",
+      46
+    ],
+    [
+      "*301",
+      37
+    ],
+    [
+      "*79",
+      31
+    ],
+    [
+      "*118",
+      23
+    ],
+    [
+      "*306",
+      15
+    ],
+    [
+      "*309",
+      12
+    ],
+    [
+      "*86",
+      12
+    ],
+    [
+      "*188",
+      11
+    ],
+    [
+      "*310",
+      9
+    ],
+    [
+      "*34",
+      9
+    ],
+    [
+      "*123",
+      8
+    ],
+    [
+      "*305",
+      8
+    ],
+    [
+      "*314",
+      8
+    ],
+    [
+      "*100",
+      7
+    ],
+    [
+      "*47",
+      7
+    ],
+    [
+      "*325",
+      5
+    ],
+    [
+      "*131",
+      4
+    ],
+    [
+      "*312",
+      4
+    ],
+    [
+      "*320",
+      4
+    ],
+    [
+      "*321",
+      4
+    ],
+    [
+      "*333",
+      4
+    ],
+    [
+      "*49",
+      4
+    ],
+    [
+      "*164",
+      3
+    ],
+    [
+      "*307",
+      3
+    ],
+    [
+      "*308",
+      3
+    ]
+  ],
+  "top_20_unread_unicode_signs": [
+    {
+      "sign_id": "A301",
+      "reading": "*301",
+      "unicode": "𐙕",
+      "uni_count": 275,
+      "word_count": 37
+    },
+    {
+      "sign_id": "A707",
+      "reading": "*707",
+      "unicode": "𐝆",
+      "uni_count": 144,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A704",
+      "reading": "*704",
+      "unicode": "𐝃",
+      "uni_count": 86,
+      "word_count": 0
+    },
+    {
+      "sign_id": "AB131c",
+      "reading": "*131c",
+      "unicode": "𐙍",
+      "uni_count": 65,
+      "word_count": 1
+    },
+    {
+      "sign_id": "AB120b",
+      "reading": "*120b",
+      "unicode": "𐙉",
+      "uni_count": 64,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A303",
+      "reading": "*303",
+      "unicode": "𐙗",
+      "uni_count": 57,
+      "word_count": 1
+    },
+    {
+      "sign_id": "AB56",
+      "reading": "*56",
+      "unicode": "𐘰",
+      "uni_count": 46,
+      "word_count": 46
+    },
+    {
+      "sign_id": "A708",
+      "reading": "*708",
+      "unicode": "𐝇",
+      "uni_count": 35,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A702",
+      "reading": "*702",
+      "unicode": "𐝁",
+      "uni_count": 35,
+      "word_count": 0
+    },
+    {
+      "sign_id": "AB79",
+      "reading": "*79",
+      "unicode": "𐙀",
+      "uni_count": 31,
+      "word_count": 31
+    },
+    {
+      "sign_id": "A703",
+      "reading": "*703",
+      "unicode": "𐝂",
+      "uni_count": 29,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A304",
+      "reading": "*304",
+      "unicode": "𐙘",
+      "uni_count": 28,
+      "word_count": 1
+    },
+    {
+      "sign_id": "AB118",
+      "reading": "*118",
+      "unicode": "𐙈",
+      "uni_count": 26,
+      "word_count": 23
+    },
+    {
+      "sign_id": "AB122",
+      "reading": "*122",
+      "unicode": "𐙋",
+      "uni_count": 26,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A302",
+      "reading": "*302",
+      "unicode": "𐙖",
+      "uni_count": 26,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A732",
+      "reading": "*732",
+      "unicode": "𐝕",
+      "uni_count": 24,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A610",
+      "reading": "*610",
+      "unicode": "𐜋",
+      "uni_count": 23,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A574",
+      "reading": "*574",
+      "unicode": "𐛭",
+      "uni_count": 22,
+      "word_count": 0
+    },
+    {
+      "sign_id": "A306",
+      "reading": "*306",
+      "unicode": "𐙚",
+      "uni_count": 21,
+      "word_count": 15
+    },
+    {
+      "sign_id": "A624",
+      "reading": "*624",
+      "unicode": "𐜙",
+      "uni_count": 21,
+      "word_count": 0
+    }
+  ],
+  "top_25_intact_words": [
+    [
+      "ku-ro",
+      37
+    ],
+    [
+      "ki-ro",
+      21
+    ],
+    [
+      "sa-ra2",
+      17
+    ],
+    [
+      "si",
+      11
+    ],
+    [
+      "ku",
+      10
+    ],
+    [
+      "a",
+      9
+    ],
+    [
+      "ta",
+      9
+    ],
+    [
+      "ku-*56-nu",
+      9
+    ],
+    [
+      "ro",
+      9
+    ],
+    [
+      "a-du",
+      8
+    ],
+    [
+      "i-ra2",
+      8
+    ],
+    [
+      "a-ta-i-*301-wa-ja",
+      8
+    ],
+    [
+      "ma-di",
+      7
+    ],
+    [
+      "sa-ru",
+      7
+    ],
+    [
+      "i",
+      7
+    ],
+    [
+      "ki",
+      6
+    ],
+    [
+      "da-re",
+      6
+    ],
+    [
+      "ku-pa",
+      6
+    ],
+    [
+      "di-na-u",
+      6
+    ],
+    [
+      "ka",
+      6
+    ],
+    [
+      "si-ka",
+      6
+    ],
+    [
+      "ja-sa-sa-ra-me",
+      6
+    ],
+    [
+      "u",
+      5
+    ],
+    [
+      "ka-pa",
+      5
+    ],
+    [
+      "*86",
+      5
+    ]
+  ],
+  "top_15_sites": [
+    {
+      "site": "Haghia Triada",
+      "split": "explore",
+      "n_docs": 1192,
+      "n_word_docs": 260,
+      "n_words": 824,
+      "n_intact_words": 762,
+      "n_unicode_signs": 3637
+    },
+    {
+      "site": "Khania",
+      "split": "blind_holdout",
+      "n_docs": 248,
+      "n_word_docs": 91,
+      "n_words": 157,
+      "n_intact_words": 125,
+      "n_unicode_signs": 748
+    },
+    {
+      "site": "Zakros",
+      "split": "blind_holdout",
+      "n_docs": 62,
+      "n_word_docs": 38,
+      "n_words": 148,
+      "n_intact_words": 132,
+      "n_unicode_signs": 509
+    },
+    {
+      "site": "Phaistos",
+      "split": "explore",
+      "n_docs": 87,
+      "n_word_docs": 47,
+      "n_words": 93,
+      "n_intact_words": 66,
+      "n_unicode_signs": 270
+    },
+    {
+      "site": "Knossos",
+      "split": "explore",
+      "n_docs": 68,
+      "n_word_docs": 40,
+      "n_words": 76,
+      "n_intact_words": 45,
+      "n_unicode_signs": 270
+    },
+    {
+      "site": "Palaikastro",
+      "split": "blind_holdout",
+      "n_docs": 25,
+      "n_word_docs": 22,
+      "n_words": 72,
+      "n_intact_words": 29,
+      "n_unicode_signs": 225
+    },
+    {
+      "site": "Arkhanes",
+      "split": "explore",
+      "n_docs": 13,
+      "n_word_docs": 11,
+      "n_words": 41,
+      "n_intact_words": 33,
+      "n_unicode_signs": 127
+    },
+    {
+      "site": "Iouktas",
+      "split": "explore",
+      "n_docs": 17,
+      "n_word_docs": 16,
+      "n_words": 40,
+      "n_intact_words": 14,
+      "n_unicode_signs": 138
+    },
+    {
+      "site": "Tylissos",
+      "split": "blind_holdout",
+      "n_docs": 6,
+      "n_word_docs": 5,
+      "n_words": 23,
+      "n_intact_words": 13,
+      "n_unicode_signs": 94
+    },
+    {
+      "site": "Syme",
+      "split": "blind_holdout",
+      "n_docs": 12,
+      "n_word_docs": 11,
+      "n_words": 23,
+      "n_intact_words": 11,
+      "n_unicode_signs": 86
+    },
+    {
+      "site": "Petras",
+      "split": "explore",
+      "n_docs": 12,
+      "n_word_docs": 8,
+      "n_words": 20,
+      "n_intact_words": 11,
+      "n_unicode_signs": 79
+    },
+    {
+      "site": "Mallia",
+      "split": "explore",
+      "n_docs": 27,
+      "n_word_docs": 14,
+      "n_words": 20,
+      "n_intact_words": 17,
+      "n_unicode_signs": 76
+    },
+    {
+      "site": "Thera",
+      "split": "explore",
+      "n_docs": 19,
+      "n_word_docs": 11,
+      "n_words": 14,
+      "n_intact_words": 7,
+      "n_unicode_signs": 48
+    },
+    {
+      "site": "Gournia",
+      "split": "explore",
+      "n_docs": 5,
+      "n_word_docs": 3,
+      "n_words": 9,
+      "n_intact_words": 1,
+      "n_unicode_signs": 22
+    },
+    {
+      "site": "Kophinas",
+      "split": "explore",
+      "n_docs": 3,
+      "n_word_docs": 2,
+      "n_words": 8,
+      "n_intact_words": 8,
+      "n_unicode_signs": 43
+    }
+  ],
+  "doc_types_top12": [
+    {
+      "type": "nodule",
+      "docs": 913,
+      "words": 55
+    },
+    {
+      "type": "tablet",
+      "docs": 489,
+      "words": 1221
+    },
+    {
+      "type": "roundel",
+      "docs": 194,
+      "words": 61
+    },
+    {
+      "type": "clay_vessel",
+      "docs": 64,
+      "words": 48
+    },
+    {
+      "type": "stone_vessel",
+      "docs": 63,
+      "words": 156
+    },
+    {
+      "type": "unknown",
+      "docs": 60,
+      "words": 0
+    },
+    {
+      "type": "metal_object",
+      "docs": 21,
+      "words": 32
+    },
+    {
+      "type": "stone_object",
+      "docs": 16,
+      "words": 13
+    },
+    {
+      "type": "sealing",
+      "docs": 16,
+      "words": 4
+    },
+    {
+      "type": "inked_inscription",
+      "docs": 7,
+      "words": 9
+    },
+    {
+      "type": "pithos",
+      "docs": 7,
+      "words": 10
+    },
+    {
+      "type": "architecture",
+      "docs": 6,
+      "words": 7
+    }
+  ]
+}

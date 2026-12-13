@@ -8,7 +8,7 @@
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 [![CI](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml)
 [![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
-[![Codex setup](https://img.shields.io/badge/Codex-setup-087F73.svg)](#work-with-codex)
+[![Agent setup](https://img.shields.io/badge/Agent-setup-087F73.svg)](#work-with-an-agent)
 
 **Do the same sequences recur in libation inscriptions from different sites?**
 
@@ -87,14 +87,14 @@ python run_all.py
 - **Epigraphic Font:** `NotoSansLinearA-Regular.ttf` (Google Fonts, SIL OFL 1.1).
 - **Comparative Corpora:** [OpenEtruscan](https://www.openetruscan.com/) (CC BY 4.0), [IE-CoR](https://github.com/lexibank/iecor) & [NorthEuraLex](https://github.com/lexibank/northeuralex) (CC BY 4.0), CUC Ugaritic/Hurrian (Text-Fabric), Mycenaean Linear B lexicon, SemanticDictionary (Hittite/Luwian).
 
-## Work with Codex
+## Work with an agent
 
-[Open Codex](https://chatgpt.com/codex/) · [Cloud setup](https://learn.chatgpt.com/docs/cloud) · [Agent instructions](AGENTS.md)
-
-Connect GitHub in Codex and grant access to `KubaFracek/linear-a-decipherment-lab`, or open a local clone in the Codex app. Try this read-only task in a new chat.
+1. Give your agent read access to [this GitHub repository](https://github.com/KubaFracek/linear-a-decipherment-lab) or open a local clone in its workspace.
+2. Ask it to read [AGENTS.md](AGENTS.md). If your tool cannot open files, attach the instructions and the files needed for the task.
+3. Try this read-only prompt.
 
 ```text
-Open KubaFracek/linear-a-decipherment-lab and read AGENTS.md.
+For KubaFracek/linear-a-decipherment-lab, read AGENTS.md and limit this task to review only.
 Read the exp00 corpus audit notes and metrics. Explain how the site split works using data/processed/splits.json. Cite file paths and flag any discrepancies. Make no changes.
 ```
 

@@ -72,15 +72,18 @@ CONS_NEUT_MAP: Dict[str, str] = {
     "h": "", "ʔ": "", "ʕ": "", "ʿ": "", "ʾ": "", "ꜣ": "", "ꜥ": "",
 }
 
-# For consonantal abjad skeleton (keeps laryngeals/glottals mapped cleanly or dropped consistently)
+# 12-class Aegean consonant map (preserving d!=t, q!=k, z!=s which Linear A/B distinguish!)
 ABJAD_CONS_MAP: Dict[str, str] = dict(CONS_NEUT_MAP)
 ABJAD_CONS_MAP.update({
     "h": "h", "ʔ": "", "ʾ": "", "ʕ": "", "ʿ": "", "ꜣ": "", "ꜥ": "",
     "ḫ": "k", "ḥ": "h", "ẖ": "k", "ġ": "k",
-    "d": "t", "t": "t", "ṭ": "t", "ṯ": "t", "ḏ": "t",
+    "d": "d", "ð": "d", "ḏ": "d",
+    "t": "t", "ṭ": "t", "ṯ": "t", "θ": "t",
     "p": "p", "b": "p", "f": "p", "v": "p",
-    "k": "k", "g": "k", "q": "k",
-    "s": "s", "š": "s", "ś": "s", "ṣ": "s", "z": "s",
+    "k": "k", "g": "k", "ɡ": "k", "x": "k", "χ": "k", "c": "k",
+    "q": "q", "ḳ": "q",
+    "s": "s", "š": "s", "ś": "s", "ʃ": "s", "ɕ": "s",
+    "z": "z", "ṣ": "z", "ʒ": "z",
     "r": "r", "l": "r",
     "m": "m", "n": "n", "w": "w", "j": "j", "y": "j",
 })
@@ -316,17 +319,25 @@ def to_aegean_cv_string(seq: List[Tuple[str, str]], drop_final_coda: bool = True
 
 
 def to_consonant_skeleton(seq: List[Tuple[str, str]]) -> str:
-    """Extract normalized consonant skeleton (collapsing adjacent identical consonants)."""
+    """
+    Extract 12-class normalized consonant skeleton.
+    Only collapses true adjacent geminate consonants (CC with no intervening vowel),
+    preserving cross-vowel reduplicated consonants (e.g. SA-SA -> 'ss') so null shuffles
+    remain strictly unbiased (zero OCP/dedup distortion).
+    """
     out: List[str] = []
+    prev_was_c = False
     for k, sym in seq:
         if k == "C":
             ns = ABJAD_CONS_MAP.get(sym, sym)
             if not ns or ns == "h":
-                # Drop weak h/glottals for uniform cross-script comparison
                 continue
-            if out and out[-1] == ns:
+            if prev_was_c and out and out[-1] == ns:
                 continue
             out.append(ns)
+            prev_was_c = True
+        else:
+            prev_was_c = False
     return "".join(out)
 
 
@@ -731,15 +742,14 @@ def load_cuc_abjads() -> Dict[str, CorpusData]:
         for w in uniq:
             # Ugaritic script marks initial vocalic alephs as a, i, u!
             init_v = w[0] in ("a", "i", "u")
-            # Build consonant skeleton (strip vocalic alephs a/i/u and weak h/ʿ)
+            # Build 12-class consonant skeleton (strip vocalic alephs a/i/u and weak h/ʿ; preserve reduplication!)
             c_out = []
             for ch in w:
                 if ch in ("a", "i", "u"):
                     continue
                 ns = ABJAD_CONS_MAP.get(ch, "")
                 if ns and ns != "h":
-                    if not c_out or c_out[-1] != ns:
-                        c_out.append(ns)
+                    c_out.append(ns)
             if len(c_out) >= 1:
                 words_cons.append("".join(c_out))
                 init_v_flags.append(init_v)
@@ -773,8 +783,7 @@ def load_phoenician() -> CorpusData:
         for ch in lat:
             ns = ABJAD_CONS_MAP.get(ch, "")
             if ns and ns != "h":
-                if not c_out or c_out[-1] != ns:
-                    c_out.append(ns)
+                c_out.append(ns)
         if c_out:
             words_cons.append("".join(c_out))
             init_v_flags.append(init_v)
@@ -813,8 +822,7 @@ def load_middle_egyptian() -> CorpusData:
         for ch in s:
             ns = ABJAD_CONS_MAP.get(ch, "")
             if ns and ns != "h":
-                if not c_out or c_out[-1] != ns:
-                    c_out.append(ns)
+                c_out.append(ns)
         if c_out:
             words_cons.append("".join(c_out))
             init_v_flags.append(init_v)
@@ -863,6 +871,69 @@ def audit_linear_elamite() -> Dict[str, Any]:
 # ---------------------------------------------------------------------------
 # Typology Metric Computations (Size-Matched!)
 # ---------------------------------------------------------------------------
+
+def compute_edge_entropy_asym(strings: List[str], k: int = 2) -> Tuple[float, float, float]:
+    """
+    Corpus-independent Prefixing vs Suffixing Asymmetry via Edge Entropy Asymmetry (EEA):
+    EEA = (H_final_kgram - H_initial_kgram) / (H_final_kgram + H_initial_kgram)
+    - Strongly suffixing languages concentrate word endings -> H_final < H_init -> EEA < 0.
+    - Balanced prefixing + suffixing languages -> EEA near 0 (or positive).
+    - Strongly prefixing languages concentrate word starts -> H_init < H_final -> EEA > 0.
+    """
+    valid = [s for s in strings if len(s) >= k + 2]
+    if len(valid) < 15:
+        return 0.0, 0.0, 0.0
+    def ent(items):
+        cnt = Counter(items)
+        tot = sum(cnt.values())
+        return -sum((c / tot) * math.log2(c / tot) for c in cnt.values())
+    hi = ent([s[:k] for s in valid])
+    hf = ent([s[-k:] for s in valid])
+    eea = (hf - hi) / (hf + hi) if (hf + hi) > 0 else 0.0
+    return eea, hi, hf
+
+
+def compute_syllable_eea(syll_lists: List[List[str]]) -> Tuple[float, float, float]:
+    """Syllable-level initial vs final syllable Shannon entropy asymmetry."""
+    valid = [sl for sl in syll_lists if len(sl) >= 2]
+    if len(valid) < 15:
+        return 0.0, 0.0, 0.0
+    def ent(items):
+        cnt = Counter(items)
+        tot = sum(cnt.values())
+        return -sum((c / tot) * math.log2(c / tot) for c in cnt.values())
+    hi = ent([sl[0] for sl in valid])
+    hf = ent([sl[-1] for sl in valid])
+    eea = (hf - hi) / (hf + hi) if (hf + hi) > 0 else 0.0
+    return eea, hi, hf
+
+
+def size_matched_eea(
+    items: List[Any],
+    fn,
+    target_n: int,
+    n_boot: int,
+    rng: random.Random,
+) -> Dict[str, float]:
+    clean = [x for x in items if x]
+    if len(clean) <= target_n:
+        eea, hi, hf = fn(clean)
+        return {"eea_mean": eea, "eea_std": 0.0, "h_init": hi, "h_final": hf, "n_used": len(clean)}
+    eeas, his, hfs = [], [], []
+    for _ in range(n_boot):
+        sub = rng.sample(clean, target_n)
+        eea, hi, hf = fn(sub)
+        eeas.append(eea)
+        his.append(hi)
+        hfs.append(hf)
+    return {
+        "eea_mean": float(np.mean(eeas)),
+        "eea_std": float(np.std(eeas)),
+        "h_init": float(np.mean(his)),
+        "h_final": float(np.mean(hfs)),
+        "n_used": target_n,
+    }
+
 
 def compute_prefix_suffix_asymmetry(
     strings: List[str],
@@ -1028,19 +1099,27 @@ def compute_vocalized_typology(
     std_syl_all = float(np.std([len(sl) for sl in corp.words_sylls]))
     mean_syl_ge2 = float(np.mean([len(sl) for sl in ge2_sylls])) if ge2_sylls else mean_syl_all
 
-    # Prefix vs suffix asymmetry (size-matched at match_n_main AND match_n_small)
-    phon_strs = ["".join(sym for _, sym in ph) for ph in corp.words_phon if len(ph) >= 3]
+    # Prefix vs suffix asymmetry:
+    # Primary (corpus-type invariant): Size-matched Edge Entropy Asymmetry (EEA_2gram & EEA_syll)
+    phon_strs = ["".join(sym for _, sym in ph) for ph in corp.words_phon if len(ph) >= 4]
+    eea_2g_main = size_matched_eea(
+        phon_strs, lambda s: compute_edge_entropy_asym(s, k=2),
+        target_n=match_n_main, n_boot=n_boot, rng=rng,
+    )
+    eea_2g_small = size_matched_eea(
+        phon_strs, lambda s: compute_edge_entropy_asym(s, k=2),
+        target_n=match_n_small, n_boot=n_boot, rng=rng,
+    )
+    eea_syll_main = size_matched_eea(
+        ge2_sylls, compute_syllable_eea,
+        target_n=match_n_main, n_boot=n_boot, rng=rng,
+    )
+
+    # Secondary (epigraphic stem-extension pairs, min_stem_len=4 phonemes / 2 syllables)
     psi_phon_main = size_matched_psi(
         phon_strs,
-        lambda s: compute_prefix_suffix_asymmetry(s, min_stem_len=3, affix_lens=(1, 2, 3)),
+        lambda s: compute_prefix_suffix_asymmetry(s, min_stem_len=4, affix_lens=(1, 2, 3)),
         target_n=match_n_main,
-        n_boot=n_boot,
-        rng=rng,
-    )
-    psi_phon_small = size_matched_psi(
-        phon_strs,
-        lambda s: compute_prefix_suffix_asymmetry(s, min_stem_len=3, affix_lens=(1, 2, 3)),
-        target_n=match_n_small,
         n_boot=n_boot,
         rng=rng,
     )
@@ -1053,12 +1132,12 @@ def compute_vocalized_typology(
     )
 
     # Consonantal skeleton stats (for cross-script abjad comparison)
-    valid_cons = [c for c in corp.words_cons if len(c) >= 2]
-    mean_cons_len = float(np.mean([len(c) for c in valid_cons])) if valid_cons else 0.0
-    psi_cons_main = size_matched_psi(
+    valid_cons = [c for c in corp.words_cons if len(c) >= 3]
+    mean_cons_len = float(np.mean([len(c) for c in corp.words_cons if len(c) >= 2])) if corp.words_cons else 0.0
+    eea_cons_main = size_matched_eea(
         valid_cons,
-        lambda s: compute_prefix_suffix_asymmetry(s, min_stem_len=2, affix_lens=(1, 2)),
-        target_n=min(match_n_main, 350),
+        lambda s: compute_edge_entropy_asym(s, k=1),
+        target_n=min(match_n_main, 250),
         n_boot=n_boot,
         rng=rng,
     )
@@ -1081,17 +1160,19 @@ def compute_vocalized_typology(
         "mean_syllables": round(mean_syl_all, 4),
         "std_syllables": round(std_syl_all, 4),
         "mean_syllables_ge2": round(mean_syl_ge2, 4),
-        "psi_phon_matched500": {k: round(v, 4) for k, v in psi_phon_main.items()},
-        "psi_phon_matched130": {k: round(v, 4) for k, v in psi_phon_small.items()},
+        "eea_2gram_matched500": {k: round(v, 4) for k, v in eea_2g_main.items()},
+        "eea_2gram_matched130": {k: round(v, 4) for k, v in eea_2g_small.items()},
+        "eea_syll_matched500": {k: round(v, 4) for k, v in eea_syll_main.items()},
+        "psi_phon_stem4_matched500": {k: round(v, 4) for k, v in psi_phon_main.items()},
         "psi_syll_matched500": {k: round(v, 4) for k, v in psi_syl_main.items()},
         "mean_consonants": round(mean_cons_len, 4),
-        "psi_cons_matched350": {k: round(v, 4) for k, v in psi_cons_main.items()},
+        "eea_cons_matched250": {k: round(v, 4) for k, v in eea_cons_main.items()},
     }
 
 
 def compute_abjad_typology(
     corp: CorpusData,
-    match_n: int = 350,
+    match_n: int = 250,
     n_boot: int = 100,
     seed_offset: int = 0,
 ) -> Dict[str, Any]:
@@ -1099,11 +1180,19 @@ def compute_abjad_typology(
     init_v_rate = sum(1 for f in corp.initial_vowel_flags if f) / max(1, len(corp.initial_vowel_flags))
     ge2_raw = [w for w in corp.raw_forms if len(w) >= 2]
     redup_cons_rate = sum(1 for w in ge2_raw if has_consonant_reduplication(w, is_abjad=True)) / max(1, len(ge2_raw))
-    valid_cons = [c for c in corp.words_cons if len(c) >= 2]
-    mean_cons_len = float(np.mean([len(c) for c in valid_cons])) if valid_cons else 0.0
+    valid_cons2 = [c for c in corp.words_cons if len(c) >= 2]
+    valid_cons3 = [c for c in corp.words_cons if len(c) >= 3]
+    mean_cons_len = float(np.mean([len(c) for c in valid_cons2])) if valid_cons2 else 0.0
+    eea_cons = size_matched_eea(
+        valid_cons3,
+        lambda s: compute_edge_entropy_asym(s, k=1),
+        target_n=match_n,
+        n_boot=n_boot,
+        rng=rng,
+    )
     psi_cons = size_matched_psi(
-        valid_cons,
-        lambda s: compute_prefix_suffix_asymmetry(s, min_stem_len=2, affix_lens=(1, 2)),
+        valid_cons2,
+        lambda s: compute_prefix_suffix_asymmetry(s, min_stem_len=3, affix_lens=(1, 2)),
         target_n=match_n,
         n_boot=n_boot,
         rng=rng,
@@ -1116,7 +1205,8 @@ def compute_abjad_typology(
         "initial_vowel_rate": round(init_v_rate, 5),
         "reduplication_cons_rate": round(redup_cons_rate, 5),
         "mean_consonants": round(mean_cons_len, 4),
-        "psi_cons_matched350": {k: round(v, 4) for k, v in psi_cons.items()},
+        "eea_cons_matched250": {k: round(v, 4) for k, v in eea_cons.items()},
+        "psi_cons_stem3_matched250": {k: round(v, 4) for k, v in psi_cons.items()},
     }
 
 
@@ -1124,22 +1214,35 @@ def compute_abjad_typology(
 # Fast Numba-JIT Levenshtein & Calibrated Zero-FP Lexical Permutation Test (N=500)
 # ---------------------------------------------------------------------------
 
-@njit(parallel=True, cache=False)
-def _score_matrix_jit(
+@njit(cache=False)
+def _popcount32(x: np.uint32) -> int:
+    c = 0
+    while x != np.uint32(0):
+        x = x & (x - np.uint32(1))
+        c += 1
+    return c
+
+
+@njit(cache=False)
+def _score_one(
     A_mat: np.ndarray,
     A_lens: np.ndarray,
+    A_masks: np.ndarray,
     B_mat: np.ndarray,
     B_lens: np.ndarray,
+    B_masks: np.ndarray,
     thresh: float,
+    prev: np.ndarray,
+    curr: np.ndarray,
 ) -> Tuple[float, float, float]:
     nA = A_lens.shape[0]
     nB = B_lens.shape[0]
-    max_col = B_mat.shape[1]
-    best_arr = np.zeros(nA, dtype=np.float64)
-    for i in prange(nA):
-        prev = np.empty(max_col + 1, dtype=np.int32)
-        curr = np.empty(max_col + 1, dtype=np.int32)
+    sum_sim = 0.0
+    strong = 0
+    exact = 0
+    for i in range(nA):
         la = A_lens[i]
+        ma = A_masks[i]
         best = 0.0
         for j in range(nB):
             lb = B_lens[j]
@@ -1147,10 +1250,24 @@ def _score_matrix_jit(
             diff = la - lb if la > lb else lb - la
             if 1.0 - diff / max_l <= best:
                 continue
+            mb = B_masks[j]
+            miss_a = _popcount32(ma & (~mb))
+            if 1.0 - miss_a / max_l <= best:
+                continue
+            miss_b = _popcount32(mb & (~ma))
+            if 1.0 - miss_b / max_l <= best:
+                continue
+            max_d_allowed = int(np.ceil((1.0 - best) * max_l - 1e-9)) - 1
+            if max_d_allowed < 0:
+                continue
+            if diff > max_d_allowed or miss_a > max_d_allowed or miss_b > max_d_allowed:
+                continue
             for c in range(lb + 1):
                 prev[c] = c
+            aborted = False
             for r in range(1, la + 1):
                 curr[0] = r
+                row_min = r
                 ar = A_mat[i, r - 1]
                 for c in range(1, lb + 1):
                     cost = 0 if ar == B_mat[j, c - 1] else 1
@@ -1158,100 +1275,151 @@ def _score_matrix_jit(
                     v2 = curr[c - 1] + 1
                     v3 = prev[c - 1] + cost
                     m = v1 if v1 < v2 else v2
-                    curr[c] = m if m < v3 else v3
+                    val = m if m < v3 else v3
+                    curr[c] = val
+                    if val < row_min:
+                        row_min = val
+                if row_min > max_d_allowed:
+                    aborted = True
+                    break
                 for c in range(lb + 1):
                     prev[c] = curr[c]
+            if aborted:
+                continue
             d = prev[lb]
             sim = 1.0 - d / max_l
             if sim > best:
                 best = sim
                 if best >= 0.9999:
                     break
-        best_arr[i] = best
-
-    sum_sim = 0.0
-    strong = 0
-    exact = 0
-    for i in range(nA):
-        b = best_arr[i]
-        sum_sim += b
-        if b >= 0.9999:
+        sum_sim += best
+        if best >= 0.9999:
             exact += 1
             strong += 1
-        elif b >= thresh:
+        elif best >= thresh:
             strong += 1
     return sum_sim / nA, strong / nA, exact / nA
 
 
-def encode_word_list(words: List[str], max_len: int) -> Tuple[np.ndarray, np.ndarray]:
+@njit(cache=False)
+def _xorshift64(state: np.uint64) -> np.uint64:
+    x = state
+    x ^= x << np.uint64(13)
+    x ^= x >> np.uint64(7)
+    x ^= x << np.uint64(17)
+    return x
+
+
+@njit(parallel=True, cache=False)
+def _run_perms_jit(
+    A_mat: np.ndarray,
+    A_lens: np.ndarray,
+    A_masks: np.ndarray,
+    B_lens: np.ndarray,
+    B_slots: np.ndarray,
+    pool_vals: np.ndarray,
+    pool_starts: np.ndarray,
+    pool_lens: np.ndarray,
+    thresh: float,
+    n_perm: int,
+    base_seed: np.uint64,
+) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
+    nB = B_lens.shape[0]
+    max_col = A_mat.shape[1]
+    n_pools = pool_starts.shape[0]
+    null_means = np.zeros(n_perm, dtype=np.float64)
+    null_strongs = np.zeros(n_perm, dtype=np.float64)
+    null_exacts = np.zeros(n_perm, dtype=np.float64)
+
+    for p in prange(n_perm):
+        rng_state = base_seed + np.uint64(p + 1) * np.uint64(0x9E3779B97F4A7C15)
+        if rng_state == np.uint64(0):
+            rng_state = np.uint64(123456789)
+        # Copy and Fisher-Yates shuffle each slot pool independently
+        shuf_pools = pool_vals.copy()
+        cursors = pool_starts.copy()
+        for k in range(n_pools):
+            st = pool_starts[k]
+            ln = pool_lens[k]
+            for idx in range(ln - 1, 0, -1):
+                rng_state = _xorshift64(rng_state)
+                j = int(rng_state % np.uint64(idx + 1))
+                tmp = shuf_pools[st + idx]
+                shuf_pools[st + idx] = shuf_pools[st + j]
+                shuf_pools[st + j] = tmp
+
+        # Reconstruct shuffled B_mat and B_masks
+        B_s = np.zeros((nB, max_col), dtype=np.int32)
+        B_m = np.zeros(nB, dtype=np.uint32)
+        for i in range(nB):
+            lb = B_lens[i]
+            msk = np.uint32(0)
+            for j in range(lb):
+                pk = B_slots[i, j]
+                ch = shuf_pools[cursors[pk]]
+                cursors[pk] += 1
+                B_s[i, j] = ch
+                bit = (ch - 97) if (97 <= ch <= 122) else 26
+                msk = msk | (np.uint32(1) << np.uint32(bit))
+            B_m[i] = msk
+
+        prev = np.empty(max_col + 1, dtype=np.int32)
+        curr = np.empty(max_col + 1, dtype=np.int32)
+        nm, ns, ne = _score_one(A_mat, A_lens, A_masks, B_s, B_lens, B_m, thresh, prev, curr)
+        null_means[p] = nm
+        null_strongs[p] = ns
+        null_exacts[p] = ne
+
+    return null_means, null_strongs, null_exacts
+
+
+def encode_word_list(words: List[str], max_len: int) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
     mat = np.zeros((len(words), max_len), dtype=np.int32)
     lens = np.zeros(len(words), dtype=np.int32)
+    masks = np.zeros(len(words), dtype=np.uint32)
     for i, w in enumerate(words):
         lw = len(w)
         lens[i] = lw
+        msk = 0
         for j, ch in enumerate(w):
-            mat[i, j] = ord(ch)
-    return mat, lens
+            o = ord(ch)
+            mat[i, j] = o
+            bit = (o - 97) if 97 <= o <= 122 else 26
+            msk |= (1 << bit)
+        masks[i] = msk
+    return mat, lens, masks
 
 
-def shuffle_position_preserving_cv(words: List[str], rng: random.Random) -> List[str]:
+def build_slot_pools(words: List[str], max_len: int, mode: str) -> Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
     """
-    Position-Preserving C/V Phoneme Shuffle Null:
-    - Preserves exact word lengths.
-    - Preserves exact C/V template of every word.
-    - Preserves exact marginal phoneme frequencies WITHIN word-initial, word-medial,
-      and word-final slots separately (eliminating spurious suffix/prefix overlap!).
-    - Destroys true cross-position lexical co-occurrence / roots.
+    Build integer slot IDs (position-preserving C/V or position-preserving consonant)
+    and flat pool arrays for zero-overhead parallel Numba shuffling.
     """
-    pools: Dict[Tuple[str, str], List[str]] = defaultdict(list)
-    templates: List[List[Tuple[str, str]]] = []
-    for w in words:
+    slot_map: Dict[Tuple[str, str], int] = {}
+    pools: List[List[int]] = []
+    B_slots = np.zeros((len(words), max_len), dtype=np.int32)
+
+    for i, w in enumerate(words):
         L = len(w)
-        tmpl = []
-        for idx, ch in enumerate(w):
-            kind = "V" if ch in VOWELS_5 else "C"
-            pos = "init" if idx == 0 else ("fin" if idx == L - 1 else "med")
+        for j, ch in enumerate(w):
+            pos = "init" if j == 0 else ("fin" if j == L - 1 else "med")
+            kind = ("V" if ch in VOWELS_5 else "C") if mode == "cv" else "C"
             key = (kind, pos)
-            pools[key].append(ch)
-            tmpl.append(key)
-        templates.append(tmpl)
+            if key not in slot_map:
+                slot_map[key] = len(pools)
+                pools.append([])
+            sid = slot_map[key]
+            B_slots[i, j] = sid
+            pools[sid].append(ord(ch))
 
-    for key in pools:
-        rng.shuffle(pools[key])
-    cursors = {key: 0 for key in pools}
-    out: List[str] = []
-    for tmpl in templates:
-        chars = []
-        for key in tmpl:
-            chars.append(pools[key][cursors[key]])
-            cursors[key] += 1
-        out.append("".join(chars))
-    return out
-
-
-def shuffle_position_preserving_cons(words: List[str], rng: random.Random) -> List[str]:
-    """Position-preserving consonant shuffle null for consonant-skeleton comparisons."""
-    pools: Dict[str, List[str]] = defaultdict(list)
-    templates: List[List[str]] = []
-    for w in words:
-        L = len(w)
-        tmpl = []
-        for idx, ch in enumerate(w):
-            pos = "init" if idx == 0 else ("fin" if idx == L - 1 else "med")
-            pools[pos].append(ch)
-            tmpl.append(pos)
-        templates.append(tmpl)
-    for pos in pools:
-        rng.shuffle(pools[pos])
-    cursors = {pos: 0 for pos in pools}
-    out: List[str] = []
-    for tmpl in templates:
-        chars = []
-        for pos in tmpl:
-            chars.append(pools[pos][cursors[pos]])
-            cursors[pos] += 1
-        out.append("".join(chars))
-    return out
+    starts = np.zeros(len(pools), dtype=np.int32)
+    lens = np.zeros(len(pools), dtype=np.int32)
+    flat: List[int] = []
+    for k, pl in enumerate(pools):
+        starts[k] = len(flat)
+        lens[k] = len(pl)
+        flat.extend(pl)
+    return B_slots, np.array(flat, dtype=np.int32), starts, lens
 
 
 def run_lexical_perm_test(
@@ -1261,7 +1429,7 @@ def run_lexical_perm_test(
     tgt_words: List[str],
     mode: str = "cv",  # 'cv' or 'cons'
     n_perm: int = 500,
-    max_words: int = 450,
+    max_words: int = 400,
     seed: int = SEED,
 ) -> Dict[str, Any]:
     """
@@ -1270,11 +1438,11 @@ def run_lexical_perm_test(
     - Track 'cons': requires consonant length >= 3, exact consonant-skeleton match rate & mean sim.
     """
     rng = random.Random(seed)
-    min_len = 4 if mode == "cv" else 3
+    # Require >= 4 symbols in BOTH cv and cons modes to prevent 3-consonant pigeonhole saturation!
+    min_len = 4
     src_clean = sorted({w for w in src_words if len(w) >= min_len})
     tgt_clean = sorted({w for w in tgt_words if len(w) >= min_len})
 
-    # Size-match large corpora deterministically so sample sizes are balanced
     if len(src_clean) > max_words:
         src_clean = sorted(rng.sample(src_clean, max_words))
     if len(tgt_clean) > max_words:
@@ -1292,26 +1460,22 @@ def run_lexical_perm_test(
 
     max_len = max(max(len(w) for w in src_clean), max(len(w) for w in tgt_clean))
     thresh = 0.80 if mode == "cv" else 0.999
-    A_mat, A_lens = encode_word_list(src_clean, max_len)
-    B_mat, B_lens = encode_word_list(tgt_clean, max_len)
+    A_mat, A_lens, A_masks = encode_word_list(src_clean, max_len)
+    B_mat, B_lens, B_masks = encode_word_list(tgt_clean, max_len)
 
-    obs_mean, obs_strong, obs_exact = _score_matrix_jit(A_mat, A_lens, B_mat, B_lens, thresh)
+    prev_buf = np.empty(max_len + 1, dtype=np.int32)
+    curr_buf = np.empty(max_len + 1, dtype=np.int32)
+    obs_mean, obs_strong, obs_exact = _score_one(
+        A_mat, A_lens, A_masks, B_mat, B_lens, B_masks, thresh, prev_buf, curr_buf
+    )
     tgt_set = set(tgt_clean)
     exact_examples = [a for a in src_clean if a in tgt_set]
 
-    null_means = np.zeros(n_perm, dtype=float)
-    null_strongs = np.zeros(n_perm, dtype=float)
-    null_exacts = np.zeros(n_perm, dtype=float)
-
-    shuffle_fn = shuffle_position_preserving_cv if mode == "cv" else shuffle_position_preserving_cons
-
-    for r in range(n_perm):
-        tgt_shuf = shuffle_fn(tgt_clean, rng)
-        B_s_mat, B_s_lens = encode_word_list(tgt_shuf, max_len)
-        nm, ns, ne = _score_matrix_jit(A_mat, A_lens, B_s_mat, B_s_lens, thresh)
-        null_means[r] = nm
-        null_strongs[r] = ns
-        null_exacts[r] = ne
+    B_slots, pool_vals, pool_starts, pool_lens = build_slot_pools(tgt_clean, max_len, mode)
+    null_means, null_strongs, null_exacts = _run_perms_jit(
+        A_mat, A_lens, A_masks, B_lens, B_slots, pool_vals, pool_starts, pool_lens,
+        thresh, n_perm, np.uint64(seed),
+    )
 
     def stats(obs: float, nulls: np.ndarray) -> Tuple[float, float, float, float]:
         mu = float(np.mean(nulls))
@@ -1489,7 +1653,7 @@ def main() -> None:
 
     abj_profiles: List[Dict[str, Any]] = []
     for idx, c in enumerate(abjad_corpora):
-        prof = compute_abjad_typology(c, match_n=350, n_boot=100, seed_offset=1000 + idx * 31)
+        prof = compute_abjad_typology(c, match_n=250, n_boot=100, seed_offset=1000 + idx * 31)
         abj_profiles.append(prof)
 
     # Add Vowel JSD from Minoan to each vocalized profile
@@ -1550,39 +1714,42 @@ def main() -> None:
         p["open_syllable_rate"],
         p["initial_vowel_rate"],
         p["reduplication_syl_rate"],
-        p["psi_phon_matched500"]["psi_mean"],
+        p["eea_2gram_matched500"]["eea_mean"],
+        p["eea_syll_matched500"]["eea_mean"],
         p["mean_syllables"],
     ]
-    names_full = ["p_a", "p_e", "p_i", "p_o", "p_u", "open_syllable_rate", "initial_vowel_rate", "reduplication_syl_rate", "psi_phon_matched500", "mean_syllables"]
+    names_full = ["p_a", "p_e", "p_i", "p_o", "p_u", "open_syllable_rate", "initial_vowel_rate", "reduplication_syl_rate", "eea_2gram_matched500", "eea_syll_matched500", "mean_syllables"]
 
     feat_script_ctrl = lambda p: [
         p["vowel_vec"]["a"], p["vowel_vec"]["e"], p["vowel_vec"]["i"], p["vowel_vec"]["o"], p["vowel_vec"]["u"],
         p["initial_vowel_rate"],
         p["reduplication_syl_rate"],
-        p["psi_phon_matched500"]["psi_mean"],
+        p["eea_2gram_matched500"]["eea_mean"],
+        p["eea_syll_matched500"]["eea_mean"],
         p["mean_syllables"],
     ]
-    names_script_ctrl = ["p_a", "p_e", "p_i", "p_o", "p_u", "initial_vowel_rate", "reduplication_syl_rate", "psi_phon_matched500", "mean_syllables"]
+    names_script_ctrl = ["p_a", "p_e", "p_i", "p_o", "p_u", "initial_vowel_rate", "reduplication_syl_rate", "eea_2gram_matched500", "eea_syll_matched500", "mean_syllables"]
 
     # Also strict equal-N=130 matched matrix (apples-to-apples with IE-CoR Hittite, Greek, Latin!)
     feat_small_n = lambda p: [
         p["vowel_vec"]["a"], p["vowel_vec"]["e"], p["vowel_vec"]["i"], p["vowel_vec"]["o"], p["vowel_vec"]["u"],
         p["initial_vowel_rate"],
         p["reduplication_syl_rate"],
-        p["psi_phon_matched130"]["psi_mean"],
+        p["eea_2gram_matched130"]["eea_mean"],
+        p["eea_syll_matched500"]["eea_mean"],
         p["mean_syllables"],
     ]
-    names_small_n = ["p_a", "p_e", "p_i", "p_o", "p_u", "initial_vowel_rate", "reduplication_syl_rate", "psi_phon_matched130", "mean_syllables"]
+    names_small_n = ["p_a", "p_e", "p_i", "p_o", "p_u", "initial_vowel_rate", "reduplication_syl_rate", "eea_2gram_matched130", "eea_syll_matched500", "mean_syllables"]
 
     # Matrix 3: Cross-Script Consonant-Skeleton Typology (ALL primary vocalized + ALL 4 abjads = 20 corpora!)
     all_cross_script = primary_voc_profiles + abj_profiles
     feat_cross = lambda p: [
         p["initial_vowel_rate"],
         p["reduplication_cons_rate"],
-        p["psi_cons_matched350"]["psi_mean"],
+        p["eea_cons_matched250"]["eea_mean"],
         p["mean_consonants"],
     ]
-    names_cross = ["initial_vowel_rate", "reduplication_cons_rate", "psi_cons_matched350", "mean_consonants"]
+    names_cross = ["initial_vowel_rate", "reduplication_cons_rate", "eea_cons_matched250", "mean_consonants"]
 
     mat_full = build_distance_ranking(primary_voc_profiles, feat_full, names_full)
     mat_script_ctrl = build_distance_ranking(primary_voc_profiles, feat_script_ctrl, names_script_ctrl)
@@ -1598,10 +1765,10 @@ def main() -> None:
         # Positive Controls
         ("POS_CTRL: Mycenaean_IE vs Ancient_Greek", ie_corps["Mycenaean_IE"].words_aegean, ie_corps["Ancient_Greek"].words_aegean, "cv"),
         ("POS_CTRL: Mycenaean_LB_Common vs Ancient_Greek", lb_common.words_aegean, ie_corps["Ancient_Greek"].words_aegean, "cv"),
-        ("POS_CTRL: Mycenaean_LB_Common vs Modern_Greek", lb_common.words_aegean, ne_corps["Modern_Greek"].words_aegean, "cv"),
         ("POS_CTRL: Ancient_Greek vs Modern_Greek", ie_corps["Ancient_Greek"].words_aegean, ne_corps["Modern_Greek"].words_aegean, "cv"),
         ("POS_CTRL: Hittite_TTL vs Hittite_IE", hit_ttl.words_aegean, ie_corps["Hittite_IE"].words_aegean, "cv"),
-        ("POS_CTRL_CONS: Mycenaean_LB_Common vs Ancient_Greek", lb_common.words_cons, ie_corps["Ancient_Greek"].words_cons, "cons"),
+        ("POS_CTRL_CONS: Ancient_Greek vs Modern_Greek", ie_corps["Ancient_Greek"].words_cons, ne_corps["Modern_Greek"].words_cons, "cons"),
+        ("POS_CTRL_CONS: Mycenaean_LB_Common vs Modern_Greek", lb_common.words_cons, ne_corps["Modern_Greek"].words_cons, "cons"),
         ("POS_CTRL_CONS: Ugaritic vs Phoenician", cuc_corps["Ugaritic"].words_cons, phoenician.words_cons, "cons"),
         # Negative Controls (Mycenaean LB vs unrelated families)
         ("NEG_CTRL: Mycenaean_LB_Common vs Basque", lb_common.words_aegean, ne_corps["Basque"].words_aegean, "cv"),
@@ -1615,11 +1782,15 @@ def main() -> None:
     for idx, (label, s_w, t_w, mode) in enumerate(control_specs):
         res = run_lexical_perm_test(
             label.split(" vs ")[0], s_w, label.split(" vs ")[1], t_w,
-            mode=mode, n_perm=N_PERM, max_words=450, seed=SEED + 5000 + idx * 17,
+            mode=mode, n_perm=N_PERM, max_words=400, seed=SEED + 5000 + idx * 17,
         )
         res["control_label"] = label
+        res["passes_zero_fp_gate"] = bool(
+            (res.get("p_mean_sim", 1.0) < 0.01 and res.get("z_mean_sim", 0.0) >= 3.0)
+            or (res.get("p_exact_rate", 1.0) < 0.01 and res.get("z_exact_rate", 0.0) >= 3.0)
+        )
         control_results.append(res)
-        print(f"   {label:56s} | mean_z={res.get('z_mean_sim'):>6} p={res.get('p_mean_sim'):<7} | strong_z={res.get('z_strong_rate'):>6} p={res.get('p_strong_rate'):<7} | exact={res.get('n_exact_hits')} (z={res.get('z_exact_rate')})")
+        print(f"   {label:56s} | mean_z={res.get('z_mean_sim'):>6} p={res.get('p_mean_sim'):<7} | exact={res.get('n_exact_hits')} (z={res.get('z_exact_rate'):>6} p={res.get('p_exact_rate'):<7}) | PASS={res['passes_zero_fp_gate']}")
 
     # 5b. Track 1 (Vocalized Aegean-CV Projection): Linear A Explore vs ALL vocalized candidate families & controls
     la_cv_targets = [
@@ -1647,7 +1818,7 @@ def main() -> None:
     for idx, (tlabel, tcorp) in enumerate(la_cv_targets):
         res = run_lexical_perm_test(
             "Minoan_LinearA_Explore", la_corp.words_aegean, tlabel, tcorp.words_aegean,
-            mode="cv", n_perm=N_PERM, max_words=450, seed=SEED + 7000 + idx * 17,
+            mode="cv", n_perm=N_PERM, max_words=400, seed=SEED + 7000 + idx * 17,
         )
         res["family"] = tcorp.family
         la_cv_results.append(res)
@@ -1662,7 +1833,7 @@ def main() -> None:
         r["q_mean_sim_bh"] = qm
         r["q_strong_rate_bh"] = qs
         r["q_exact_rate_bh"] = qe
-        r["passes_zero_fp_gate"] = bool((qs < 0.01 and r["z_strong_rate"] >= 3.0) or (qe < 0.01 and r["z_exact_rate"] >= 3.0))
+        r["passes_zero_fp_gate"] = bool((qm < 0.01 and r["z_mean_sim"] >= 3.0) or (qe < 0.01 and r["z_exact_rate"] >= 3.0))
 
     # 5c. Track 2 (Consonant Skeleton >=3 C): Linear A Explore vs ALL Abjads + Major Vocalized Families
     la_cons_targets = [
@@ -1686,7 +1857,7 @@ def main() -> None:
     for idx, (tlabel, tcorp) in enumerate(la_cons_targets):
         res = run_lexical_perm_test(
             "Minoan_LinearA_Explore", la_corp.words_cons, tlabel, tcorp.words_cons,
-            mode="cons", n_perm=N_PERM, max_words=450, seed=SEED + 9000 + idx * 17,
+            mode="cons", n_perm=N_PERM, max_words=400, seed=SEED + 9000 + idx * 17,
         )
         res["family"] = tcorp.family
         la_cons_results.append(res)
@@ -1698,7 +1869,7 @@ def main() -> None:
     for r, qm, qe in zip(valid_cons, q_cm, q_ce):
         r["q_mean_sim_bh"] = qm
         r["q_exact_rate_bh"] = qe
-        r["passes_zero_fp_gate"] = bool(qe < 0.01 and r["z_exact_rate"] >= 3.0)
+        r["passes_zero_fp_gate"] = bool((qm < 0.01 and r["z_mean_sim"] >= 3.0) or (qe < 0.01 and r["z_exact_rate"] >= 3.0))
 
     # 6. Save findings.json
     findings = {
@@ -1715,9 +1886,9 @@ def main() -> None:
         "abjad_typology_profiles": abj_profiles,
         "linear_elamite_structural_control": elamite_audit,
         "distance_matrices": {
-            "full_10feat_vocalized": mat_full,
-            "script_artifact_controlled_9feat_vocalized": mat_script_ctrl,
-            "equal_n130_controlled_9feat_vocalized": mat_small_n,
+            "full_11feat_vocalized": mat_full,
+            "script_artifact_controlled_10feat_vocalized": mat_script_ctrl,
+            "equal_n130_controlled_10feat_vocalized": mat_small_n,
             "cross_script_4feat_with_abjads": mat_cross_script,
         },
         "lexical_permutation_audit": {

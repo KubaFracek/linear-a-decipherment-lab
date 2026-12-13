@@ -2278,7 +2278,7 @@
         "q_value_bh": 0.78882
       },
       {
-        "sign": "da",
+        "sign": "si",
         "rel_count": 2,
         "rel_rate": 0.0312,
         "tab_count": 11,
@@ -2288,7 +2288,7 @@
         "q_value_bh": 1.0
       },
       {
-        "sign": "si",
+        "sign": "da",
         "rel_count": 2,
         "rel_rate": 0.0312,
         "tab_count": 11,
@@ -2357,8 +2357,8 @@
           "Haghia Triada": 36,
           "Phaistos": 2
         },
-        "mean_rel_pos": 0.8037,
-        "first_word_rate": 0.0833,
+        "mean_rel_pos": 0.8639,
+        "first_word_rate": 0.0556,
         "last_word_rate": 0.4722,
         "aligned_count": 34,
         "before_first_num_rate": 0.1176,
@@ -2366,10 +2366,10 @@
         "imm_num_rate": 0.7647,
         "near_num_rate": 0.9706,
         "zone_counts": {
-          "LINE_ITEM_NUM": 13,
+          "LINE_ITEM_NUM": 14,
           "FOOTER_NUM": 18,
           "MEDIAL_OTHER": 4,
-          "HEADER": 2,
+          "HEADER": 1,
           "FOOTER_OTHER": 1
         },
         "dominant_role": "FOOTER_NUM"
@@ -2381,18 +2381,18 @@
         "sites": {
           "Haghia Triada": 2
         },
-        "mean_rel_pos": 1.0,
+        "mean_rel_pos": 1.1667,
         "first_word_rate": 0.0,
-        "last_word_rate": 1.0,
+        "last_word_rate": 0.0,
         "aligned_count": 2,
         "before_first_num_rate": 0.0,
         "followed_by_div_rate": 0.0,
         "imm_num_rate": 0.5,
         "near_num_rate": 1.0,
         "zone_counts": {
-          "FOOTER_NUM": 2
+          "LINE_ITEM_NUM": 2
         },
-        "dominant_role": "FOOTER_NUM"
+        "dominant_role": "LINE_ITEM_NUM"
       },
       "ki-ro": {
         "word": "ki-ro",
@@ -2401,7 +2401,7 @@
         "sites": {
           "Haghia Triada": 22
         },
-        "mean_rel_pos": 0.5462,
+        "mean_rel_pos": 0.5542,
         "first_word_rate": 0.0952,
         "last_word_rate": 0.3333,
         "aligned_count": 16,
@@ -2446,21 +2446,22 @@
         "sites": {
           "Haghia Triada": 18
         },
-        "mean_rel_pos": 0.6292,
+        "mean_rel_pos": 0.8792,
         "first_word_rate": 0.125,
-        "last_word_rate": 0.4375,
+        "last_word_rate": 0.3125,
         "aligned_count": 17,
         "before_first_num_rate": 0.4706,
         "followed_by_div_rate": 0.2353,
         "imm_num_rate": 0.0588,
         "near_num_rate": 0.7059,
         "zone_counts": {
-          "FOOTER_NUM": 6,
-          "LINE_ITEM_NUM": 6,
-          "FOOTER_OTHER": 2,
-          "HEADER": 4
+          "FOOTER_NUM": 5,
+          "LINE_ITEM_NUM": 7,
+          "MEDIAL_OTHER": 1,
+          "HEADER": 4,
+          "FOOTER_OTHER": 1
         },
-        "dominant_role": "FOOTER_NUM"
+        "dominant_role": "LINE_ITEM_NUM"
       },
       "ku-*56-nu": {
         "word": "ku-*56-nu",
@@ -2470,16 +2471,17 @@
           "Haghia Triada": 7,
           "Phaistos": 2
         },
-        "mean_rel_pos": 0.6736,
+        "mean_rel_pos": 0.7431,
         "first_word_rate": 0.0,
-        "last_word_rate": 0.0,
+        "last_word_rate": 0.1111,
         "aligned_count": 8,
         "before_first_num_rate": 0.0,
         "followed_by_div_rate": 0.0,
         "imm_num_rate": 0.875,
         "near_num_rate": 0.875,
         "zone_counts": {
-          "LINE_ITEM_NUM": 7,
+          "LINE_ITEM_NUM": 6,
+          "FOOTER_NUM": 1,
           "MEDIAL_OTHER": 2
         },
         "dominant_role": "LINE_ITEM_NUM"
@@ -2556,7 +2558,7 @@
           "Haghia Triada": 5,
           "Phaistos": 2
         },
-        "mean_rel_pos": 0.4,
+        "mean_rel_pos": 0.4417,
         "first_word_rate": 0.3333,
         "last_word_rate": 0.0,
         "aligned_count": 6,
@@ -2601,7 +2603,7 @@
         "sites": {
           "Haghia Triada": 5
         },
-        "mean_rel_pos": 0.5655,
+        "mean_rel_pos": 0.5988,
         "first_word_rate": 0.0,
         "last_word_rate": 0.0,
         "aligned_count": 5,
@@ -2751,8 +2753,8 @@
           "Haghia Triada": 36,
           "Phaistos": 2
         },
-        "mean_rel_pos": 0.8037,
-        "first_word_rate": 0.0833,
+        "mean_rel_pos": 0.8639,
+        "first_word_rate": 0.0556,
         "last_word_rate": 0.4722,
         "aligned_count": 34,
         "before_first_num_rate": 0.1176,
@@ -2760,10 +2762,10 @@
         "imm_num_rate": 0.7647,
         "near_num_rate": 0.9706,
         "zone_counts": {
-          "LINE_ITEM_NUM": 13,
+          "LINE_ITEM_NUM": 14,
           "FOOTER_NUM": 18,
           "MEDIAL_OTHER": 4,
-          "HEADER": 2,
+          "HEADER": 1,
           "FOOTER_OTHER": 1
         },
         "dominant_role": "FOOTER_NUM"
@@ -2775,7 +2777,7 @@
         "sites": {
           "Haghia Triada": 22
         },
-        "mean_rel_pos": 0.5462,
+        "mean_rel_pos": 0.5542,
         "first_word_rate": 0.0952,
         "last_word_rate": 0.3333,
         "aligned_count": 16,
@@ -2799,21 +2801,22 @@
         "sites": {
           "Haghia Triada": 18
         },
-        "mean_rel_pos": 0.6292,
+        "mean_rel_pos": 0.8792,
         "first_word_rate": 0.125,
-        "last_word_rate": 0.4375,
+        "last_word_rate": 0.3125,
         "aligned_count": 17,
         "before_first_num_rate": 0.4706,
         "followed_by_div_rate": 0.2353,
         "imm_num_rate": 0.0588,
         "near_num_rate": 0.7059,
         "zone_counts": {
-          "FOOTER_NUM": 6,
-          "LINE_ITEM_NUM": 6,
-          "FOOTER_OTHER": 2,
-          "HEADER": 4
+          "FOOTER_NUM": 5,
+          "LINE_ITEM_NUM": 7,
+          "MEDIAL_OTHER": 1,
+          "HEADER": 4,
+          "FOOTER_OTHER": 1
         },
-        "dominant_role": "FOOTER_NUM"
+        "dominant_role": "LINE_ITEM_NUM"
       },
       {
         "word": "ku-*56-nu",
@@ -2823,16 +2826,17 @@
           "Haghia Triada": 7,
           "Phaistos": 2
         },
-        "mean_rel_pos": 0.6736,
+        "mean_rel_pos": 0.7431,
         "first_word_rate": 0.0,
-        "last_word_rate": 0.0,
+        "last_word_rate": 0.1111,
         "aligned_count": 8,
         "before_first_num_rate": 0.0,
         "followed_by_div_rate": 0.0,
         "imm_num_rate": 0.875,
         "near_num_rate": 0.875,
         "zone_counts": {
-          "LINE_ITEM_NUM": 7,
+          "LINE_ITEM_NUM": 6,
+          "FOOTER_NUM": 1,
           "MEDIAL_OTHER": 2
         },
         "dominant_role": "LINE_ITEM_NUM"
@@ -2866,7 +2870,7 @@
           "Haghia Triada": 5,
           "Phaistos": 2
         },
-        "mean_rel_pos": 0.4,
+        "mean_rel_pos": 0.4417,
         "first_word_rate": 0.3333,
         "last_word_rate": 0.0,
         "aligned_count": 6,
@@ -2932,7 +2936,7 @@
         "sites": {
           "Haghia Triada": 5
         },
-        "mean_rel_pos": 0.5655,
+        "mean_rel_pos": 0.5988,
         "first_word_rate": 0.0,
         "last_word_rate": 0.0,
         "aligned_count": 5,
@@ -3164,7 +3168,7 @@
         "sites": {
           "Haghia Triada": 4
         },
-        "mean_rel_pos": 0.5146,
+        "mean_rel_pos": 0.5563,
         "first_word_rate": 0.0,
         "last_word_rate": 0.25,
         "aligned_count": 4,
@@ -3182,10 +3186,10 @@
       }
     ],
     "positional_tests": {
-      "kuro_vs_other_mw_p": 5e-08,
-      "adu_vs_other_mw_p": 0.01713982,
-      "sara2_vs_other_mw_p": 0.95620384,
-      "kuro_vs_adu_mw_p": 0.00100696
+      "kuro_vs_other_mw_p": 3e-08,
+      "adu_vs_other_mw_p": 0.0155477,
+      "sara2_vs_other_mw_p": 0.9536418,
+      "kuro_vs_adu_mw_p": 0.00066517
     },
     "kuro_arithmetic_verification": {
       "total_evaluable_sections": 28,
@@ -3326,125 +3330,6 @@
           "kuro_val": 24.0,
           "has_lacuna_in_section": false,
           "exact_sum_match": true
-        }
-      ],
-      "lacuna_free_nonmatch_details": [
-        {
-          "doc_id": "HT 110a",
-          "site": "Haghia Triada",
-          "n_preceding_nums": 2,
-          "preceding_nums": [
-            20,
-            1
-          ],
-          "preceding_halves_707": 0,
-          "sum_int": 21,
-          "sum_with_halves": 21.0,
-          "kuro_val": 100.0,
-          "has_lacuna_in_section": false,
-          "exact_sum_match": false
-        },
-        {
-          "doc_id": "HT 118",
-          "site": "Haghia Triada",
-          "n_preceding_nums": 7,
-          "preceding_nums": [
-            15,
-            10,
-            6,
-            4,
-            4,
-            1,
-            10
-          ],
-          "preceding_halves_707": 0,
-          "sum_int": 50,
-          "sum_with_halves": 50.0,
-          "kuro_val": 30.0,
-          "has_lacuna_in_section": false,
-          "exact_sum_match": false
-        },
-        {
-          "doc_id": "HT 119",
-          "site": "Haghia Triada",
-          "n_preceding_nums": 9,
-          "preceding_nums": [
-            34,
-            67,
-            13,
-            10,
-            7,
-            7,
-            10,
-            2,
-            8
-          ],
-          "preceding_halves_707": 0,
-          "sum_int": 158,
-          "sum_with_halves": 158.0,
-          "kuro_val": 160.0,
-          "has_lacuna_in_section": false,
-          "exact_sum_match": false
-        },
-        {
-          "doc_id": "HT 88",
-          "site": "Haghia Triada",
-          "n_preceding_nums": 9,
-          "preceding_nums": [
-            20,
-            6,
-            7,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1
-          ],
-          "preceding_halves_707": 0,
-          "sum_int": 39,
-          "sum_with_halves": 39.0,
-          "kuro_val": 6.0,
-          "has_lacuna_in_section": false,
-          "exact_sum_match": false
-        },
-        {
-          "doc_id": "HT 94a",
-          "site": "Haghia Triada",
-          "n_preceding_nums": 5,
-          "preceding_nums": [
-            62,
-            20,
-            7,
-            18,
-            4
-          ],
-          "preceding_halves_707": 0,
-          "sum_int": 111,
-          "sum_with_halves": 111.0,
-          "kuro_val": 110.0,
-          "has_lacuna_in_section": false,
-          "exact_sum_match": false
-        },
-        {
-          "doc_id": "HT 9a",
-          "site": "Haghia Triada",
-          "n_preceding_nums": 7,
-          "preceding_nums": [
-            5,
-            10,
-            4,
-            2,
-            2,
-            2,
-            4
-          ],
-          "preceding_halves_707": 2,
-          "sum_int": 29,
-          "sum_with_halves": 30.0,
-          "kuro_val": 31.5,
-          "has_lacuna_in_section": false,
-          "exact_sum_match": false
         }
       ],
       "po_to_ku_ro_attestations": [
@@ -4108,7 +3993,6 @@
       "suffix_overt_only": {
         "n_stems_ge2": 30,
         "n_stems_ge3": 3,
-        "n_long_stems_len_ge3": 1,
         "total_cells": 63,
         "top_affixes_in_paradigms": [
           [
@@ -4676,7 +4560,6 @@
       "suffix_with_zero": {
         "n_stems_ge2": 66,
         "n_stems_ge3": 7,
-        "n_long_stems_len_ge3": 4,
         "total_cells": 141,
         "top_affixes_in_paradigms": [
           [
@@ -5724,7 +5607,6 @@
       "prefix_overt_only": {
         "n_stems_ge2": 26,
         "n_stems_ge3": 0,
-        "n_long_stems_len_ge3": 1,
         "total_cells": 52,
         "top_affixes_in_paradigms": [
           [
@@ -6234,7 +6116,6 @@
       "prefix_with_zero": {
         "n_stems_ge2": 54,
         "n_stems_ge3": 7,
-        "n_long_stems_len_ge3": 6,
         "total_cells": 115,
         "top_affixes_in_paradigms": [
           [
@@ -7584,13 +7465,6 @@
         "z_score": 7.643,
         "emp_p_value": 0.002
       },
-      "long_stems_len_ge3": {
-        "observed": 10.0,
-        "null_mean": 0.636,
-        "null_std": 0.8146,
-        "z_score": 11.496,
-        "emp_p_value": 0.002
-      },
       "pref1_top10_score": {
         "observed": 736.71,
         "null_mean": 522.0599,
@@ -7655,13 +7529,6 @@
         "null_std": 8.1305,
         "z_score": -7.027,
         "emp_p_value": 1.0
-      },
-      "long_stems_len_ge3": {
-        "observed": 10.0,
-        "null_mean": 9.098,
-        "null_std": 3.0299,
-        "z_score": 0.298,
-        "emp_p_value": 0.45709
       },
       "pref1_top10_score": {
         "observed": 736.71,

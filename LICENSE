@@ -1,6 +1,6 @@
-MIT License (Original Code, Analysis Pipeline & Generated Visuals)
+MIT License
 
-Copyright (c) 2026 Linear A Decipherment Lab
+Copyright (c) 2026 Kuba Fracek
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,23 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-===============================================================================
-THIRD-PARTY DATA & FONT LICENSES (data/external/ & assets/fonts/)
-===============================================================================
-1. Linear A Corpus & Sign Catalog (data/external/navarre_corpus.json, navarre_signs.json):
-   Collated by Navarre-AI/linear-a (CC BY 4.0) incorporating records derived from SigLA:
-   "Sign drawings from SigLA: The Signs of Linear A, a palaeographical database,
-   by Ester Salgarella and Simon Castellan (https://sigla.phis.me/), licensed
-   under CC BY-NC-SA 4.0."
-   Derivative measurements in signs.json and SigLA-sourced corpus records carry
-   CC BY-NC-SA 4.0 attribution and ShareAlike terms.
-
-2. Epigraphic Font (assets/fonts/NotoSansLinearA-Regular.ttf):
-   Google Noto Sans Linear A, licensed under the SIL Open Font License 1.1.
-
-3. Comparative Linguistic Datasets (data/external/comparanda/):
-   - OpenEtruscan form index: CC BY 4.0 (OpenEtruscan Initiative, 2026).
-   - IE-CoR & NorthEuraLex CLDF extracts: CC BY 4.0 (Max Planck Institute / Lexibank).
-   - CUC Ugaritic & Hurrian (Text-Fabric), Linear B wordlist, SemanticDictionary TTL:
-     open academic comparative corpora with respective upstream licenses.

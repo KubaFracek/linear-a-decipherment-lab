@@ -1,0 +1,13 @@
+# Third-Party Notices
+
+## Data
+- Linear A corpus & sign catalog: Navarre-AI/linear-a (CC BY 4.0), cross-referencing GORILA, RILA-S1 2025, lineara.xyz, and SigLA.
+  Required credit for SigLA-derived records:
+  > Sign drawings from SigLA: The Signs of Linear A, a palaeographical database,
+  > by Ester Salgarella and Simon Castellan (https://sigla.phis.me/), licensed under CC BY-NC-SA 4.0.
+- OpenEtruscan form index: CC BY 4.0
+- IE-CoR & NorthEuraLex CLDF extracts: CC BY 4.0 (Max Planck / Lexibank)
+- CUC Ugaritic & Hurrian (Text-Fabric), Linear B wordlist, SemanticDictionary TTL: respective open academic releases
+
+## Fonts
+- Noto Sans Linear A (`assets/fonts/NotoSansLinearA-Regular.ttf`): Google Fonts, SIL Open Font License 1.1\n

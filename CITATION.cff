@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+type: software
+title: "Linear A Computational Decipherment & Epigraphic Research Lab"
+authors:
+  - family-names: Fracek
+    given-names: Kuba
+repository-code: "https://github.com/KubaFracek/linear-a-decipherment-lab"
+url: "https://github.com/KubaFracek/ancient-scripts-decipherment-lab"
+abstract: >-
+  Reproducible computational epigraphy lab for Minoan Linear A: blind Kober transfer verification, KU-RO arithmetic proof, 100% blind Libation Formula grammar, calibrated unread A-series sign atlas, and zero-FP language-family benchmark.
+keywords:
+  - computational-linguistics
+  - decipherment
+  - epigraphy
+  - historical-linguistics
+  - linear-a
+  - minoan
+  - aegean-scripts
+  - reproducible-research
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"

@@ -4,6 +4,8 @@
 [![Reproducible Seed](https://img.shields.io/badge/seed-20261213-brightgreen.svg)](data/processed/splits.json)
 [![Experiments](https://img.shields.io/badge/experiments-exp00--exp05-orange.svg)](experiments/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[![CI](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml)
+[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
 
 A fully reproducible, pre-registered computational, linguistic, and epigraphic investigation of **Minoan Linear A (Bronze Age Crete, ~1800–1450 BCE)** across **1,884 collated documents** from **59 archaeological sites** — built with strict anti-hallucination methodology: frozen site-level blind holdout validation holding out **7 entire unseen regional archives & sanctuaries** (*Khania, Zakros, Palaikastro, Syme, Tylissos, Psykhro, Troullos* — 361 documents, 434 words), exact sign-label permutation nulls ($N = 1{,}000$), direct Unicode Aegean-numeral arithmetic verification, calibrated Leave-One-Out sign-feature solvers, and zero-false-positive cross-family benchmarks across 14 ancient and control languages.
 

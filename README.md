@@ -2,6 +2,14 @@
 
 # Minoan Linear A
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](requirements.txt)
+[![Reproducible Seed](https://img.shields.io/badge/seed-20261213-brightgreen.svg)](data/processed/splits.json)
+[![Experiments](https://img.shields.io/badge/experiments-exp00--exp05-orange.svg)](experiments/)
+[![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[![CI](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml)
+[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
+[![Codex setup](https://img.shields.io/badge/Codex-setup-087F73.svg)](#work-with-codex)
+
 **Do the same sequences recur in libation inscriptions from different sites?**
 
 The corpus brings together 1,884 documents from 59 sites on Crete and beyond. The experiments test recurring formulas and accounting totals, then check predictions against material from seven reserved sites. A predictable slot in a formula can still contain a word of unknown meaning.
@@ -79,7 +87,17 @@ python run_all.py
 - **Epigraphic Font:** `NotoSansLinearA-Regular.ttf` (Google Fonts, SIL OFL 1.1).
 - **Comparative Corpora:** [OpenEtruscan](https://www.openetruscan.com/) (CC BY 4.0), [IE-CoR](https://github.com/lexibank/iecor) & [NorthEuraLex](https://github.com/lexibank/northeuralex) (CC BY 4.0), CUC Ugaritic/Hurrian (Text-Fabric), Mycenaean Linear B lexicon, SemanticDictionary (Hittite/Luwian).
 
+## Work with Codex
+
+[Open Codex](https://chatgpt.com/codex/) · [Cloud setup](https://learn.chatgpt.com/docs/cloud) · [Agent instructions](AGENTS.md)
+
+Connect GitHub in Codex and grant access to `KubaFracek/linear-a-decipherment-lab`, or open a local clone in the Codex app. Try this read-only task in a new chat.
+
+```text
+Open KubaFracek/linear-a-decipherment-lab and read AGENTS.md.
+Read the exp00 corpus audit notes and metrics. Explain how the site split works using data/processed/splits.json. Cite file paths and flag any discrepancies. Make no changes.
+```
+
 ---
 
-[![CI](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml)
-[Python 3.11+](requirements.txt) · [Code license](LICENSE) · [Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
+[Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)

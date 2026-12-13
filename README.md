@@ -1,37 +1,25 @@
-# Linear A Computational Decipherment & Epigraphic Research Lab
+[Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)  /  **Linear A**
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](requirements.txt)
-[![Reproducible Seed](https://img.shields.io/badge/seed-20261213-brightgreen.svg)](data/processed/splits.json)
-[![Experiments](https://img.shields.io/badge/experiments-exp00--exp05-orange.svg)](experiments/)
-[![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
-[![CI](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml)
-[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
+# Minoan Linear A
 
-A fully reproducible, pre-registered computational, linguistic, and epigraphic investigation of **Minoan Linear A (Bronze Age Crete, ~1800–1450 BCE)** across **1,884 collated documents** from **59 archaeological sites** — built with strict anti-hallucination methodology: frozen site-level blind holdout validation holding out **7 entire unseen regional archives & sanctuaries** (*Khania, Zakros, Palaikastro, Syme, Tylissos, Psykhro, Troullos* — 361 documents, 434 words), exact sign-label permutation nulls ($N = 1{,}000$), direct Unicode Aegean-numeral arithmetic verification, calibrated Leave-One-Out sign-feature solvers, and zero-false-positive cross-family benchmarks across 14 ancient and control languages.
+**Do the same sequences recur in libation inscriptions from different sites?**
 
-> **Full scientific monograph:** **[`REPORT.md`](REPORT.md)**  
-> **Master Research Hub:** **[`ancient-scripts-decipherment-lab`](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)**  
-> **Companion decipherment labs:** [`khitan-small-script-decipherment-lab`](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) · [`byblos-decipherment-lab`](https://github.com/KubaFracek/byblos-decipherment-lab) · [`rongorongo-decipherment-lab`](https://github.com/KubaFracek/rongorongo-decipherment-lab)
+The corpus brings together 1,884 documents from 59 sites on Crete and beyond. The experiments test recurring formulas and accounting totals, then check predictions against material from seven reserved sites. A predictable slot in a formula can still contain a word of unknown meaning.
 
----
+[Research report](REPORT.md) · [Libation formulas](experiments/exp02_minoan_morphology_and_libation/) · [All experiments](experiments/) · [Data split](data/processed/splits.json) · [Cite](CITATION.cff)
 
-## What Does Linear A Look Like? (Visual Primer for General Readers)
+## Reading the signs
 
-Because **Minoan Linear A** (`Unicode U+10600–U+1077F`) is a 3,800-year-old Bronze Age syllabary, most web browsers and phones do **not** have a Linear A font installed and render the script as blank boxes (`□`). Every glyph below is rendered with Google's official **Noto Sans Linear A** typeface (`assets/fonts/NotoSansLinearA-Regular.ttf`, SIL OFL 1.1) so anyone can immediately read the surviving clay tablets and carved stone libation vessels:
+![Linear A inscriptions and annotated sign sequences](assets/lineara_script_primer_plates.png)
 
-- **Shared script with Linear B, completely different language:** Roughly **91%** of syllabic tokens in unseen Minoan sites share their sign shapes and phonetic values with deciphered Mycenaean **Linear B** (`AB`-series syllabograms such as `𐘇 a`, `𐘳 ta`, `𐙂 ku`, `𐘁 ro`), meaning we can **read most Minoan words aloud** — even though the underlying Minoan language remains an untranslated pre-Indo-European isolate.
-- **Two radically different genres:** Short administrative accounting tablets (`mean = 2.49` signs/word) use Aegean numerals (`U+10107..U+10133`) and explicit summation footers (`𐙂𐘁 KU-RO = TOTAL`, `PO-TO-KU-RO = GRAND TOTAL`), while carved stone sanctuary vessels carry long ceremonial words (`mean = 4.31` signs) locked into a strict **Libation Formula** (`(J)A-TA-I-*301-WA-JA → (J)A-DI-KI-TE-TE → (J)A-SA-SA-RA-ME → U-NA-KA-NA-SI → I-PI-NA-MA → SI-RU-TE`).
-- **Dozens of high-frequency unread signs (`A`-series & disputed `AB`):** Signs like `𐙕 *301`, `𐙑 *118`, `𐙚 *306`, `𐘰 *56`, `𐙀 *79`, and `*310` lack agreed Linear B values — our calibrated LOO phonotactic solver narrows their exact structural and vowel constraints and verifies them blindly on 7 unseen Minoan sites.
+<details>
+<summary>Explore the glyph atlas</summary>
 
-### Plate 1 — Minoan Linear A Epigraphy, Phonology & Formulaic Syntax (`KU-RO` Sums & Libation Formula)
-![Plate I — Minoan Linear A Epigraphy, Phonology & Formulaic Syntax](assets/lineara_script_primer_plates.png)
+![Linear A sign groups and candidate correspondences](assets/lineara_glyph_atlas_discoveries.png)
 
-### Plate 2 — Visual Decipherment Atlas of Unread `A`-Series Signs & Blind Site Verification (`exp01`–`exp05`)
-![Plate II — Decipherment Atlas of Unread A-Series Signs & Blind Site Verification](assets/lineara_glyph_atlas_discoveries.png)
+</details>
 
----
-
-## Key Verified Findings (`exp00`–`exp05`, `seed = 20261213`)
+## Experimental results (`exp00`–`exp05`, `seed = 20261213`)
 
 | Discovery | Explore Split (52 Sites) | Blind Holdout (7 Unseen Sites) | Statistical Calibration |
 |---|---|---|---|
@@ -84,18 +72,14 @@ python run_all.py
 
 ---
 
-## Companion Decipherment Laboratories
-
-- **[Master Research Hub — Ancient Scripts Decipherment Lab](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)** — Unified portal linking all four decipherment labs, cross-script comparative atlas, and file-level directory.
-- **[Khitan Small Script Decipherment Lab](https://github.com/KubaFracek/khitan-small-script-decipherment-lab)** — Blind discovery of the Khitan vowel-harmony split (`/ö, ü/`) and `U+18CD1` phonetic resolution across 8 epitaphs (4,148 word blocks).
-- **[Byblos Pseudo-Hieroglyphic Decipherment Lab](https://github.com/KubaFracek/byblos-decipherment-lab)** — Exhaustive structural audit, Tablet `d` deep architecture, and information-theoretic frontier of the 43-artifact Bronze Age Byblos corpus.
-- **[Rongorongo Decipherment Lab](https://github.com/KubaFracek/rongorongo-decipherment-lab)** — Calibrated structural anatomy, Mamari Lunar Calendar, Santiago Staff triads, and Rapa Nui alignment boundary across 26 Easter Island tablets.
-
----
-
 ## Credits & Data Provenance
 
 - **Linear A Corpus & Sign Catalog:** Collated from [Navarre-AI/linear-a](https://github.com/Navarre-AI/linear-a) (CC BY 4.0, cross-referencing GORILA, RILA-S1 2025, lineara.xyz, and SigLA). Required verbatim credit for SigLA-derived records and derivative sign statistics:
   > Sign drawings from SigLA: The Signs of Linear A, a palaeographical database, by Ester Salgarella and Simon Castellan (https://sigla.phis.me/), licensed under CC BY-NC-SA 4.0.
 - **Epigraphic Font:** `NotoSansLinearA-Regular.ttf` (Google Fonts, SIL OFL 1.1).
 - **Comparative Corpora:** [OpenEtruscan](https://www.openetruscan.com/) (CC BY 4.0), [IE-CoR](https://github.com/lexibank/iecor) & [NorthEuraLex](https://github.com/lexibank/northeuralex) (CC BY 4.0), CUC Ugaritic/Hurrian (Text-Fabric), Mycenaean Linear B lexicon, SemanticDictionary (Hittite/Luwian).
+
+---
+
+[![CI](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/linear-a-decipherment-lab/actions/workflows/ci.yml)
+[Python 3.11+](requirements.txt) · [Code license](LICENSE) · [Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)

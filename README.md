@@ -1,5 +1,7 @@
 # Linear A
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842350.svg)](https://doi.org/10.5281/zenodo.25842350)
+
 ![Linear A · Aegean · Ancient Scripts lab 03](assets/collection.png)
 
 [All five labs](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) · [Illustrated guide](assets/lineara_script_primer_plates.png) · [Research report](REPORT.md) · [Site split](data/processed/splits.json) · [Run locally](#run-locally)
